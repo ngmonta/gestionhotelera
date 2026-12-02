@@ -1,0 +1,1775 @@
+<!doctype html>
+<html class="scroll-smooth" lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <link href="assets/css/styles.css" rel="stylesheet" />
+    <title>
+      Aetheria Hospitality OS - Sistema de Gestión Hotelera Inteligente
+    </title>
+    <!-- Google Fonts: Inter & Outfit -->
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&amp;family=Plus+Jakarta+Sans:wght@300;400;500;600;700&amp;display=swap"
+      rel="stylesheet"
+    />
+    <!-- Tailwind CSS v3 -->
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              brand: {
+                50: "#ecfeff",
+                100: "#cffafe",
+                200: "#a5f3fc",
+                300: "#67e8f9",
+                400: "#22d3ee",
+                500: "#00C5E5",
+                600: "#0891b2",
+                700: "#0e7490",
+                800: "#155e75",
+                900: "#164e63",
+              },
+            },
+            fontFamily: {
+              sans: ['"Plus Jakarta Sans"', "sans-serif"],
+              display: ["Outfit", "sans-serif"],
+            },
+          },
+        },
+      };
+    </script>
+    <link href="assets/css/styles.css" rel="stylesheet" />
+  </head>
+  <body
+    class="font-sans text-slate-800 bg-slate-50 antialiased min-h-screen relative overflow-x-hidden selection:bg-brand-400 selection:text-white"
+  >
+    <!-- BEGIN: MainHeader -->
+    <header
+      class="sticky top-0 z-40 w-full px-4 sm:px-8 py-3.5 bg-white/85 backdrop-blur-md border-b border-cyan-100/70 transition-all duration-300"
+    >
+      <div class="max-w-7xl mx-auto flex items-center justify-between">
+        <!-- Brand Logo -->
+        <a
+          class="flex items-center gap-3 group"
+          data-purpose="site-logo"
+          href="#"
+        >
+          <div
+            class="w-11 h-11 rounded-2xl bg-gradient-to-tr from-brand-600 via-brand-400 to-cyan-200 flex items-center justify-center p-0.5 shadow-md shadow-brand-500/20 group-hover:rotate-6 transition-transform"
+          >
+            <div
+              class="w-full h-full bg-white rounded-[14px] flex items-center justify-center"
+            >
+              <!-- Stylized Hotel Eye / Sun Icon matching reference -->
+              <svg
+                class="w-6 h-6 text-brand-500"
+                fill="none"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2.2"
+                viewBox="0 0 24 24"
+              >
+                <circle cx="12" cy="7" r="3"></circle>
+                <path d="M4 14c2.5 3 6 4.5 8 4.5s5.5-1.5 8-4.5"></path>
+                <path d="M2 18c3 3.5 7 5 10 5s7-1.5 10-5"></path>
+              </svg>
+            </div>
+          </div>
+          <div>
+            <span
+              class="font-display font-black text-xl tracking-wider text-slate-900 block leading-tight"
+            >
+              AETHERIA
+            </span>
+            <span
+              class="text-[10px] tracking-widest font-semibold text-brand-600 uppercase block -mt-0.5"
+            >
+              Hospitality OS
+            </span>
+          </div>
+        </a>
+        <!-- Desktop Navigation Menu in Spanish -->
+        <nav
+          class="hidden md:flex items-center space-x-1 lg:space-x-8 text-sm font-medium text-slate-600"
+          data-purpose="main-navigation"
+        >
+          <a
+            class="text-brand-600 font-semibold px-3 py-1.5 rounded-full hover:bg-cyan-50/80 transition-colors"
+            href="#inicio"
+          >
+            Inicio
+          </a>
+          <a
+            class="hover:text-brand-600 px-3 py-1.5 rounded-full hover:bg-cyan-50/80 transition-colors"
+            href="#modulos"
+          >
+            Módulos PMS
+          </a>
+          <a
+            class="hover:text-brand-600 px-3 py-1.5 rounded-full hover:bg-cyan-50/80 transition-colors"
+            href="#reservaciones"
+          >
+            Motor Reservas
+          </a>
+          <a
+            class="hover:text-brand-600 px-3 py-1.5 rounded-full hover:bg-cyan-50/80 transition-colors"
+            href="#operaciones"
+          >
+            Gestión Huéspedes
+          </a>
+          <a
+            class="hover:text-brand-600 px-3 py-1.5 rounded-full hover:bg-cyan-50/80 transition-colors"
+            href="#contacto"
+          >
+            Contacto
+          </a>
+        </nav>
+        <!-- Access Button (CTA) -->
+        <div class="flex items-center gap-3">
+          <div
+            class="hidden lg:flex items-center gap-1.5 px-3 py-1 rounded-full bg-cyan-100/60 border border-cyan-200 text-xs font-semibold text-cyan-800"
+          >
+            <span
+              class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"
+            ></span>
+            Web 3.0 Ready
+          </div>
+          <button
+            class="glass-button text-white font-medium text-sm px-6 py-2.5 rounded-full flex items-center gap-2 tracking-wide uppercase font-display cursor-pointer"
+            data-open-modal="login-modal"
+            data-purpose="auth-action"
+            type="button"
+          >
+            <svg
+              class="w-4 h-4"
+              fill="none"
+              stroke="currentColor"
+              viewBox="0 0 24 24"
+            >
+              <path
+                d="M11 16l-4-4m0 0l4-4m-4 4h14m-5 4v1a3 3 0 01-3 3H6a3 3 0 01-3-3V7a3 3 0 013-3h7a3 3 0 013 3v1"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+              ></path>
+            </svg>
+            Acceso al Sistema
+          </button>
+        </div>
+      </div>
+    </header>
+    <!-- END: MainHeader -->
+    <!-- BEGIN: HeroSection -->
+    <main
+      class="relative min-h-[calc(100vh-74px)] flex flex-col justify-between overflow-hidden"
+      data-purpose="hero-container"
+      id="inicio"
+    >
+      <!-- Real resort background image with contextual framing -->
+      <div class="absolute inset-0 z-0">
+        <img
+          alt="Resort de Lujo Aetheria con alberca tropical y cabañas"
+          class="w-full h-full object-cover object-center"
+          src="https://lh3.googleusercontent.com/aida-public/AB6AXuCU2p0BOW9ALpVYKa9alp5_rr2MLNUbde8U5AyQBaKtq9iL1qV6ynQfKGxvePmZe_-DVGgQM5oV-muG0nuoyH5lpcgyb10aCkspsUynSlLoXACK7Zddml-KYH183fzzpglAySL7bwWbC586ThIrP4pdWAETmF_SnNfGqEfaW-a5lXTBF6zqlS-2Xx0-jgDiSLTng5OIjGlQE9u8-uU2JX-Z2LIJC9o7OliK10IQ2C67mOY3FKCn4Q9MC93xe_9h14Qz"
+        />
+        <!-- Holographic subtle cyan gradient overlays reflecting Web 3.0 & Mockup angles -->
+        <div
+          class="absolute inset-0 bg-gradient-to-r from-white/95 via-white/75 to-transparent sm:w-2/3 lg:w-3/5 z-0 backdrop-blur-[2px]"
+        ></div>
+        <div
+          class="absolute inset-0 bg-gradient-to-t from-slate-900/60 via-transparent to-white/40 pointer-events-none"
+        ></div>
+        <!-- Cyan geometric light angle adapted from Mockuplandingpage.jpg -->
+        <div
+          class="absolute -top-32 -left-20 w-[600px] h-[600px] bg-brand-300/30 rounded-full blur-3xl pointer-events-none"
+        ></div>
+        <div
+          class="absolute bottom-10 right-10 w-96 h-96 bg-brand-400/20 rounded-full blur-3xl pointer-events-none"
+        ></div>
+      </div>
+      <!-- Main Hero Content Container -->
+      <div
+        class="relative z-10 max-w-7xl mx-auto w-full px-4 sm:px-8 pt-8 md:pt-14 pb-12 flex-1 flex flex-col justify-between"
+      >
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+          <!-- Left Column: Title & Subtitle styled after the visual mockup -->
+          <div class="lg:col-span-7 xl:col-span-7 space-y-6 pt-2">
+            <!-- Web3 Badge -->
+            <div
+              class="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full bg-white/80 border border-brand-200 text-slate-700 text-xs font-semibold shadow-sm backdrop-blur-md"
+            >
+              <span class="flex h-2 w-2 relative">
+                <span
+                  class="animate-ping absolute inline-flex h-full w-full rounded-full bg-brand-400 opacity-75"
+                ></span>
+                <span
+                  class="relative inline-flex rounded-full h-2 w-2 bg-brand-500"
+                ></span>
+              </span>
+              <span class=""
+                >Sistema Integral de Hostelería &amp; PMS de Nueva
+                Generación</span
+              >
+            </div>
+            <!-- Hero Main Title -->
+            <h1
+              class="text-4xl sm:text-5xl xl:text-6xl font-display font-light text-slate-900 leading-[1.12] tracking-tight"
+            >
+              Disfruta &amp; Gestiona <br />
+              <span class="font-normal italic text-slate-800"
+                >Tus Vacaciones Soñadas</span
+              >
+              <br />
+              <span
+                class="font-extrabold bg-gradient-to-r from-brand-600 via-cyan-500 to-sky-700 bg-clip-text text-transparent"
+              >
+                Con Nosotros
+              </span>
+            </h1>
+            <!-- Description paragraph in Spanish -->
+            <p
+              class="text-slate-600 text-base sm:text-lg max-w-xl leading-relaxed font-normal"
+            >
+              Potencia la experiencia de tus huéspedes y automatiza la
+              administración de tu resort de playa. Disponibilidad instantánea,
+              check-in descentralizado y analítica de reservas en una sola
+              interfaz inteligente.
+            </p>
+            <!-- Quick Metrics Bar -->
+            <div
+              class="pt-2 flex flex-wrap items-center gap-6 text-slate-700 text-xs sm:text-sm font-medium"
+            >
+              <div class="flex items-center gap-2">
+                <span class="w-2.5 h-2.5 rounded-full bg-cyan-400"></span>
+                <span class="">+450 Resorts Conectados</span>
+              </div>
+              <div class="flex items-center gap-2">
+                <span class="w-2.5 h-2.5 rounded-full bg-brand-500"></span>
+                <span class="">99.4% Ocupación Óptima</span>
+              </div>
+              <div class="flex items-center gap-2">
+                <span class="w-2.5 h-2.5 rounded-full bg-sky-500"></span>
+                <span class="">Tarifación Dinámica en Vivo</span>
+              </div>
+            </div>
+          </div>
+          <!-- Right Column: Floating Live Status Card (Web 3.0 Glassmorphism) -->
+          <div
+            class="hidden lg:block lg:col-span-5 xl:col-span-5 pl-4"
+            data-purpose="floating-status-card"
+          >
+            <div
+              class="glass-panel-cyan rounded-3xl p-6 shadow-2xl space-y-4 max-w-sm ml-auto border border-white/80"
+            >
+              <div
+                class="flex items-center justify-between border-b border-cyan-200/50 pb-3"
+              >
+                <div class="flex items-center gap-2.5">
+                  <div
+                    class="w-3 h-3 rounded-full bg-emerald-400 animate-pulse"
+                  ></div>
+                  <span
+                    class="text-xs font-bold uppercase tracking-wider text-slate-700"
+                    >Resort En Directo</span
+                  >
+                </div>
+                <span
+                  class="text-xs px-2.5 py-0.5 rounded-full bg-white/70 font-semibold text-brand-700 border border-brand-200"
+                >
+                  Riviera Maya
+                </span>
+              </div>
+              <div class="space-y-2">
+                <div class="flex justify-between text-xs text-slate-600">
+                  <span class="">Capacidad alberca &amp; cabañas:</span>
+                  <span class="font-bold text-slate-800"
+                    >88% (Alta Demanda)</span
+                  >
+                </div>
+                <div
+                  class="w-full bg-white/60 rounded-full h-2 overflow-hidden"
+                >
+                  <div
+                    class="bg-gradient-to-r from-brand-400 to-cyan-500 h-2 rounded-full"
+                    style="width: 88%"
+                  ></div>
+                </div>
+              </div>
+              <div class="grid grid-cols-2 gap-2 pt-1 text-center">
+                <div class="p-2.5 rounded-2xl bg-white/60 border border-white">
+                  <span
+                    class="block text-[11px] text-slate-500 uppercase font-semibold"
+                    >Suites Libres</span
+                  >
+                  <span class="text-lg font-display font-bold text-brand-600"
+                    >14 Disponibles</span
+                  >
+                </div>
+                <div class="p-2.5 rounded-2xl bg-white/60 border border-white">
+                  <span
+                    class="block text-[11px] text-slate-500 uppercase font-semibold"
+                    >Clima Resort</span
+                  >
+                  <span class="text-lg font-display font-bold text-sky-600"
+                    >29°C Soleado</span
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- BEGIN: Interactive Booking & PMS Engine Bar (Exact Layout from Mockup) -->
+        <section
+          class="mt-8 lg:mt-10"
+          data-purpose="booking-search-bar"
+          id="reservaciones"
+        >
+          <div
+            class="glass-panel-light rounded-3xl p-3 sm:p-4 shadow-xl border border-white/90"
+          >
+            <form
+              class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-12 gap-3 items-center"
+              onsubmit="event.preventDefault()"
+            >
+              <!-- Field 1: Person / Adult & Child -->
+              <div
+                class="lg:col-span-3 px-4 py-2.5 bg-white/70 hover:bg-white rounded-2xl border border-slate-200/70 transition-all"
+              >
+                <label
+                  class="block text-[11px] font-semibold text-slate-400 uppercase tracking-wider"
+                  >Huéspedes</label
+                >
+                <div class="flex items-center justify-between mt-0.5">
+                  <div>
+                    <span class="font-semibold text-slate-800 text-sm"
+                      >2 Adultos</span
+                    >
+                    <span class="text-xs text-slate-400 ml-1">/ 1 Niño</span>
+                  </div>
+                  <svg
+                    class="w-4 h-4 text-brand-500"
+                    fill="none"
+                    stroke="currentColor"
+                    viewBox="0 0 24 24"
+                  >
+                    <path
+                      d="M19 9l-7 7-7-7"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      stroke-width="2.5"
+                    ></path>
+                  </svg>
+                </div>
+              </div>
+              <!-- Field 2: Check-In Date -->
+              <div
+                class="lg:col-span-3 px-4 py-2.5 bg-white/70 hover:bg-white rounded-2xl border border-slate-200/70 transition-all"
+              >
+                <label
+                  class="block text-[11px] font-semibold text-slate-400 uppercase tracking-wider"
+                  >Llegada (Check-in)</label
+                >
+                <div class="flex items-center justify-between mt-0.5">
+                  <input
+                    class="w-full bg-transparent border-0 p-0 text-slate-800 text-sm font-semibold focus:ring-0 cursor-pointer"
+                    type="date"
+                    value="2025-05-15"
+                  />
+                </div>
+              </div>
+              <!-- Field 3: Check-Out Date -->
+              <div
+                class="lg:col-span-3 px-4 py-2.5 bg-white/70 hover:bg-white rounded-2xl border border-slate-200/70 transition-all"
+              >
+                <label
+                  class="block text-[11px] font-semibold text-slate-400 uppercase tracking-wider"
+                  >Salida (Check-out)</label
+                >
+                <div class="flex items-center justify-between mt-0.5">
+                  <input
+                    class="w-full bg-transparent border-0 p-0 text-slate-800 text-sm font-semibold focus:ring-0 cursor-pointer"
+                    type="date"
+                    value="2025-05-22"
+                  />
+                </div>
+              </div>
+              <!-- Field 4: Search CTA Button -->
+              <div class="lg:col-span-3">
+                <button
+                  class="w-full h-14 glass-button text-white font-display font-semibold text-base rounded-2xl flex items-center justify-center gap-2 tracking-wide"
+                  type="submit"
+                >
+                  <svg
+                    class="w-5 h-5"
+                    fill="none"
+                    stroke="currentColor"
+                    viewBox="0 0 24 24"
+                  >
+                    <path
+                      d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      stroke-width="2.5"
+                    ></path>
+                  </svg>
+                  <span class="">Consultar</span>
+                </button>
+              </div>
+            </form>
+          </div>
+        </section>
+        <!-- END: Interactive Booking & PMS Engine Bar -->
+        <!-- BEGIN: Bottom Strip: Discover More + Social Channels (Mockup Alignment) -->
+        <div
+          class="mt-8 pt-4 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-6 border-t border-slate-200/50"
+        >
+          <!-- Discover More Block -->
+          <div class="flex items-center gap-6">
+            <div>
+              <h2
+                class="font-display italic font-semibold text-xl text-slate-900"
+              >
+                Descubre Más
+              </h2>
+              <p class="text-xs text-slate-600 max-w-sm mt-0.5">
+                Automatización de llaves digitales, asignación de villas y
+                gestión de consumo en alberca.
+              </p>
+            </div>
+            <!-- Carousel Arrow Controls matching mockup -->
+            <div class="flex items-center gap-2">
+              <button
+                aria-label="Anterior"
+                class="w-9 h-9 rounded-full bg-white/80 hover:bg-white border border-slate-300/80 text-slate-700 flex items-center justify-center transition shadow-sm hover:scale-105 active:scale-95"
+              >
+                <svg
+                  class="w-4 h-4"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2.5"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    d="M15 19l-7-7 7-7"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  ></path>
+                </svg>
+              </button>
+              <button
+                aria-label="Siguiente"
+                class="w-9 h-9 rounded-full bg-slate-900 hover:bg-slate-800 text-white flex items-center justify-center transition shadow-sm hover:scale-105 active:scale-95"
+              >
+                <svg
+                  class="w-4 h-4"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2.5"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    d="M9 5l7 7-7 7"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  ></path>
+                </svg>
+              </button>
+            </div>
+          </div>
+          <!-- Social Icons positioned identically to the mockup reference -->
+          <div
+            class="flex items-center gap-4 text-slate-700"
+            data-purpose="social-links"
+          >
+            <a
+              aria-label="Instagram del Resort"
+              class="w-9 h-9 rounded-full bg-white/70 hover:bg-white border border-slate-200 flex items-center justify-center hover:text-brand-600 transition shadow-sm"
+              href="#"
+            >
+              <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
+                <path
+                  d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"
+                ></path>
+              </svg>
+            </a>
+            <a
+              aria-label="Facebook del Resort"
+              class="w-9 h-9 rounded-full bg-white/70 hover:bg-white border border-slate-200 flex items-center justify-center hover:text-brand-600 transition shadow-sm"
+              href="#"
+            >
+              <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
+                <path
+                  d="M9 8H6v4h3v12h5V12h3.642L18 8h-4V6.333C14 5.374 14.5 5 15.688 5H18V0h-3.808C10.592 0 9 1.583 9 4.615V8z"
+                ></path>
+              </svg>
+            </a>
+          </div>
+        </div>
+        <!-- END: Bottom Strip -->
+      </div>
+    </main>
+    <!-- END: HeroSection -->
+    <!-- BEGIN: PMSModulesSection -->
+    <section
+      class="relative py-20 bg-gradient-to-b from-white to-cyan-50/50 border-t border-cyan-100"
+      data-purpose="pms-features"
+      id="modulos"
+    >
+      <div class="max-w-7xl mx-auto px-4 sm:px-8">
+        <!-- Section Header -->
+        <div class="text-center max-w-3xl mx-auto mb-16">
+          <span
+            class="text-xs uppercase font-extrabold tracking-widest text-brand-600 bg-cyan-100/60 px-3 py-1 rounded-full border border-brand-200"
+          >
+            Arquitectura Web 3.0 &amp; PMS
+          </span>
+          <h2
+            class="mt-3 text-3xl sm:text-4xl font-display font-bold text-slate-900"
+          >
+            Módulos Integrados para Hotelería de Élite
+          </h2>
+          <p class="mt-3 text-slate-600 text-sm sm:text-base">
+            Controla las reservaciones, el personal de amenidades en playa y los
+            consumos en restaurantes desde un ecosistema unificado y
+            ultra-rápido.
+          </p>
+        </div>
+        <!-- Features 3-Column Cards Grid -->
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+          <!-- Module 1 -->
+          <article
+            class="glass-panel-light p-8 rounded-3xl border border-white hover:border-brand-300 transition-all group hover:-translate-y-1.5 shadow-md"
+          >
+            <div
+              class="w-12 h-12 rounded-2xl bg-cyan-100 text-brand-600 flex items-center justify-center mb-6 group-hover:bg-brand-500 group-hover:text-white transition-colors"
+            >
+              <svg
+                class="w-6 h-6"
+                fill="none"
+                stroke="currentColor"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  d="M15 7a2 2 0 012 2m4 0a6 6 0 01-7.743 5.743L11 17H9v2H7v2H4a1 1 0 01-1-1v-2.586a1 1 0 01.293-.707l5.964-5.964A6 6 0 1121 9z"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                ></path>
+              </svg>
+            </div>
+            <h3 class="text-xl font-display font-bold text-slate-900 mb-2">
+              Check-in Smart &amp; Llave NFC
+            </h3>
+            <p class="text-sm text-slate-600 leading-relaxed">
+              Elimina las filas en recepción. Los huéspedes reciben credenciales
+              digitales en su smartphone para ingresar a suites y cabañas de
+              alberca.
+            </p>
+            <div
+              class="mt-6 pt-4 border-t border-slate-100 flex items-center text-xs font-semibold text-brand-600"
+            >
+              <span class="">Sincronización biométrica</span>
+              <svg
+                class="w-4 h-4 ml-1"
+                fill="none"
+                stroke="currentColor"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  d="M9 5l7 7-7 7"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                ></path>
+              </svg>
+            </div>
+          </article>
+          <!-- Module 2 -->
+          <article
+            class="glass-panel-light p-8 rounded-3xl border border-white hover:border-brand-300 transition-all group hover:-translate-y-1.5 shadow-md"
+          >
+            <div
+              class="w-12 h-12 rounded-2xl bg-sky-100 text-sky-600 flex items-center justify-center mb-6 group-hover:bg-sky-500 group-hover:text-white transition-colors"
+            >
+              <svg
+                class="w-6 h-6"
+                fill="none"
+                stroke="currentColor"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                ></path>
+              </svg>
+            </div>
+            <h3 class="text-xl font-display font-bold text-slate-900 mb-2">
+              Tarifas Dinámicas en Tiempo Real
+            </h3>
+            <p class="text-sm text-slate-600 leading-relaxed">
+              Ajuste inteligente de precios según ocupación, temporadas de
+              crucero y comportamiento de demanda con algoritmos de Revenue
+              Management.
+            </p>
+            <div
+              class="mt-6 pt-4 border-t border-slate-100 flex items-center text-xs font-semibold text-sky-600"
+            >
+              <span class="">RevPAR maximizado</span>
+              <svg
+                class="w-4 h-4 ml-1"
+                fill="none"
+                stroke="currentColor"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  d="M9 5l7 7-7 7"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                ></path>
+              </svg>
+            </div>
+          </article>
+          <!-- Module 3 -->
+          <article
+            class="glass-panel-light p-8 rounded-3xl border border-white hover:border-brand-300 transition-all group hover:-translate-y-1.5 shadow-md"
+          >
+            <div
+              class="w-12 h-12 rounded-2xl bg-teal-100 text-teal-600 flex items-center justify-center mb-6 group-hover:bg-teal-500 group-hover:text-white transition-colors"
+            >
+              <svg
+                class="w-6 h-6"
+                fill="none"
+                stroke="currentColor"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                ></path>
+              </svg>
+            </div>
+            <h3 class="text-xl font-display font-bold text-slate-900 mb-2">
+              POS Alberca &amp; Beach Club
+            </h3>
+            <p class="text-sm text-slate-600 leading-relaxed">
+              Pedidos en camastros y cabañas con asignación directa a la cuenta
+              del cuarto, pagos sin contacto y validación de huéspedes en
+              segundos.
+            </p>
+            <div
+              class="mt-6 pt-4 border-t border-slate-100 flex items-center text-xs font-semibold text-teal-600"
+            >
+              <span class="">Facturación instantánea</span>
+              <svg
+                class="w-4 h-4 ml-1"
+                fill="none"
+                stroke="currentColor"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  d="M9 5l7 7-7 7"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                ></path>
+              </svg>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+    <!-- END: PMSModulesSection -->
+    <!-- BEGIN: OperationalStatusCTA -->
+    <section
+      class="py-16 bg-slate-900 text-white relative overflow-hidden"
+      id="operaciones"
+    >
+      <div
+        class="absolute -right-20 -bottom-20 w-96 h-96 bg-brand-500/20 rounded-full blur-3xl pointer-events-none"
+      ></div>
+      <div
+        class="max-w-7xl mx-auto px-4 sm:px-8 relative z-10 flex flex-col md:flex-row items-center justify-between gap-8"
+      >
+        <div>
+          <span
+            class="text-xs uppercase font-bold tracking-widest text-brand-400"
+            >Implementación Inmediata</span
+          >
+          <h2
+            class="text-2xl sm:text-3xl font-display font-bold mt-1 text-white"
+          >
+            ¿Listo para modernizar la operativa de tu hotel?
+          </h2>
+          <p class="text-slate-400 text-sm mt-2 max-w-xl">
+            Conéctate en menos de 24 horas. Compatible con Channel Managers
+            globales (Booking, Expedia, Airbnb) y motores de pago
+            internacionales.
+          </p>
+        </div>
+        <div class="flex items-center gap-4">
+          <button
+            class="glass-button px-7 py-3 rounded-full font-semibold text-sm tracking-wide uppercase font-display cursor-pointer"
+            data-open-modal="register-modal"
+            type="button"
+          >
+            Solicitar Demo en Vivo
+          </button>
+        </div>
+      </div>
+    </section>
+    <!-- END: OperationalStatusCTA -->
+    <!-- BEGIN: Footer -->
+    <footer
+      class="bg-white border-t border-slate-200 py-10 text-xs text-slate-500"
+      id="contacto"
+    >
+      <div
+        class="max-w-7xl mx-auto px-4 sm:px-8 flex flex-col sm:flex-row items-center justify-between gap-4"
+      >
+        <div class="flex items-center gap-2">
+          <span class="font-display font-bold text-slate-800 tracking-wider"
+            >AETHERIA HOTEL OS</span
+          >
+          <span class="">•</span>
+          <span class="">© 2025 Todos los derechos reservados.</span>
+        </div>
+        <div class="flex items-center gap-6">
+          <a class="hover:text-brand-600 transition" href="#"
+            >Política de Privacidad</a
+          >
+          <a class="hover:text-brand-600 transition" href="#"
+            >Términos del Servicio</a
+          >
+          <a class="hover:text-brand-600 transition" href="#"
+            >Soporte 24/7 PMS</a
+          >
+        </div>
+      </div>
+    </footer>
+    <!-- END: Footer -->
+    <!-- ========================================== -->
+    <!-- BEGIN: MODALS SYSTEM (Web 3.0 Glassmorphic) -->
+    <!-- ========================================== -->
+    <!-- Backdrop container for modals -->
+    <div
+      class="fixed inset-0 z-50 flex items-center justify-center p-3 sm:p-6 bg-slate-950/60 backdrop-blur-md opacity-0 pointer-events-none transition-opacity duration-300"
+      id="modal-backdrop"
+    >
+      <!-- 1. MODAL DE LOGIN (ACCESO AL SISTEMA) -->
+      <div
+        class="relative w-full max-w-xl glass-modal-container rounded-3xl p-6 sm:p-8 max-h-[92vh] overflow-y-auto custom-scrollbar transform scale-95 opacity-0 transition-all duration-300 hidden"
+        id="login-modal"
+      >
+        <!-- Close button -->
+        <button
+          aria-label="Cerrar modal"
+          class="absolute top-5 right-5 w-9 h-9 rounded-full bg-slate-100 hover:bg-slate-200 text-slate-600 hover:text-slate-900 flex items-center justify-center transition-transform active:scale-90"
+          data-close-modal=""
+          type="button"
+        >
+          <svg
+            class="w-5 h-5"
+            fill="none"
+            stroke="currentColor"
+            viewBox="0 0 24 24"
+          >
+            <path
+              d="M6 18L18 6M6 6l12 12"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+            ></path>
+          </svg>
+        </button>
+        <!-- Header & Brand Logo -->
+        <div class="text-center pt-2 pb-5 border-b border-cyan-100/80">
+          <div
+            class="w-12 h-12 rounded-2xl bg-gradient-to-tr from-brand-600 via-brand-400 to-cyan-200 flex items-center justify-center p-0.5 shadow-md shadow-brand-500/25 mx-auto mb-3"
+          >
+            <div
+              class="w-full h-full bg-white rounded-[14px] flex items-center justify-center"
+            >
+              <svg
+                class="w-6 h-6 text-brand-500"
+                fill="none"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2.2"
+                viewBox="0 0 24 24"
+              >
+                <circle cx="12" cy="7" r="3"></circle>
+                <path d="M4 14c2.5 3 6 4.5 8 4.5s5.5-1.5 8-4.5"></path>
+                <path d="M2 18c3 3.5 7 5 10 5s7-1.5 10-5"></path>
+              </svg>
+            </div>
+          </div>
+          <h3 class="text-2xl font-display font-bold text-slate-900">
+            Acceso al Sistema PMS
+          </h3>
+          <p class="text-xs sm:text-sm text-slate-500 mt-1">
+            Selecciona tu perfil e ingresa tus credenciales autorizadas
+          </p>
+        </div>
+        <form
+          class="space-y-5 pt-5"
+          id="form-login"
+          onsubmit="event.preventDefault()"
+        >
+          <!-- Selector de Roles con botones interactivos/pills -->
+          <div>
+            <label
+              class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-2"
+              >Selecciona tu Rol Operativo</label
+            >
+            <div class="flex flex-wrap gap-1.5 sm:gap-2" id="role-pill-group">
+              <button
+                class="role-pill active text-xs font-semibold px-3 py-1.5 rounded-full border border-slate-200 bg-white/80 text-slate-700 hover:border-brand-400 transition cursor-pointer"
+                data-role="Administrador General"
+                type="button"
+              >
+                Administrador General
+              </button>
+              <button
+                class="role-pill text-xs font-semibold px-3 py-1.5 rounded-full border border-slate-200 bg-white/80 text-slate-700 hover:border-brand-400 transition cursor-pointer"
+                data-role="Gerente"
+                type="button"
+              >
+                Gerente
+              </button>
+              <button
+                class="role-pill text-xs font-semibold px-3 py-1.5 rounded-full border border-slate-200 bg-white/80 text-slate-700 hover:border-brand-400 transition cursor-pointer"
+                data-role="Recepcionista"
+                type="button"
+              >
+                Recepcionista
+              </button>
+              <button
+                class="role-pill text-xs font-semibold px-3 py-1.5 rounded-full border border-slate-200 bg-white/80 text-slate-700 hover:border-brand-400 transition cursor-pointer"
+                data-role="Ama de Llaves"
+                type="button"
+              >
+                Ama de Llaves
+              </button>
+              <button
+                class="role-pill text-xs font-semibold px-3 py-1.5 rounded-full border border-slate-200 bg-white/80 text-slate-700 hover:border-brand-400 transition cursor-pointer"
+                data-role="Técnico de Mantenimiento"
+                type="button"
+              >
+                Técnico de Mantenimiento
+              </button>
+              <button
+                class="role-pill text-xs font-semibold px-3 py-1.5 rounded-full border border-slate-200 bg-white/80 text-slate-700 hover:border-brand-400 transition cursor-pointer"
+                data-role="Contador"
+                type="button"
+              >
+                Contador
+              </button>
+              <button
+                class="role-pill text-xs font-semibold px-3 py-1.5 rounded-full border border-slate-200 bg-white/80 text-slate-700 hover:border-brand-400 transition cursor-pointer"
+                data-role="Cajero"
+                type="button"
+              >
+                Cajero
+              </button>
+            </div>
+            <input
+              id="selected-role-input"
+              name="user-role"
+              type="hidden"
+              value="Administrador General"
+            />
+          </div>
+          <!-- Correo Institucional / ID de Empleado -->
+          <div>
+            <label
+              class="block text-xs font-semibold text-slate-600 uppercase tracking-wider mb-1"
+              for="login-identifier"
+              >Correo Institucional / ID de Empleado</label
+            >
+            <div class="relative">
+              <span
+                class="absolute inset-y-0 left-0 pl-3.5 flex items-center pointer-events-none text-slate-400"
+              >
+                <svg
+                  class="w-4 h-4"
+                  fill="none"
+                  stroke="currentColor"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    d="M16 12a4 4 0 10-8 0 4 4 0 008 0zm0 0v1.5a2.5 2.5 0 005 0V12a9 9 0 10-9 9m4.5-1.206a8.959 8.959 0 01-4.5 1.207"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                  ></path>
+                </svg>
+              </span>
+              <input
+                class="w-full pl-10 pr-4 py-2.5 rounded-2xl bg-white/90 border border-slate-200 focus:border-brand-500 focus:ring-2 focus:ring-brand-200 text-sm text-slate-800 transition outline-none"
+                id="login-identifier"
+                placeholder="ej. admin@aetheriahotel.com o EMP-9042"
+                required=""
+                type="text"
+              />
+            </div>
+          </div>
+          <!-- Contraseña -->
+          <div>
+            <label
+              class="block text-xs font-semibold text-slate-600 uppercase tracking-wider mb-1"
+              for="login-password"
+              >Contraseña de Seguridad</label
+            >
+            <div class="relative">
+              <span
+                class="absolute inset-y-0 left-0 pl-3.5 flex items-center pointer-events-none text-slate-400"
+              >
+                <svg
+                  class="w-4 h-4"
+                  fill="none"
+                  stroke="currentColor"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                  ></path>
+                </svg>
+              </span>
+              <input
+                class="w-full pl-10 pr-11 py-2.5 rounded-2xl bg-white/90 border border-slate-200 focus:border-brand-500 focus:ring-2 focus:ring-brand-200 text-sm text-slate-800 transition outline-none"
+                id="login-password"
+                placeholder="••••••••••••"
+                required=""
+                type="password"
+              />
+              <button
+                class="absolute inset-y-0 right-0 pr-3.5 flex items-center text-slate-400 hover:text-brand-600 transition"
+                id="toggle-password-btn"
+                type="button"
+              >
+                <svg
+                  class="w-4 h-4"
+                  fill="none"
+                  id="toggle-eye-icon"
+                  stroke="currentColor"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                  ></path>
+                  <path
+                    d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                  ></path>
+                </svg>
+              </button>
+            </div>
+          </div>
+          <!-- Opciones adicionales -->
+          <div class="flex items-center justify-between text-xs pt-1">
+            <label
+              class="flex items-center gap-2 cursor-pointer text-slate-600 select-none"
+            >
+              <input
+                class="rounded border-slate-300 text-brand-500 focus:ring-brand-400 w-4 h-4"
+                type="checkbox"
+              />
+              <span class="">Recordar sesión</span>
+            </label>
+            <button
+              class="text-brand-600 hover:text-brand-700 font-semibold transition"
+              data-switch-modal="recovery-modal"
+              type="button"
+            >
+              ¿Olvidaste tu contraseña?
+            </button>
+          </div>
+          <!-- Botón Principal -->
+          <a
+            class="w-full h-12 glass-button text-white font-display font-bold text-sm tracking-wider uppercase rounded-2xl flex items-center justify-center gap-2 shadow-lg hover:shadow-cyan-400/40 cursor-pointer text-center"
+            href="views/Dashboard.html"
+            ><span class="">Ingresar al Panel</span
+            ><svg
+              class="w-4 h-4"
+              fill="none"
+              stroke="currentColor"
+              viewBox="0 0 24 24"
+            >
+              <path
+                d="M14 5l7 7m0 0l-7 7m7-7H3"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2.2"
+              ></path></svg
+          ></a>
+        </form>
+        <!-- Enlace inferior -->
+        <div
+          class="mt-6 pt-4 border-t border-slate-200/70 text-center text-xs text-slate-500"
+        >
+          ¿Tu hotel aún no está registrado?
+          <button
+            class="font-bold text-brand-600 hover:text-brand-700 hover:underline transition ml-1"
+            data-switch-modal="register-modal"
+            type="button"
+          >
+            Registra tu propiedad aquí
+          </button>
+        </div>
+      </div>
+      <!-- 2. MODAL DE RECUPERACIÓN DE CONTRASEÑA -->
+      <div
+        class="relative w-full max-w-lg glass-modal-container rounded-3xl p-6 sm:p-8 max-h-[92vh] overflow-y-auto custom-scrollbar transform scale-95 opacity-0 transition-all duration-300 hidden"
+        id="recovery-modal"
+      >
+        <!-- Close button -->
+        <button
+          aria-label="Cerrar modal"
+          class="absolute top-5 right-5 w-9 h-9 rounded-full bg-slate-100 hover:bg-slate-200 text-slate-600 hover:text-slate-900 flex items-center justify-center transition-transform active:scale-90"
+          data-close-modal=""
+          type="button"
+        >
+          <svg
+            class="w-5 h-5"
+            fill="none"
+            stroke="currentColor"
+            viewBox="0 0 24 24"
+          >
+            <path
+              d="M6 18L18 6M6 6l12 12"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+            ></path>
+          </svg>
+        </button>
+        <div class="text-center pt-2 pb-4">
+          <div
+            class="w-12 h-12 rounded-2xl bg-brand-100 text-brand-600 flex items-center justify-center mx-auto mb-3 shadow-inner"
+          >
+            <svg
+              class="w-6 h-6"
+              fill="none"
+              stroke="currentColor"
+              viewBox="0 0 24 24"
+            >
+              <path
+                d="M15 7a2 2 0 012 2m4 0a6 6 0 01-7.743 5.743L11 17H9v2H7v2H4a1 1 0 01-1-1v-2.586a1 1 0 01.293-.707l5.964-5.964A6 6 0 1121 9z"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+              ></path>
+            </svg>
+          </div>
+          <h3 class="text-2xl font-display font-bold text-slate-900">
+            Recuperar Contraseña
+          </h3>
+          <p
+            class="text-xs sm:text-sm text-slate-500 mt-2 max-w-sm mx-auto leading-relaxed"
+          >
+            Ingresa tu correo institucional y te enviaremos un enlace seguro o
+            token biométrico/Web3 para restaurar tu acceso.
+          </p>
+        </div>
+        <form
+          class="space-y-4 pt-4"
+          id="form-recovery"
+          onsubmit="event.preventDefault()"
+        >
+          <!-- Selector de rol / sucursal hotelera -->
+          <div>
+            <label
+              class="block text-xs font-semibold text-slate-600 uppercase tracking-wider mb-1"
+              for="recovery-branch"
+              >Sucursal o Complejo Hotelero</label
+            >
+            <select
+              class="w-full px-3.5 py-2.5 rounded-2xl bg-white/90 border border-slate-200 text-sm text-slate-800 focus:border-brand-500 focus:ring-2 focus:ring-brand-200 transition outline-none cursor-pointer"
+              id="recovery-branch"
+            >
+              <option value="riviera">
+                Aetheria Riviera Maya Grand Resort
+              </option>
+              <option value="cancun">Aetheria Cancún Luxury Villas</option>
+              <option value="cabos">Aetheria Los Cabos Oceanfront</option>
+              <option value="tulum">Aetheria Tulum Eco-Chic Suites</option>
+            </select>
+          </div>
+          <!-- Correo registrado -->
+          <div>
+            <label
+              class="block text-xs font-semibold text-slate-600 uppercase tracking-wider mb-1"
+              for="recovery-email"
+              >Correo Electrónico Registrado</label
+            >
+            <div class="relative">
+              <span
+                class="absolute inset-y-0 left-0 pl-3.5 flex items-center pointer-events-none text-slate-400"
+              >
+                <svg
+                  class="w-4 h-4"
+                  fill="none"
+                  stroke="currentColor"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                  ></path>
+                </svg>
+              </span>
+              <input
+                class="w-full pl-10 pr-4 py-2.5 rounded-2xl bg-white/90 border border-slate-200 focus:border-brand-500 focus:ring-2 focus:ring-brand-200 text-sm text-slate-800 transition outline-none"
+                id="recovery-email"
+                placeholder="tu-correo@aetheriahotel.com"
+                required=""
+                type="email"
+              />
+            </div>
+          </div>
+          <!-- Botón de acción -->
+          <button
+            class="w-full h-12 glass-button text-white font-display font-bold text-sm tracking-wider uppercase rounded-2xl flex items-center justify-center gap-2 shadow-lg mt-2 cursor-pointer"
+            type="submit"
+          >
+            <svg
+              class="w-4 h-4"
+              fill="none"
+              stroke="currentColor"
+              viewBox="0 0 24 24"
+            >
+              <path
+                d="M12 19l9 2-9-18-9 18 9-2zm0 0v-8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+              ></path>
+            </svg>
+            <span class="">Enviar Enlace de Recuperación</span>
+          </button>
+          <!-- Botón volver al login -->
+          <div class="pt-3 text-center">
+            <button
+              class="inline-flex items-center gap-1.5 text-xs font-semibold text-slate-600 hover:text-brand-600 transition"
+              data-switch-modal="login-modal"
+              type="button"
+            >
+              <svg
+                class="w-4 h-4"
+                fill="none"
+                stroke="currentColor"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  d="M10 19l-7-7m0 0l7-7m-7 7h18"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                ></path>
+              </svg>
+              <span class="">Regresar a Iniciar Sesión</span>
+            </button>
+          </div>
+        </form>
+      </div>
+      <!-- 3. MODAL DE REGISTRO DEL HOTEL (HOTELSYS PRO ER) -->
+      <div
+        class="relative w-full max-w-3xl glass-modal-container rounded-3xl p-6 sm:p-8 max-h-[92vh] overflow-y-auto custom-scrollbar transform scale-95 opacity-0 transition-all duration-300 hidden"
+        id="register-modal"
+      >
+        <!-- Close button -->
+        <button
+          aria-label="Cerrar modal"
+          class="absolute top-5 right-5 w-9 h-9 rounded-full bg-slate-100 hover:bg-slate-200 text-slate-600 hover:text-slate-900 flex items-center justify-center transition-transform active:scale-90"
+          data-close-modal=""
+          type="button"
+        >
+          <svg
+            class="w-5 h-5"
+            fill="none"
+            stroke="currentColor"
+            viewBox="0 0 24 24"
+          >
+            <path
+              d="M6 18L18 6M6 6l12 12"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+            ></path>
+          </svg>
+        </button>
+        <!-- Header -->
+        <div class="border-b border-cyan-100/80 pb-4 mb-5">
+          <div class="flex items-center gap-3">
+            <div
+              class="w-10 h-10 rounded-xl bg-gradient-to-tr from-brand-600 to-cyan-400 text-white flex items-center justify-center font-display font-bold"
+            >
+              OS
+            </div>
+            <div>
+              <h3
+                class="text-xl sm:text-2xl font-display font-bold text-slate-900"
+              >
+                Alta de Nueva Propiedad Hotelera
+              </h3>
+              <p class="text-xs text-slate-500">
+                Configura la entidad HotelSysPro de tu propiedad y despliega tu
+                PMS en la nube
+              </p>
+            </div>
+          </div>
+        </div>
+        <form
+          class="space-y-6"
+          id="form-register-hotel"
+          onsubmit="event.preventDefault()"
+        >
+          <!-- Sección 1: Datos del Hotel / Cadena -->
+          <div
+            class="bg-white/70 p-4 sm:p-5 rounded-2xl border border-cyan-100/60 shadow-xs space-y-3"
+          >
+            <div
+              class="flex items-center gap-2 text-brand-700 font-display font-bold text-sm"
+            >
+              <span
+                class="w-6 h-6 rounded-full bg-cyan-100 text-brand-600 flex items-center justify-center text-xs font-bold"
+                >1</span
+              >
+              <span class="">Datos de la Propiedad &amp; Cadena Hotelera</span>
+            </div>
+            <div
+              class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3 text-xs"
+            >
+              <div>
+                <label
+                  class="block text-slate-600 font-semibold mb-1"
+                  for="hotel-name"
+                  >Nombre Comercial del Hotel *</label
+                >
+                <input
+                  class="w-full px-3 py-2 rounded-xl bg-white border border-slate-200 focus:border-brand-500 text-slate-800 outline-none"
+                  id="hotel-name"
+                  placeholder="ej. Riviera Maya Grand Oasis"
+                  required=""
+                  type="text"
+                />
+              </div>
+              <div>
+                <label
+                  class="block text-slate-600 font-semibold mb-1"
+                  for="hotel-legal"
+                  >Razón Social / RFC / NIF *</label
+                >
+                <input
+                  class="w-full px-3 py-2 rounded-xl bg-white border border-slate-200 focus:border-brand-500 text-slate-800 outline-none"
+                  id="hotel-legal"
+                  placeholder="ej. AETH890214-HS3"
+                  required=""
+                  type="text"
+                />
+              </div>
+              <div>
+                <label
+                  class="block text-slate-600 font-semibold mb-1"
+                  for="hotel-chain"
+                  >Cadena Hotelera (Opcional)</label
+                >
+                <input
+                  class="w-full px-3 py-2 rounded-xl bg-white border border-slate-200 focus:border-brand-500 text-slate-800 outline-none"
+                  id="hotel-chain"
+                  placeholder="Independiente o Grupo"
+                  type="text"
+                />
+              </div>
+              <div>
+                <label
+                  class="block text-slate-600 font-semibold mb-1"
+                  for="hotel-category"
+                  >Categoría de Alojamiento *</label
+                >
+                <select
+                  class="w-full px-3 py-2 rounded-xl bg-white border border-slate-200 focus:border-brand-500 text-slate-800 outline-none"
+                  id="hotel-category"
+                >
+                  <option>Resort de Playa Todo Incluido</option>
+                  <option>Hotel Boutique de Lujo</option>
+                  <option>Hotel 5 Estrellas Ejecutivo</option>
+                  <option>Hotel 4 Estrellas</option>
+                  <option>Eco-Resort / Cabañas</option>
+                </select>
+              </div>
+              <div class="sm:col-span-2">
+                <label
+                  class="block text-slate-600 font-semibold mb-1"
+                  for="hotel-website"
+                  >Sitio Web Oficial</label
+                >
+                <input
+                  class="w-full px-3 py-2 rounded-xl bg-white border border-slate-200 focus:border-brand-500 text-slate-800 outline-none"
+                  id="hotel-website"
+                  placeholder="https://www.tu-hotel.com"
+                  type="url"
+                />
+              </div>
+            </div>
+          </div>
+          <!-- Sección 2: Ubicación & Contacto -->
+          <div
+            class="bg-white/70 p-4 sm:p-5 rounded-2xl border border-cyan-100/60 shadow-xs space-y-3"
+          >
+            <div
+              class="flex items-center gap-2 text-brand-700 font-display font-bold text-sm"
+            >
+              <span
+                class="w-6 h-6 rounded-full bg-cyan-100 text-brand-600 flex items-center justify-center text-xs font-bold"
+                >2</span
+              >
+              <span class="">Ubicación Geográfica &amp; Contacto Oficial</span>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs">
+              <div>
+                <label
+                  class="block text-slate-600 font-semibold mb-1"
+                  for="hotel-destination"
+                  >Destino Turístico / Ciudad *</label
+                >
+                <input
+                  class="w-full px-3 py-2 rounded-xl bg-white border border-slate-200 focus:border-brand-500 text-slate-800 outline-none"
+                  id="hotel-destination"
+                  placeholder="ej. Riviera Maya, Quintana Roo"
+                  required=""
+                  type="text"
+                />
+              </div>
+              <div>
+                <label
+                  class="block text-slate-600 font-semibold mb-1"
+                  for="hotel-phone"
+                  >Teléfono de Central de Reservaciones *</label
+                >
+                <input
+                  class="w-full px-3 py-2 rounded-xl bg-white border border-slate-200 focus:border-brand-500 text-slate-800 outline-none"
+                  id="hotel-phone"
+                  placeholder="+52 (998) 450-8900"
+                  required=""
+                  type="tel"
+                />
+              </div>
+              <div class="sm:col-span-2">
+                <label
+                  class="block text-slate-600 font-semibold mb-1"
+                  for="hotel-address"
+                  >Dirección Física Completa *</label
+                >
+                <input
+                  class="w-full px-3 py-2 rounded-xl bg-white border border-slate-200 focus:border-brand-500 text-slate-800 outline-none"
+                  id="hotel-address"
+                  placeholder="Km 298 Carretera Federal Chetumal-Puerto Juárez, Solidaridad"
+                  required=""
+                  type="text"
+                />
+              </div>
+            </div>
+          </div>
+          <!-- Sección 3: Capacidad & Configuración Operativa -->
+          <div
+            class="bg-white/70 p-4 sm:p-5 rounded-2xl border border-cyan-100/60 shadow-xs space-y-3"
+          >
+            <div
+              class="flex items-center gap-2 text-brand-700 font-display font-bold text-sm"
+            >
+              <span
+                class="w-6 h-6 rounded-full bg-cyan-100 text-brand-600 flex items-center justify-center text-xs font-bold"
+                >3</span
+              >
+              <span class=""
+                >Capacidad &amp; Configuración de Servicios Operativos</span
+              >
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs">
+              <div>
+                <label
+                  class="block text-slate-600 font-semibold mb-1"
+                  for="hotel-rooms"
+                  >Total Habitaciones / Cabañas / Villas *</label
+                >
+                <input
+                  class="w-full px-3 py-2 rounded-xl bg-white border border-slate-200 focus:border-brand-500 text-slate-800 outline-none"
+                  id="hotel-rooms"
+                  min="1"
+                  placeholder="ej. 150"
+                  required=""
+                  type="number"
+                />
+              </div>
+              <div>
+                <label
+                  class="block text-slate-600 font-semibold mb-1"
+                  for="hotel-currency"
+                  >Moneda Principal de Facturación *</label
+                >
+                <select
+                  class="w-full px-3 py-2 rounded-xl bg-white border border-slate-200 focus:border-brand-500 text-slate-800 outline-none"
+                  id="hotel-currency"
+                >
+                  <option value="USD">USD ($) - Dólar Estadounidense</option>
+                  <option value="MXN">MXN ($) - Peso Mexicano</option>
+                  <option value="EUR">EUR (€) - Euro</option>
+                </select>
+              </div>
+            </div>
+            <div>
+              <label class="block text-slate-600 font-semibold mb-1.5 text-xs"
+                >Áreas de Servicio y Módulos a Activar:</label
+              >
+              <div
+                class="grid grid-cols-2 sm:grid-cols-4 gap-2 text-xs text-slate-700"
+              >
+                <label
+                  class="flex items-center gap-1.5 p-2 bg-white rounded-lg border border-slate-200 cursor-pointer hover:border-brand-300"
+                >
+                  <input
+                    checked=""
+                    class="rounded text-brand-500 focus:ring-brand-400"
+                    type="checkbox"
+                  />
+                  <span class="">Alberca &amp; Beach Club</span>
+                </label>
+                <label
+                  class="flex items-center gap-1.5 p-2 bg-white rounded-lg border border-slate-200 cursor-pointer hover:border-brand-300"
+                >
+                  <input
+                    checked=""
+                    class="rounded text-brand-500 focus:ring-brand-400"
+                    type="checkbox"
+                  />
+                  <span class="">Restaurantes &amp; Bares</span>
+                </label>
+                <label
+                  class="flex items-center gap-1.5 p-2 bg-white rounded-lg border border-slate-200 cursor-pointer hover:border-brand-300"
+                >
+                  <input
+                    checked=""
+                    class="rounded text-brand-500 focus:ring-brand-400"
+                    type="checkbox"
+                  />
+                  <span class="">Spa &amp; Bienestar</span>
+                </label>
+                <label
+                  class="flex items-center gap-1.5 p-2 bg-white rounded-lg border border-slate-200 cursor-pointer hover:border-brand-300"
+                >
+                  <input
+                    checked=""
+                    class="rounded text-brand-500 focus:ring-brand-400"
+                    type="checkbox"
+                  />
+                  <span class="">Mantenimiento Hotelero</span>
+                </label>
+              </div>
+            </div>
+          </div>
+          <!-- Sección 4: Administrador Principal -->
+          <div
+            class="bg-white/70 p-4 sm:p-5 rounded-2xl border border-cyan-100/60 shadow-xs space-y-3"
+          >
+            <div
+              class="flex items-center gap-2 text-brand-700 font-display font-bold text-sm"
+            >
+              <span
+                class="w-6 h-6 rounded-full bg-cyan-100 text-brand-600 flex items-center justify-center text-xs font-bold"
+                >4</span
+              >
+              <span class=""
+                >Cuenta del Administrador General Principal (SuperAdmin)</span
+              >
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 text-xs">
+              <div>
+                <label
+                  class="block text-slate-600 font-semibold mb-1"
+                  for="admin-fullname"
+                  >Nombre y Apellido *</label
+                >
+                <input
+                  class="w-full px-3 py-2 rounded-xl bg-white border border-slate-200 focus:border-brand-500 text-slate-800 outline-none"
+                  id="admin-fullname"
+                  placeholder="ej. Lic. Alejandro Garza"
+                  required=""
+                  type="text"
+                />
+              </div>
+              <div>
+                <label
+                  class="block text-slate-600 font-semibold mb-1"
+                  for="admin-email"
+                  >Correo Electrónico Directo *</label
+                >
+                <input
+                  class="w-full px-3 py-2 rounded-xl bg-white border border-slate-200 focus:border-brand-500 text-slate-800 outline-none"
+                  id="admin-email"
+                  placeholder="agarza@propiedad.com"
+                  required=""
+                  type="email"
+                />
+              </div>
+              <div>
+                <label
+                  class="block text-slate-600 font-semibold mb-1"
+                  for="admin-2fa"
+                  >Teléfono Móvil (2FA / Web3 Key) *</label
+                >
+                <input
+                  class="w-full px-3 py-2 rounded-xl bg-white border border-slate-200 focus:border-brand-500 text-slate-800 outline-none"
+                  id="admin-2fa"
+                  placeholder="+52 1 998 123 4567"
+                  required=""
+                  type="tel"
+                />
+              </div>
+            </div>
+          </div>
+          <!-- Botón de Envío -->
+          <div class="pt-2">
+            <button
+              class="w-full h-13 glass-button text-white font-display font-bold text-sm tracking-wider uppercase rounded-2xl flex items-center justify-center gap-2 shadow-xl cursor-pointer"
+              type="submit"
+            >
+              <svg
+                class="w-5 h-5"
+                fill="none"
+                stroke="currentColor"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2.2"
+                ></path>
+              </svg>
+              <span class="">Crear Cuenta Hotelera y Configurar PMS</span>
+            </button>
+          </div>
+          <div class="text-center text-xs text-slate-500">
+            ¿Ya tienes tu propiedad activa?
+            <button
+              class="font-semibold text-brand-600 hover:text-brand-700 hover:underline transition ml-1"
+              data-switch-modal="login-modal"
+              type="button"
+            >
+              Acceder al sistema aquí
+            </button>
+          </div>
+        </form>
+      </div>
+    </div>
+    <!-- END: MODALS SYSTEM -->
+    <!-- BEGIN: ClientScripts -->
+    <script data-purpose="interaction-handlers" type="text/plain">
+      document.addEventListener("DOMContentLoaded", () => {
+        // Basic interaction feedback for interactive mock buttons
+        const bookingButtons = document.querySelectorAll(
+          'section#reservaciones button[type="submit"], button[aria-label="Anterior"], button[aria-label="Siguiente"]',
+        );
+        bookingButtons.forEach((btn) => {
+          btn.addEventListener("click", (e) => {
+            if (btn.getAttribute("type") === "submit") {
+              e.preventDefault();
+              btn.classList.add("scale-95");
+              setTimeout(() => {
+                btn.classList.remove("scale-95");
+                alert(
+                  "Consulta de disponibilidad enviada al motor Aetheria PMS.",
+                );
+              }, 150);
+            }
+          });
+        });
+
+        // ===================================
+        // MODAL MANAGER SYSTEM
+        // ===================================
+        const backdrop = document.getElementById("modal-backdrop");
+        const modals = {
+          "login-modal": document.getElementById("login-modal"),
+          "recovery-modal": document.getElementById("recovery-modal"),
+          "register-modal": document.getElementById("register-modal"),
+        };
+
+        let activeModalId = null;
+
+        function openModal(id) {
+          if (!modals[id]) return;
+
+          // Hide currently open modal if switching
+          if (activeModalId && modals[activeModalId]) {
+            modals[activeModalId].classList.add(
+              "hidden",
+              "opacity-0",
+              "scale-95",
+            );
+            modals[activeModalId].classList.remove("opacity-100", "scale-100");
+          }
+
+          activeModalId = id;
+          const targetModal = modals[id];
+
+          // Show backdrop
+          backdrop.classList.remove("pointer-events-none", "opacity-0");
+          backdrop.classList.add("pointer-events-auto", "opacity-100");
+          document.body.classList.add("overflow-hidden");
+
+          // Reveal modal
+          targetModal.classList.remove("hidden");
+          setTimeout(() => {
+            targetModal.classList.remove("opacity-0", "scale-95");
+            targetModal.classList.add("opacity-100", "scale-100");
+          }, 20);
+        }
+
+        function closeModal() {
+          if (!activeModalId) return;
+          const currentModal = modals[activeModalId];
+
+          currentModal.classList.remove("opacity-100", "scale-100");
+          currentModal.classList.add("opacity-0", "scale-95");
+
+          backdrop.classList.remove("opacity-100");
+          backdrop.classList.add("opacity-0");
+
+          setTimeout(() => {
+            currentModal.classList.add("hidden");
+            backdrop.classList.remove("pointer-events-auto");
+            backdrop.classList.add("pointer-events-none");
+            document.body.classList.remove("overflow-hidden");
+            activeModalId = null;
+          }, 250);
+        }
+
+        // Triggers for opening modals
+        document.querySelectorAll("[data-open-modal]").forEach((trigger) => {
+          trigger.addEventListener("click", (e) => {
+            e.preventDefault();
+            const targetId = trigger.getAttribute("data-open-modal");
+            openModal(targetId);
+          });
+        });
+
+        // Triggers for switching between modals
+        document.querySelectorAll("[data-switch-modal]").forEach((trigger) => {
+          trigger.addEventListener("click", (e) => {
+            e.preventDefault();
+            const targetId = trigger.getAttribute("data-switch-modal");
+            openModal(targetId);
+          });
+        });
+
+        // Close buttons
+        document.querySelectorAll("[data-close-modal]").forEach((btn) => {
+          btn.addEventListener("click", closeModal);
+        });
+
+        // Close when clicking directly on the backdrop (outside modal)
+        backdrop.addEventListener("click", (e) => {
+          if (e.target === backdrop) {
+            closeModal();
+          }
+        });
+
+        // Close on Escape key
+        window.addEventListener("keydown", (e) => {
+          if (e.key === "Escape" && activeModalId) {
+            closeModal();
+          }
+        });
+
+        // Role Pill Selector in Login Modal
+        const rolePills = document.querySelectorAll(".role-pill");
+        const selectedRoleInput = document.getElementById(
+          "selected-role-input",
+        );
+        rolePills.forEach((pill) => {
+          pill.addEventListener("click", () => {
+            rolePills.forEach((p) => p.classList.remove("active"));
+            pill.classList.add("active");
+            if (selectedRoleInput) {
+              selectedRoleInput.value = pill.getAttribute("data-role");
+            }
+          });
+        });
+
+        // Toggle password visibility
+        const togglePassBtn = document.getElementById("toggle-password-btn");
+        const passInput = document.getElementById("login-password");
+        if (togglePassBtn && passInput) {
+          togglePassBtn.addEventListener("click", () => {
+            const isPass = passInput.type === "password";
+            passInput.type = isPass ? "text" : "password";
+            togglePassBtn.classList.toggle("text-brand-600", isPass);
+          });
+        }
+
+        // Action mock feedbacks
+        const formLogin = document.getElementById("form-login");
+        if (formLogin) {
+          formLogin.addEventListener("submit", (e) => {
+            e.preventDefault();
+            const role = selectedRoleInput
+              ? selectedRoleInput.value
+              : "Usuario";
+            alert(`Iniciando sesión segura Web 3.0 para el perfil: ${role}`);
+            closeModal();
+          });
+        }
+
+        const formRecovery = document.getElementById("form-recovery");
+        if (formRecovery) {
+          formRecovery.addEventListener("submit", (e) => {
+            e.preventDefault();
+            alert(
+              "Enlace de recuperación y llave criptográfica temporal enviados al correo registrado.",
+            );
+            closeModal();
+          });
+        }
+
+        const formRegister = document.getElementById("form-register-hotel");
+        if (formRegister) {
+          formRegister.addEventListener("submit", (e) => {
+            e.preventDefault();
+            const hotelName =
+              document.getElementById("hotel-name").value || "la propiedad";
+            alert(
+              `¡Propiedad "${hotelName}" registrada con éxito! El entorno HotelSysPro ER se está inicializando.`,
+            );
+            closeModal();
+          });
+        }
+      });
+    </script>
+    <!-- END: ClientScripts -->
+    <script defer src="assets/js/validation.js"></script>
+    <script defer src="assets/js/landing.js"></script>
+  </body>
+</html>
