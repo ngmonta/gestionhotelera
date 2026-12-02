@@ -1,0 +1,2575 @@
+<!doctype html>
+<html lang="es" style="">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <link href="../assets/css/styles.css" rel="stylesheet" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200"
+      rel="stylesheet"
+    />
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+      rel="stylesheet"
+    />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "on-secondary-fixed-variant": "#004b73",
+              "surface-container-low": "#f2f3ff",
+              outline: "#6c797d",
+              "surface-variant": "#dae2fd",
+              "on-tertiary-fixed-variant": "#004c69",
+              "secondary-container": "#5bb8fe",
+              error: "#ba1a1a",
+              "inverse-primary": "#38d8f8",
+              tertiary: "#00668a",
+              "on-surface-variant": "#3c494d",
+              "on-primary-fixed-variant": "#004e5c",
+              "on-tertiary-fixed": "#001e2c",
+              "surface-container-high": "#e2e7ff",
+              "on-background": "#131b2e",
+              "tertiary-container": "#3dc0fb",
+              "surface-container-highest": "#dae2fd",
+              "on-tertiary": "#ffffff",
+              "on-secondary-container": "#00476e",
+              "on-error": "#ffffff",
+              "inverse-on-surface": "#eef0ff",
+              "on-error-container": "#93000a",
+              "outline-variant": "#bbc9cd",
+              background: "#faf8ff",
+              "surface-container-lowest": "#ffffff",
+              "secondary-fixed": "#cce5ff",
+              "surface-container": "#eaedff",
+              "primary-fixed": "#abedff",
+              "surface-bright": "#faf8ff",
+              "tertiary-fixed-dim": "#7bd0ff",
+              "primary-container": "#00c5e5",
+              "surface-dim": "#d2d9f4",
+              "error-container": "#ffdad6",
+              "on-surface": "#131b2e",
+              "on-primary-container": "#004d5b",
+              primary: "#00687a",
+              "on-primary": "#ffffff",
+              surface: "#faf8ff",
+              "tertiary-fixed": "#c4e7ff",
+              "on-secondary-fixed": "#001d31",
+              "surface-tint": "#00687a",
+              "secondary-fixed-dim": "#93ccff",
+              "primary-fixed-dim": "#38d8f8",
+              secondary: "#006398",
+              "inverse-surface": "#283044",
+              "on-primary-fixed": "#001f26",
+              "on-tertiary-container": "#004b68",
+              "on-secondary": "#ffffff",
+            },
+            borderRadius: {
+              DEFAULT: "1rem",
+              lg: "2rem",
+              xl: "3rem",
+              full: "9999px",
+            },
+            spacing: {
+              "gutter-tablet": "1.5rem",
+              "spacing-2xl": "3rem",
+              "gutter-desktop": "2rem",
+              "spacing-3xs": "0.125rem",
+              "spacing-3xl": "4rem",
+              "spacing-md": "1rem",
+              "spacing-4xl": "6rem",
+              "spacing-xs": "0.5rem",
+              "container-max": "80rem",
+              "gutter-mobile": "1rem",
+              "spacing-xl": "2rem",
+              "spacing-sm": "0.75rem",
+              "spacing-lg": "1.5rem",
+              "spacing-2xs": "0.25rem",
+            },
+            fontFamily: {
+              "headline-md": ["Plus Jakarta Sans"],
+              "headline-xl-mobile": ["Plus Jakarta Sans"],
+              "label-lg": ["Plus Jakarta Sans"],
+              "headline-xl": ["Plus Jakarta Sans"],
+              "headline-lg-mobile": ["Plus Jakarta Sans"],
+              "body-sm": ["Plus Jakarta Sans"],
+              "label-sm": ["Plus Jakarta Sans"],
+              "body-lg": ["Plus Jakarta Sans"],
+              "headline-lg": ["Plus Jakarta Sans"],
+              "label-md": ["Plus Jakarta Sans"],
+              "body-md": ["Plus Jakarta Sans"],
+              "headline-sm": ["Plus Jakarta Sans"],
+            },
+            fontSize: {
+              "headline-md": [
+                "28px",
+                {
+                  lineHeight: "36px",
+                  letterSpacing: "-0.01em",
+                  fontWeight: "600",
+                },
+              ],
+              "headline-xl-mobile": [
+                "36px",
+                {
+                  lineHeight: "44px",
+                  letterSpacing: "-0.02em",
+                  fontWeight: "700",
+                },
+              ],
+              "label-lg": [
+                "15px",
+                {
+                  lineHeight: "20px",
+                  letterSpacing: "0.02em",
+                  fontWeight: "600",
+                },
+              ],
+              "headline-xl": [
+                "56px",
+                {
+                  lineHeight: "64px",
+                  letterSpacing: "-0.03em",
+                  fontWeight: "700",
+                },
+              ],
+              "headline-lg-mobile": [
+                "28px",
+                {
+                  lineHeight: "36px",
+                  letterSpacing: "-0.01em",
+                  fontWeight: "600",
+                },
+              ],
+              "body-sm": [
+                "13px",
+                {
+                  lineHeight: "20px",
+                  letterSpacing: "0.01em",
+                  fontWeight: "400",
+                },
+              ],
+              "label-sm": [
+                "11px",
+                {
+                  lineHeight: "16px",
+                  letterSpacing: "0.06em",
+                  fontWeight: "700",
+                },
+              ],
+              "body-lg": [
+                "18px",
+                { lineHeight: "28px", letterSpacing: "0em", fontWeight: "400" },
+              ],
+              "headline-lg": [
+                "40px",
+                {
+                  lineHeight: "48px",
+                  letterSpacing: "-0.02em",
+                  fontWeight: "600",
+                },
+              ],
+              "label-md": [
+                "13px",
+                {
+                  lineHeight: "18px",
+                  letterSpacing: "0.03em",
+                  fontWeight: "600",
+                },
+              ],
+              "body-md": [
+                "15px",
+                { lineHeight: "24px", letterSpacing: "0em", fontWeight: "400" },
+              ],
+              "headline-sm": [
+                "20px",
+                { lineHeight: "28px", letterSpacing: "0em", fontWeight: "600" },
+              ],
+            },
+          },
+        },
+      };
+    </script>
+  </head>
+  <body
+    class="bg-background font-body-md text-body-md text-on-surface antialiased"
+  >
+    <aside
+      class="fixed left-0 top-0 h-full w-72 z-50 flex flex-col justify-between shadow-2xl"
+      style="
+        background: linear-gradient(
+          rgb(8, 47, 73) 0%,
+          rgba(14, 116, 144, 0.85) 50%,
+          rgb(15, 23, 42) 100%
+        );
+        backdrop-filter: blur(20px);
+        border-right: 1px solid rgba(56, 189, 248, 0.2);
+        box-shadow: rgba(0, 0, 0, 0.25) 4px 0px 24px;
+      "
+    >
+      <div class="flex flex-col">
+        <!-- Logo & Brand Header -->
+        <div
+          class="px-spacing-lg pt-spacing-lg pb-spacing-md flex items-center gap-spacing-xs"
+        >
+          <div
+            class="w-9 h-9 rounded-DEFAULT bg-gradient-to-tr from-primary to-primary-container flex items-center justify-center shadow-[0_10px_25px_-5px_rgba(0,197,229,0.4)] ring-1 ring-white/20"
+          >
+            <span class="material-symbols-outlined text-white text-[22px]"
+              >apartment</span
+            >
+          </div>
+          <div>
+            <span
+              class="font-headline-sm text-headline-sm font-bold tracking-tight text-white block leading-none drop-shadow-sm"
+              >AETHERIA</span
+            >
+            <span
+              class="font-label-sm text-label-sm font-bold tracking-widest text-primary-fixed-dim block mt-spacing-3xs"
+              >HOSPITALITY OS</span
+            >
+          </div>
+        </div>
+
+        <!-- Node Status Badge -->
+        <div class="px-spacing-lg py-spacing-xs">
+          <div
+            class="p-spacing-xs rounded-DEFAULT flex items-center justify-between"
+            style="
+              background: rgba(255, 255, 255, 0.08);
+              border: 1px solid rgba(56, 189, 248, 0.25);
+              backdrop-filter: blur(12px);
+            "
+          >
+            <div class="flex items-center gap-spacing-2xs">
+              <span
+                class="w-2 h-2 rounded-full bg-primary-fixed-dim animate-pulse"
+              ></span>
+              <span
+                class="font-label-sm text-label-sm text-cyan-100 font-semibold"
+                >Red Web 3.0 Node</span
+              >
+            </div>
+            <span
+              class="font-label-sm text-label-sm text-white font-bold px-spacing-2xs py-spacing-3xs rounded-full"
+              style="
+                background: rgba(0, 197, 229, 0.25);
+                border: 1px solid rgba(0, 197, 229, 0.4);
+              "
+              >v2.4.1</span
+            >
+          </div>
+        </div>
+
+        <!-- Navigation Links -->
+        <nav class="flex flex-col gap-spacing-3xs px-spacing-sm mt-spacing-xs">
+          <!-- Active Item: Gestión de Usuarios -->
+          <a
+            class="flex items-center gap-spacing-sm px-spacing-md py-spacing-xs rounded-DEFAULT font-semibold transition-all"
+            data-path="gestion-de-usuarios"
+            href="#"
+            style="
+              background: linear-gradient(
+                90deg,
+                rgba(0, 197, 229, 0.28) 0%,
+                rgba(14, 116, 144, 0.35) 100%
+              );
+              border: 1px solid rgba(56, 189, 248, 0.45);
+              color: #ffffff;
+              box-shadow: 0 4px 20px rgba(0, 197, 229, 0.25);
+            "
+          >
+            <span
+              class="material-symbols-outlined text-[20px] text-primary-fixed-dim"
+              >manage_accounts</span
+            >
+            <span class="font-label-md text-label-md text-white font-bold"
+              >Gestión de Usuarios</span
+            >
+          </a>
+          <a
+            class="flex items-center gap-spacing-sm px-spacing-md py-spacing-xs rounded-DEFAULT text-cyan-100/75 hover:text-white transition-all group"
+            data-path="reservas-y-check-in-out"
+            href="#"
+            style="transition: all 0.2s ease"
+            onmouseover="this.style.background = 'rgba(255,255,255,0.08)'"
+            onmouseout="this.style.background = 'transparent'"
+          >
+            <span
+              class="material-symbols-outlined text-cyan-200/70 group-hover:text-primary-fixed-dim transition-colors text-[20px]"
+              >hotel</span
+            >
+            <span class="font-label-md text-label-md font-medium"
+              >Reservas y Check-in/out</span
+            >
+          </a>
+          <a
+            class="flex items-center gap-spacing-sm px-spacing-md py-spacing-xs rounded-DEFAULT text-cyan-100/75 hover:text-white transition-all group"
+            data-path="gestion-de-habitaciones"
+            href="GestionHabitaciones.html"
+            style="transition: all 0.2s ease"
+            onmouseover="this.style.background = 'rgba(255,255,255,0.08)'"
+            onmouseout="this.style.background = 'transparent'"
+          >
+            <span
+              class="material-symbols-outlined text-cyan-200/70 group-hover:text-primary-fixed-dim transition-colors text-[20px]"
+              >meeting_room</span
+            >
+            <span class="font-label-md text-label-md font-medium"
+              >Gestión de Habitaciones</span
+            >
+          </a>
+          <a
+            class="flex items-center gap-spacing-sm px-spacing-md py-spacing-xs rounded-DEFAULT text-cyan-100/75 hover:text-white transition-all group"
+            data-path="facturacion-y-pagos"
+            href="#"
+            style="transition: all 0.2s ease"
+            onmouseover="this.style.background = 'rgba(255,255,255,0.08)'"
+            onmouseout="this.style.background = 'transparent'"
+          >
+            <span
+              class="material-symbols-outlined text-cyan-200/70 group-hover:text-primary-fixed-dim transition-colors text-[20px]"
+              >account_balance_wallet</span
+            >
+            <span class="font-label-md text-label-md font-medium"
+              >Facturación y Pagos</span
+            >
+          </a>
+          <a
+            class="flex items-center gap-spacing-sm px-spacing-md py-spacing-xs rounded-DEFAULT text-cyan-100/75 hover:text-white transition-all group"
+            data-path="servicios-adicionales"
+            href="#"
+            style="transition: all 0.2s ease"
+            onmouseover="this.style.background = 'rgba(255,255,255,0.08)'"
+            onmouseout="this.style.background = 'transparent'"
+          >
+            <span
+              class="material-symbols-outlined text-cyan-200/70 group-hover:text-primary-fixed-dim transition-colors text-[20px]"
+              >spa</span
+            >
+            <span class="font-label-md text-label-md font-medium"
+              >Servicios Adicionales</span
+            >
+          </a>
+          <a
+            class="flex items-center gap-spacing-sm px-spacing-md py-spacing-xs rounded-DEFAULT text-cyan-100/75 hover:text-white transition-all group"
+            data-path="reportes-e-inteligencia-de-negocio"
+            href="#"
+            style="transition: all 0.2s ease"
+            onmouseover="this.style.background = 'rgba(255,255,255,0.08)'"
+            onmouseout="this.style.background = 'transparent'"
+          >
+            <span
+              class="material-symbols-outlined text-cyan-200/70 group-hover:text-primary-fixed-dim transition-colors text-[20px]"
+              >analytics</span
+            >
+            <span class="font-label-md text-label-md font-medium"
+              >Reportes e Inteligencia</span
+            >
+          </a>
+          <a
+            class="flex items-center gap-spacing-sm px-spacing-md py-spacing-xs rounded-DEFAULT text-cyan-100/75 hover:text-white transition-all group"
+            data-path="mantenimiento"
+            href="#"
+            style="transition: all 0.2s ease"
+            onmouseover="this.style.background = 'rgba(255,255,255,0.08)'"
+            onmouseout="this.style.background = 'transparent'"
+          >
+            <span
+              class="material-symbols-outlined text-cyan-200/70 group-hover:text-primary-fixed-dim transition-colors text-[20px]"
+              >handyman</span
+            >
+            <span class="font-label-md text-label-md font-medium"
+              >Mantenimiento</span
+            >
+          </a>
+        </nav>
+      </div>
+
+      <!-- Bottom User Profile and Logout -->
+      <div class="p-spacing-md flex flex-col gap-spacing-sm">
+        <div
+          class="rounded-DEFAULT p-spacing-sm"
+          style="
+            background: rgba(255, 255, 255, 0.07);
+            border: 1px solid rgba(56, 189, 248, 0.2);
+            backdrop-filter: blur(16px);
+          "
+        >
+          <div class="flex items-center justify-between mb-spacing-xs">
+            <div class="flex items-center gap-spacing-2xs">
+              <span class="w-2 h-2 rounded-full bg-emerald-400"></span>
+              <span
+                class="font-label-sm text-label-sm text-cyan-100/80 font-medium"
+                >En línea</span
+              >
+            </div>
+            <span
+              class="font-label-sm text-label-sm text-cyan-100 font-bold px-spacing-2xs py-spacing-3xs rounded-full"
+              style="
+                background: rgba(0, 197, 229, 0.25);
+                border: 1px solid rgba(0, 197, 229, 0.35);
+              "
+              >Riviera Maya</span
+            >
+          </div>
+          <div class="flex items-center gap-spacing-xs">
+            <div
+              class="w-9 h-9 rounded-full bg-gradient-to-tr from-primary to-secondary flex items-center justify-center shrink-0 ring-1 ring-white/30"
+            >
+              <span class="material-symbols-outlined text-white text-[20px]"
+                >shield_person</span
+              >
+            </div>
+            <div class="flex flex-col min-w-0 flex-1">
+              <span
+                class="font-label-md text-label-md font-semibold text-white truncate"
+                >Valeria Santos</span
+              >
+              <span
+                class="font-label-sm text-label-sm text-cyan-200/70 truncate"
+                >Administrador General</span
+              >
+            </div>
+          </div>
+        </div>
+        <button
+          class="w-full flex items-center justify-center gap-spacing-xs py-spacing-xs px-spacing-sm rounded-DEFAULT text-cyan-100/80 hover:text-white transition-all"
+          data-logout
+          type="button"
+          style="
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+          "
+          onmouseover="this.style.background = 'rgba(255, 255, 255, 0.12)'"
+          onmouseout="this.style.background = 'rgba(255, 255, 255, 0.05)'"
+        >
+          <span class="material-symbols-outlined text-[18px] text-cyan-200"
+            >logout</span
+          >
+          <span class="font-label-md text-label-md font-semibold"
+            >Cerrar Sesión</span
+          >
+        </button>
+      </div>
+    </aside>
+    <div class="pl-72">
+      <header
+        class="fixed top-0 left-72 right-0 h-16 bg-surface-container-lowest/75 backdrop-blur-xl z-40 flex items-center justify-between px-gutter-desktop shadow-[0_1px_8px_rgba(0,0,0,0.03)]"
+      >
+        <div class="flex items-center gap-spacing-md flex-1 max-w-xl">
+          <div
+            class="flex items-center gap-spacing-2xs text-on-surface-variant"
+          >
+            <span
+              class="font-label-sm text-label-sm font-semibold uppercase tracking-wider"
+              >PMS</span
+            ><span class="material-symbols-outlined text-[14px]"
+              >chevron_right</span
+            ><span class="font-label-sm text-label-sm font-bold text-on-surface"
+              >Riviera Maya Hub</span
+            >
+          </div>
+          <div class="relative flex-1">
+            <span
+              class="material-symbols-outlined absolute left-spacing-sm top-1/2 -translate-y-1/2 text-outline text-[18px]"
+              >search</span
+            ><input
+              class="w-full pl-9 pr-spacing-sm py-spacing-2xs rounded-full bg-surface-container-low/60 text-on-surface placeholder:text-outline font-body-sm text-body-sm focus:outline-none focus:ring-2 focus:ring-primary/20"
+              placeholder="Buscar habitación, huésped, contrato Web3 o reserva..."
+              type="text"
+            />
+          </div>
+        </div>
+        <div class="flex items-center gap-spacing-sm">
+          <div
+            class="hidden lg:flex items-center gap-spacing-2xs px-spacing-sm py-spacing-2xs bg-surface-container-low rounded-full"
+          >
+            <span class="w-2 h-2 rounded-full bg-primary animate-ping"></span
+            ><span
+              class="font-label-sm text-label-sm text-on-surface-variant font-medium"
+              >Red Web 3.0 Sincronizada</span
+            >
+          </div>
+          <button
+            class="relative p-spacing-xs rounded-full hover:bg-surface-container-high text-on-surface-variant hover:text-on-surface transition-colors"
+          >
+            <span class="material-symbols-outlined text-[20px]"
+              >notifications</span
+            ><span
+              class="absolute top-1 right-1 w-2 h-2 rounded-full bg-error"
+            ></span></button
+          ><button
+            class="flex items-center gap-spacing-2xs px-spacing-md py-spacing-xs rounded-full bg-gradient-to-r from-primary to-primary-container text-on-primary font-label-md text-label-md font-bold shadow-[0_10px_25px_-5px_rgba(0,197,229,0.35)] hover:shadow-[0_12px_28px_-5px_rgba(0,197,229,0.5)] transition-all"
+          >
+            <span class="material-symbols-outlined text-[18px]">add</span
+            ><span class="">Nueva Reserva</span>
+          </button>
+          <div
+            class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"
+          >
+            <span class="material-symbols-outlined text-on-primary text-[18px]"
+              >person</span
+            >
+          </div>
+        </div>
+      </header>
+      <main class="w-full pt-16 px-gutter-desktop pb-spacing-2xl">
+        <div class="flex flex-col w-full pb-spacing-3xl">
+          <!-- BREADCRUMBS & SECTION HEADER -->
+          <div
+            class="flex flex-col md:flex-row md:items-center justify-between gap-spacing-md mb-spacing-xl"
+          >
+            <div class="flex flex-col">
+              <div
+                class="flex items-center gap-spacing-2xs text-on-surface-variant mb-spacing-2xs"
+              >
+                <span
+                  class="font-label-sm text-label-sm font-semibold tracking-wider uppercase text-primary"
+                  >PMS</span
+                >
+                <span class="material-symbols-outlined text-[14px]"
+                  >chevron_right</span
+                >
+                <span
+                  class="font-label-sm text-label-sm text-on-surface-variant font-medium"
+                  >Administración</span
+                >
+                <span class="material-symbols-outlined text-[14px]"
+                  >chevron_right</span
+                >
+                <span
+                  class="font-label-sm text-label-sm font-bold text-on-surface"
+                  >Gestión de Usuarios</span
+                >
+              </div>
+              <h1
+                class="font-headline-md text-headline-md text-on-surface font-bold tracking-tight"
+              >
+                Gestión de Usuarios y Accesos
+              </h1>
+              <p
+                class="font-body-sm text-body-sm text-on-surface-variant mt-spacing-3xs max-w-2xl"
+              >
+                Administración centralizada de personal operativo, roles
+                hoteleros RBAC, contratos inteligentes Web 3.0 y credenciales
+                digitales NFC en Riviera Maya Hub.
+              </p>
+            </div>
+            <!-- ACTIONS -->
+            <div class="flex items-center gap-spacing-xs flex-wrap">
+              <button
+                class="flex items-center gap-spacing-xs px-spacing-md py-spacing-xs rounded-full bg-surface-container-lowest text-on-surface font-label-md text-label-md font-semibold shadow-sm hover:bg-surface-container-high transition-all"
+              >
+                <span class="material-symbols-outlined text-[18px] text-primary"
+                  >file_download</span
+                >
+                <span class="">Exportar CSV</span>
+              </button>
+              <button
+                class="flex items-center gap-spacing-xs px-spacing-lg py-spacing-xs rounded-full bg-gradient-to-r from-primary to-primary-container text-on-primary font-label-md text-label-md font-bold shadow-[0_10px_25px_-5px_rgba(0,197,229,0.4)] hover:shadow-[0_12px_28px_-5px_rgba(0,197,229,0.55)] transition-all"
+                id="btnOpenCreate"
+              >
+                <span class="material-symbols-outlined text-[20px]"
+                  >person_add</span
+                >
+                <span class="">+ Nuevo Usuario</span>
+              </button>
+            </div>
+          </div>
+          <!-- KPI SUMMARY CARDS -->
+          <div
+            class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-spacing-md mb-spacing-xl"
+          >
+            <!-- Card 1 -->
+            <div
+              class="p-spacing-lg rounded-2xl bg-surface-container-lowest shadow-[0_12px_30px_-10px_rgba(0,0,0,0.04)] flex flex-col justify-between relative overflow-hidden group"
+            >
+              <div
+                class="absolute -right-4 -top-4 w-24 h-24 rounded-full bg-primary/10 blur-xl group-hover:scale-125 transition-transform"
+              ></div>
+              <div class="flex items-center justify-between mb-spacing-md">
+                <span
+                  class="font-label-sm text-label-sm font-bold tracking-wider text-on-surface-variant uppercase"
+                  >Usuarios Totales</span
+                >
+                <div
+                  class="w-10 h-10 rounded-xl bg-surface-container-low flex items-center justify-center text-primary"
+                >
+                  <span class="material-symbols-outlined text-[22px]"
+                    >group</span
+                  >
+                </div>
+              </div>
+              <div>
+                <div class="flex items-baseline gap-spacing-xs">
+                  <span
+                    class="font-headline-lg text-headline-lg font-bold text-on-surface leading-none"
+                    >48</span
+                  >
+                  <span
+                    class="font-label-sm text-label-sm font-bold text-primary px-spacing-2xs py-spacing-3xs rounded-full bg-primary-fixed"
+                    >+3 este mes</span
+                  >
+                </div>
+                <p
+                  class="font-body-sm text-body-sm text-on-surface-variant mt-spacing-2xs"
+                >
+                  45 activos de tiempo completo
+                </p>
+              </div>
+            </div>
+            <!-- Card 2 -->
+            <div
+              class="p-spacing-lg rounded-2xl bg-surface-container-lowest shadow-[0_12px_30px_-10px_rgba(0,0,0,0.04)] flex flex-col justify-between relative overflow-hidden group"
+            >
+              <div
+                class="absolute -right-4 -top-4 w-24 h-24 rounded-full bg-secondary-container/20 blur-xl group-hover:scale-125 transition-transform"
+              ></div>
+              <div class="flex items-center justify-between mb-spacing-md">
+                <span
+                  class="font-label-sm text-label-sm font-bold tracking-wider text-on-surface-variant uppercase"
+                  >Roles Asignados</span
+                >
+                <div
+                  class="w-10 h-10 rounded-xl bg-surface-container-low flex items-center justify-center text-secondary"
+                >
+                  <span class="material-symbols-outlined text-[22px]"
+                    >badge</span
+                  >
+                </div>
+              </div>
+              <div>
+                <div class="flex items-baseline gap-spacing-xs">
+                  <span
+                    class="font-headline-lg text-headline-lg font-bold text-on-surface leading-none"
+                    >7</span
+                  >
+                  <span
+                    class="font-label-sm text-label-sm font-medium text-on-surface-variant"
+                    >Perfiles de Permisos</span
+                  >
+                </div>
+                <div class="flex gap-1.5 mt-spacing-xs flex-wrap">
+                  <span
+                    class="text-[10px] font-bold px-2 py-0.5 rounded-full bg-surface-container-high text-on-surface-variant"
+                    >Admin (2)</span
+                  >
+                  <span
+                    class="text-[10px] font-bold px-2 py-0.5 rounded-full bg-surface-container-high text-on-surface-variant"
+                    >Recep (16)</span
+                  >
+                  <span
+                    class="text-[10px] font-bold px-2 py-0.5 rounded-full bg-surface-container-high text-on-surface-variant"
+                    >Housekeeping (14)</span
+                  >
+                </div>
+              </div>
+            </div>
+            <!-- Card 3 -->
+            <div
+              class="p-spacing-lg rounded-2xl bg-surface-container-lowest shadow-[0_12px_30px_-10px_rgba(0,0,0,0.04)] flex flex-col justify-between relative overflow-hidden group"
+            >
+              <div
+                class="absolute -right-4 -top-4 w-24 h-24 rounded-full bg-primary-container/20 blur-xl group-hover:scale-125 transition-transform"
+              ></div>
+              <div class="flex items-center justify-between mb-spacing-md">
+                <span
+                  class="font-label-sm text-label-sm font-bold tracking-wider text-on-surface-variant uppercase"
+                  >Wallets Web 3.0</span
+                >
+                <div
+                  class="w-10 h-10 rounded-xl bg-surface-container-low flex items-center justify-center text-primary"
+                >
+                  <span class="material-symbols-outlined text-[22px]"
+                    >token</span
+                  >
+                </div>
+              </div>
+              <div>
+                <div class="flex items-baseline gap-spacing-xs">
+                  <span
+                    class="font-headline-lg text-headline-lg font-bold text-on-surface leading-none"
+                    >42<span
+                      class="text-headline-sm font-semibold text-on-surface-variant"
+                      >/48</span
+                    ></span
+                  >
+                  <span
+                    class="font-label-sm text-label-sm font-bold text-primary px-spacing-2xs py-spacing-3xs rounded-full bg-primary-fixed"
+                    >87.5% Sinc</span
+                  >
+                </div>
+                <div
+                  class="w-full bg-surface-container-low h-1.5 rounded-full mt-spacing-2xs overflow-hidden"
+                >
+                  <div
+                    class="bg-gradient-to-r from-primary to-primary-container h-full rounded-full w-[87.5%]"
+                  ></div>
+                </div>
+              </div>
+            </div>
+            <!-- Card 4 -->
+            <div
+              class="p-spacing-lg rounded-2xl bg-surface-container-lowest shadow-[0_12px_30px_-10px_rgba(0,0,0,0.04)] flex flex-col justify-between relative overflow-hidden group"
+            >
+              <div
+                class="absolute -right-4 -top-4 w-24 h-24 rounded-full bg-tertiary-container/20 blur-xl group-hover:scale-125 transition-transform"
+              ></div>
+              <div class="flex items-center justify-between mb-spacing-md">
+                <span
+                  class="font-label-sm text-label-sm font-bold tracking-wider text-on-surface-variant uppercase"
+                  >Sesiones en Turno</span
+                >
+                <div
+                  class="w-10 h-10 rounded-xl bg-surface-container-low flex items-center justify-center text-tertiary"
+                >
+                  <span class="material-symbols-outlined text-[22px]"
+                    >sensors</span
+                  >
+                </div>
+              </div>
+              <div>
+                <div class="flex items-baseline gap-spacing-xs">
+                  <span
+                    class="font-headline-lg text-headline-lg font-bold text-on-surface leading-none"
+                    >14</span
+                  >
+                  <span
+                    class="flex items-center gap-1 font-label-sm text-label-sm font-semibold text-primary"
+                  >
+                    <span
+                      class="w-2 h-2 rounded-full bg-primary animate-ping"
+                    ></span>
+                    En Tiempo Real
+                  </span>
+                </div>
+                <p
+                  class="font-body-sm text-body-sm text-on-surface-variant mt-spacing-2xs"
+                >
+                  Conexiones autenticadas por Smart Card
+                </p>
+              </div>
+            </div>
+          </div>
+          <!-- MAIN DATA TABLE CONTAINER -->
+          <div
+            class="bg-surface-container-lowest rounded-3xl shadow-[0_20px_40px_-15px_rgba(15,23,42,0.05)] p-spacing-lg flex flex-col gap-spacing-lg"
+          >
+            <!-- CONTROLS & FILTER BAR -->
+            <div
+              class="flex flex-col lg:flex-row lg:items-center justify-between gap-spacing-md pb-spacing-xs"
+            >
+              <!-- Search Input -->
+              <div class="relative flex-1 max-w-md">
+                <span
+                  class="material-symbols-outlined absolute left-spacing-sm top-1/2 -translate-y-1/2 text-outline text-[20px]"
+                  >search</span
+                >
+                <input
+                  class="w-full pl-10 pr-spacing-md py-spacing-xs rounded-full bg-surface-container-low text-on-surface placeholder:text-outline font-body-sm text-body-sm focus:outline-none focus:bg-surface-container-lowest shadow-sm transition-all"
+                  id="searchInput"
+                  placeholder="Buscar por nombre, email, rol, ID o wallet..."
+                  type="text"
+                />
+              </div>
+              <!-- Filters & Page Length -->
+              <div class="flex flex-wrap items-center gap-spacing-sm">
+                <!-- Records selector -->
+                <div class="flex items-center gap-spacing-2xs">
+                  <span
+                    class="font-label-sm text-label-sm text-on-surface-variant font-medium"
+                    >Mostrar</span
+                  >
+                  <select
+                    class="bg-surface-container-low text-on-surface font-label-sm text-label-sm font-semibold rounded-full px-spacing-sm py-spacing-2xs focus:outline-none cursor-pointer"
+                    id="pageSizeSelect"
+                  >
+                    <option value="10">10</option>
+                    <option value="25">25</option>
+                    <option value="50">50</option>
+                  </select>
+                </div>
+                <!-- Role Filter -->
+                <div class="flex items-center gap-spacing-2xs">
+                  <select
+                    class="bg-surface-container-low text-on-surface font-label-sm text-label-sm font-semibold rounded-full px-spacing-md py-spacing-2xs focus:outline-none cursor-pointer"
+                    id="roleFilter"
+                  >
+                    <option value="all">Todos los Roles</option>
+                    <option value="Administrador">Administrador</option>
+                    <option value="Gerente General">Gerente General</option>
+                    <option value="Recepcionista Senior">Recepcionista</option>
+                    <option value="Ama de Llaves Ejecutiva">
+                      Ama de Llaves
+                    </option>
+                    <option value="Técnico de Mantenimiento">
+                      Mantenimiento
+                    </option>
+                    <option value="Contador General">Contador</option>
+                    <option value="Cajera Front Desk">Cajero</option>
+                  </select>
+                </div>
+                <!-- Status Filter -->
+                <div class="flex items-center gap-spacing-2xs">
+                  <select
+                    class="bg-surface-container-low text-on-surface font-label-sm text-label-sm font-semibold rounded-full px-spacing-md py-spacing-2xs focus:outline-none cursor-pointer"
+                    id="statusFilter"
+                  >
+                    <option value="all">Todos los Estados</option>
+                    <option value="En Turno">En Turno</option>
+                    <option value="Activo">Activo</option>
+                    <option value="Inactivo">Inactivo</option>
+                  </select>
+                </div>
+                <button
+                  class="p-spacing-2xs rounded-full hover:bg-surface-container-high text-on-surface-variant transition-colors"
+                  id="resetFilters"
+                  title="Restablecer filtros"
+                >
+                  <span class="material-symbols-outlined text-[20px]"
+                    >restart_alt</span
+                  >
+                </button>
+              </div>
+            </div>
+            <!-- TABLE WRAPPER -->
+            <div class="overflow-x-auto">
+              <table class="w-full text-left align-middle" id="usersTable">
+                <thead>
+                  <tr
+                    class="bg-surface-container-low/70 text-on-surface-variant font-label-sm text-label-sm uppercase tracking-wider"
+                  >
+                    <th
+                      class="py-spacing-sm px-spacing-md rounded-l-xl w-12 text-center"
+                    >
+                      <input
+                        class="rounded w-4 h-4 text-primary focus:ring-0 cursor-pointer"
+                        id="selectAll"
+                        type="checkbox"
+                      />
+                    </th>
+                    <th class="py-spacing-sm px-spacing-md">
+                      Usuario &amp; Identidad
+                    </th>
+                    <th class="py-spacing-sm px-spacing-md">Rol Hotelero</th>
+                    <th class="py-spacing-sm px-spacing-md">Departamento</th>
+                    <th class="py-spacing-sm px-spacing-md">
+                      Smart Wallet / NFC
+                    </th>
+                    <th class="py-spacing-sm px-spacing-md">Estado</th>
+                    <th class="py-spacing-sm px-spacing-md">Último Acceso</th>
+                    <th
+                      class="py-spacing-sm px-spacing-md rounded-r-xl text-right"
+                    >
+                      Acciones
+                    </th>
+                  </tr>
+                </thead>
+                <tbody
+                  class="font-body-sm text-body-sm text-on-surface"
+                  id="tableBody"
+                >
+                  <!-- Row 1: Valeria Santos -->
+                  <tr
+                    class="user-row hover:bg-surface-container-low/50 transition-colors"
+                    data-dept="Operaciones Generales"
+                    data-email="v.santos@aetheria.resort"
+                    data-id="USR-8091"
+                    data-name="Valeria Santos"
+                    data-role="Administrador"
+                    data-status="En Turno"
+                    data-wallet="0x89F4...bC02"
+                  >
+                    <td class="py-spacing-md px-spacing-md text-center">
+                      <input
+                        class="row-checkbox rounded w-4 h-4 text-primary focus:ring-0 cursor-pointer"
+                        type="checkbox"
+                      />
+                    </td>
+                    <td class="py-spacing-md px-spacing-md">
+                      <div class="flex items-center gap-spacing-sm">
+                        <div
+                          class="w-10 h-10 rounded-full bg-gradient-to-tr from-primary to-primary-container text-on-primary font-bold flex items-center justify-center text-sm shadow-sm"
+                        >
+                          VS
+                        </div>
+                        <div class="flex flex-col">
+                          <span
+                            class="font-label-md text-label-md font-semibold text-on-surface"
+                            >Valeria Santos</span
+                          >
+                          <span class="text-xs text-on-surface-variant"
+                            >v.santos@aetheria.resort</span
+                          >
+                          <span
+                            class="text-[10px] font-mono text-primary font-bold mt-0.5"
+                            >ID: #USR-8091</span
+                          >
+                        </div>
+                      </div>
+                    </td>
+                    <td class="py-spacing-md px-spacing-md">
+                      <span
+                        class="inline-flex items-center gap-1 font-label-sm text-label-sm px-spacing-sm py-spacing-3xs rounded-full bg-purple-100 text-purple-900 font-bold"
+                      >
+                        <span class="material-symbols-outlined text-[14px]"
+                          >shield</span
+                        >
+                        Administrador
+                      </span>
+                    </td>
+                    <td class="py-spacing-md px-spacing-md">
+                      <span class="font-medium text-on-surface"
+                        >Operaciones Generales</span
+                      >
+                    </td>
+                    <td class="py-spacing-md px-spacing-md">
+                      <div class="flex items-center gap-spacing-2xs">
+                        <span
+                          class="font-mono text-xs px-2 py-0.5 rounded-full bg-surface-container font-semibold text-on-surface-variant"
+                          >0x89F4...bC02</span
+                        >
+                        <span
+                          class="w-2 h-2 rounded-full bg-primary"
+                          title="Smart Contract Validado"
+                        ></span>
+                      </div>
+                    </td>
+                    <td class="py-spacing-md px-spacing-md">
+                      <span
+                        class="inline-flex items-center gap-1.5 font-label-sm text-label-sm px-spacing-sm py-spacing-3xs rounded-full bg-primary-fixed text-on-primary-fixed-variant font-bold"
+                      >
+                        <span
+                          class="w-1.5 h-1.5 rounded-full bg-primary animate-pulse"
+                        ></span>
+                        En Turno
+                      </span>
+                    </td>
+                    <td
+                      class="py-spacing-md px-spacing-md text-on-surface-variant text-xs"
+                    >
+                      Hace 4 min (Terminal Master)
+                    </td>
+                    <td class="py-spacing-md px-spacing-md text-right">
+                      <div class="flex items-center justify-end gap-1">
+                        <button
+                          class="btn-detail p-1.5 rounded-full hover:bg-surface-container-high text-on-surface-variant hover:text-primary transition-colors"
+                          title="Detalles"
+                        >
+                          <span class="material-symbols-outlined text-[18px]"
+                            >visibility</span
+                          >
+                        </button>
+                        <button
+                          class="btn-edit p-1.5 rounded-full hover:bg-surface-container-high text-on-surface-variant hover:text-primary transition-colors"
+                          title="Editar Usuario"
+                        >
+                          <span class="material-symbols-outlined text-[18px]"
+                            >edit</span
+                          >
+                        </button>
+                        <button
+                          class="btn-delete p-1.5 rounded-full hover:bg-error-container text-on-surface-variant hover:text-error transition-colors"
+                          title="Eliminar / Revocar"
+                        >
+                          <span class="material-symbols-outlined text-[18px]"
+                            >delete</span
+                          >
+                        </button>
+                      </div>
+                    </td>
+                  </tr>
+                  <!-- Row 2: Carlos Mendoza -->
+                  <tr
+                    class="user-row hover:bg-surface-container-low/50 transition-colors"
+                    data-dept="Dirección Ejecutiva"
+                    data-email="c.mendoza@aetheria.resort"
+                    data-id="USR-8092"
+                    data-name="Carlos Mendoza"
+                    data-role="Gerente General"
+                    data-status="Activo"
+                    data-wallet="0x31a8...399E"
+                  >
+                    <td class="py-spacing-md px-spacing-md text-center">
+                      <input
+                        class="row-checkbox rounded w-4 h-4 text-primary focus:ring-0 cursor-pointer"
+                        type="checkbox"
+                      />
+                    </td>
+                    <td class="py-spacing-md px-spacing-md">
+                      <div class="flex items-center gap-spacing-sm">
+                        <div
+                          class="w-10 h-10 rounded-full bg-secondary text-on-secondary font-bold flex items-center justify-center text-sm shadow-sm"
+                        >
+                          CM
+                        </div>
+                        <div class="flex flex-col">
+                          <span
+                            class="font-label-md text-label-md font-semibold text-on-surface"
+                            >Carlos Mendoza</span
+                          >
+                          <span class="text-xs text-on-surface-variant"
+                            >c.mendoza@aetheria.resort</span
+                          >
+                          <span
+                            class="text-[10px] font-mono text-primary font-bold mt-0.5"
+                            >ID: #USR-8092</span
+                          >
+                        </div>
+                      </div>
+                    </td>
+                    <td class="py-spacing-md px-spacing-md">
+                      <span
+                        class="inline-flex items-center gap-1 font-label-sm text-label-sm px-spacing-sm py-spacing-3xs rounded-full bg-indigo-100 text-indigo-900 font-bold"
+                      >
+                        <span class="material-symbols-outlined text-[14px]"
+                          >hotel_class</span
+                        >
+                        Gerente General
+                      </span>
+                    </td>
+                    <td class="py-spacing-md px-spacing-md">
+                      <span class="font-medium text-on-surface"
+                        >Dirección Ejecutiva</span
+                      >
+                    </td>
+                    <td class="py-spacing-md px-spacing-md">
+                      <div class="flex items-center gap-spacing-2xs">
+                        <span
+                          class="font-mono text-xs px-2 py-0.5 rounded-full bg-surface-container font-semibold text-on-surface-variant"
+                          >0x31a8...399E</span
+                        >
+                        <span
+                          class="w-2 h-2 rounded-full bg-primary"
+                          title="Smart Contract Validado"
+                        ></span>
+                      </div>
+                    </td>
+                    <td class="py-spacing-md px-spacing-md">
+                      <span
+                        class="inline-flex items-center gap-1.5 font-label-sm text-label-sm px-spacing-sm py-spacing-3xs rounded-full bg-surface-container-high text-on-surface font-semibold"
+                      >
+                        <span
+                          class="w-1.5 h-1.5 rounded-full bg-secondary"
+                        ></span>
+                        Activo
+                      </span>
+                    </td>
+                    <td
+                      class="py-spacing-md px-spacing-md text-on-surface-variant text-xs"
+                    >
+                      Hoy, 08:30 AM
+                    </td>
+                    <td class="py-spacing-md px-spacing-md text-right">
+                      <div class="flex items-center justify-end gap-1">
+                        <button
+                          class="btn-detail p-1.5 rounded-full hover:bg-surface-container-high text-on-surface-variant hover:text-primary transition-colors"
+                          title="Detalles"
+                        >
+                          <span class="material-symbols-outlined text-[18px]"
+                            >visibility</span
+                          >
+                        </button>
+                        <button
+                          class="btn-edit p-1.5 rounded-full hover:bg-surface-container-high text-on-surface-variant hover:text-primary transition-colors"
+                          title="Editar Usuario"
+                        >
+                          <span class="material-symbols-outlined text-[18px]"
+                            >edit</span
+                          >
+                        </button>
+                        <button
+                          class="btn-delete p-1.5 rounded-full hover:bg-error-container text-on-surface-variant hover:text-error transition-colors"
+                          title="Eliminar / Revocar"
+                        >
+                          <span class="material-symbols-outlined text-[18px]"
+                            >delete</span
+                          >
+                        </button>
+                      </div>
+                    </td>
+                  </tr>
+                  <!-- Row 3: Sofía Ramírez -->
+                  <tr
+                    class="user-row hover:bg-surface-container-low/50 transition-colors"
+                    data-dept="Front Desk &amp; Concierge"
+                    data-email="s.ramirez@aetheria.resort"
+                    data-id="USR-8093"
+                    data-name="Sofía Ramírez"
+                    data-role="Recepcionista Senior"
+                    data-status="En Turno"
+                    data-wallet="0x524c...d1A0"
+                  >
+                    <td class="py-spacing-md px-spacing-md text-center">
+                      <input
+                        class="row-checkbox rounded w-4 h-4 text-primary focus:ring-0 cursor-pointer"
+                        type="checkbox"
+                      />
+                    </td>
+                    <td class="py-spacing-md px-spacing-md">
+                      <div class="flex items-center gap-spacing-sm">
+                        <div
+                          class="w-10 h-10 rounded-full bg-tertiary text-on-tertiary font-bold flex items-center justify-center text-sm shadow-sm"
+                        >
+                          SR
+                        </div>
+                        <div class="flex flex-col">
+                          <span
+                            class="font-label-md text-label-md font-semibold text-on-surface"
+                            >Sofía Ramírez</span
+                          >
+                          <span class="text-xs text-on-surface-variant"
+                            >s.ramirez@aetheria.resort</span
+                          >
+                          <span
+                            class="text-[10px] font-mono text-primary font-bold mt-0.5"
+                            >ID: #USR-8093</span
+                          >
+                        </div>
+                      </div>
+                    </td>
+                    <td class="py-spacing-md px-spacing-md">
+                      <span
+                        class="inline-flex items-center gap-1 font-label-sm text-label-sm px-spacing-sm py-spacing-3xs rounded-full bg-cyan-100 text-cyan-950 font-bold"
+                      >
+                        <span class="material-symbols-outlined text-[14px]"
+                          >concierge</span
+                        >
+                        Recepcionista Senior
+                      </span>
+                    </td>
+                    <td class="py-spacing-md px-spacing-md">
+                      <span class="font-medium text-on-surface"
+                        >Front Desk &amp; Concierge</span
+                      >
+                    </td>
+                    <td class="py-spacing-md px-spacing-md">
+                      <div class="flex items-center gap-spacing-2xs">
+                        <span
+                          class="font-mono text-xs px-2 py-0.5 rounded-full bg-surface-container font-semibold text-on-surface-variant"
+                          >0x524c...d1A0</span
+                        >
+                        <span
+                          class="w-2 h-2 rounded-full bg-primary"
+                          title="Smart Contract Validado"
+                        ></span>
+                      </div>
+                    </td>
+                    <td class="py-spacing-md px-spacing-md">
+                      <span
+                        class="inline-flex items-center gap-1.5 font-label-sm text-label-sm px-spacing-sm py-spacing-3xs rounded-full bg-primary-fixed text-on-primary-fixed-variant font-bold"
+                      >
+                        <span
+                          class="w-1.5 h-1.5 rounded-full bg-primary animate-pulse"
+                        ></span>
+                        En Turno
+                      </span>
+                    </td>
+                    <td
+                      class="py-spacing-md px-spacing-md text-on-surface-variant text-xs"
+                    >
+                      Hace 12 min (Recepción A)
+                    </td>
+                    <td class="py-spacing-md px-spacing-md text-right">
+                      <div class="flex items-center justify-end gap-1">
+                        <button
+                          class="btn-detail p-1.5 rounded-full hover:bg-surface-container-high text-on-surface-variant hover:text-primary transition-colors"
+                          title="Detalles"
+                        >
+                          <span class="material-symbols-outlined text-[18px]"
+                            >visibility</span
+                          >
+                        </button>
+                        <button
+                          class="btn-edit p-1.5 rounded-full hover:bg-surface-container-high text-on-surface-variant hover:text-primary transition-colors"
+                          title="Editar Usuario"
+                        >
+                          <span class="material-symbols-outlined text-[18px]"
+                            >edit</span
+                          >
+                        </button>
+                        <button
+                          class="btn-delete p-1.5 rounded-full hover:bg-error-container text-on-surface-variant hover:text-error transition-colors"
+                          title="Eliminar / Revocar"
+                        >
+                          <span class="material-symbols-outlined text-[18px]"
+                            >delete</span
+                          >
+                        </button>
+                      </div>
+                    </td>
+                  </tr>
+                  <!-- Row 4: Elena Gómez -->
+                  <tr
+                    class="user-row hover:bg-surface-container-low/50 transition-colors"
+                    data-dept="Housekeeping &amp; Suites"
+                    data-email="e.gomez@aetheria.resort"
+                    data-id="USR-8094"
+                    data-name="Elena Gómez"
+                    data-role="Ama de Llaves Ejecutiva"
+                    data-status="En Turno"
+                    data-wallet="0x918f...4e03"
+                  >
+                    <td class="py-spacing-md px-spacing-md text-center">
+                      <input
+                        class="row-checkbox rounded w-4 h-4 text-primary focus:ring-0 cursor-pointer"
+                        type="checkbox"
+                      />
+                    </td>
+                    <td class="py-spacing-md px-spacing-md">
+                      <div class="flex items-center gap-spacing-sm">
+                        <div
+                          class="w-10 h-10 rounded-full bg-amber-500 text-white font-bold flex items-center justify-center text-sm shadow-sm"
+                        >
+                          EG
+                        </div>
+                        <div class="flex flex-col">
+                          <span
+                            class="font-label-md text-label-md font-semibold text-on-surface"
+                            >Elena Gómez</span
+                          >
+                          <span class="text-xs text-on-surface-variant"
+                            >e.gomez@aetheria.resort</span
+                          >
+                          <span
+                            class="text-[10px] font-mono text-primary font-bold mt-0.5"
+                            >ID: #USR-8094</span
+                          >
+                        </div>
+                      </div>
+                    </td>
+                    <td class="py-spacing-md px-spacing-md">
+                      <span
+                        class="inline-flex items-center gap-1 font-label-sm text-label-sm px-spacing-sm py-spacing-3xs rounded-full bg-amber-100 text-amber-950 font-bold"
+                      >
+                        <span class="material-symbols-outlined text-[14px]"
+                          >cleaning_services</span
+                        >
+                        Ama de Llaves Ejecutiva
+                      </span>
+                    </td>
+                    <td class="py-spacing-md px-spacing-md">
+                      <span class="font-medium text-on-surface"
+                        >Housekeeping &amp; Suites</span
+                      >
+                    </td>
+                    <td class="py-spacing-md px-spacing-md">
+                      <div class="flex items-center gap-spacing-2xs">
+                        <span
+                          class="font-mono text-xs px-2 py-0.5 rounded-full bg-surface-container font-semibold text-on-surface-variant"
+                          >0x918f...4e03</span
+                        >
+                        <span
+                          class="w-2 h-2 rounded-full bg-primary"
+                          title="NFC Tag Activo"
+                        ></span>
+                      </div>
+                    </td>
+                    <td class="py-spacing-md px-spacing-md">
+                      <span
+                        class="inline-flex items-center gap-1.5 font-label-sm text-label-sm px-spacing-sm py-spacing-3xs rounded-full bg-primary-fixed text-on-primary-fixed-variant font-bold"
+                      >
+                        <span
+                          class="w-1.5 h-1.5 rounded-full bg-primary animate-pulse"
+                        ></span>
+                        En Turno
+                      </span>
+                    </td>
+                    <td
+                      class="py-spacing-md px-spacing-md text-on-surface-variant text-xs"
+                    >
+                      Hace 18 min (Tablet Móvil)
+                    </td>
+                    <td class="py-spacing-md px-spacing-md text-right">
+                      <div class="flex items-center justify-end gap-1">
+                        <button
+                          class="btn-detail p-1.5 rounded-full hover:bg-surface-container-high text-on-surface-variant hover:text-primary transition-colors"
+                          title="Detalles"
+                        >
+                          <span class="material-symbols-outlined text-[18px]"
+                            >visibility</span
+                          >
+                        </button>
+                        <button
+                          class="btn-edit p-1.5 rounded-full hover:bg-surface-container-high text-on-surface-variant hover:text-primary transition-colors"
+                          title="Editar Usuario"
+                        >
+                          <span class="material-symbols-outlined text-[18px]"
+                            >edit</span
+                          >
+                        </button>
+                        <button
+                          class="btn-delete p-1.5 rounded-full hover:bg-error-container text-on-surface-variant hover:text-error transition-colors"
+                          title="Eliminar / Revocar"
+                        >
+                          <span class="material-symbols-outlined text-[18px]"
+                            >delete</span
+                          >
+                        </button>
+                      </div>
+                    </td>
+                  </tr>
+                  <!-- Row 5: Roberto Cruz -->
+                  <tr
+                    class="user-row hover:bg-surface-container-low/50 transition-colors"
+                    data-dept="Servicios Técnicos &amp; Domótica"
+                    data-email="r.cruz@aetheria.resort"
+                    data-id="USR-8095"
+                    data-name="Roberto Cruz"
+                    data-role="Técnico de Mantenimiento"
+                    data-status="Activo"
+                    data-wallet="0x43b2...76Fa"
+                  >
+                    <td class="py-spacing-md px-spacing-md text-center">
+                      <input
+                        class="row-checkbox rounded w-4 h-4 text-primary focus:ring-0 cursor-pointer"
+                        type="checkbox"
+                      />
+                    </td>
+                    <td class="py-spacing-md px-spacing-md">
+                      <div class="flex items-center gap-spacing-sm">
+                        <div
+                          class="w-10 h-10 rounded-full bg-slate-600 text-white font-bold flex items-center justify-center text-sm shadow-sm"
+                        >
+                          RC
+                        </div>
+                        <div class="flex flex-col">
+                          <span
+                            class="font-label-md text-label-md font-semibold text-on-surface"
+                            >Roberto Cruz</span
+                          >
+                          <span class="text-xs text-on-surface-variant"
+                            >r.cruz@aetheria.resort</span
+                          >
+                          <span
+                            class="text-[10px] font-mono text-primary font-bold mt-0.5"
+                            >ID: #USR-8095</span
+                          >
+                        </div>
+                      </div>
+                    </td>
+                    <td class="py-spacing-md px-spacing-md">
+                      <span
+                        class="inline-flex items-center gap-1 font-label-sm text-label-sm px-spacing-sm py-spacing-3xs rounded-full bg-orange-100 text-orange-950 font-bold"
+                      >
+                        <span class="material-symbols-outlined text-[14px]"
+                          >build</span
+                        >
+                        Técnico Mantenimiento
+                      </span>
+                    </td>
+                    <td class="py-spacing-md px-spacing-md">
+                      <span class="font-medium text-on-surface"
+                        >Servicios Técnicos</span
+                      >
+                    </td>
+                    <td class="py-spacing-md px-spacing-md">
+                      <div class="flex items-center gap-spacing-2xs">
+                        <span
+                          class="font-mono text-xs px-2 py-0.5 rounded-full bg-surface-container font-semibold text-on-surface-variant"
+                          >0x43b2...76Fa</span
+                        >
+                        <span
+                          class="w-2 h-2 rounded-full bg-primary"
+                          title="NFC Tag Activo"
+                        ></span>
+                      </div>
+                    </td>
+                    <td class="py-spacing-md px-spacing-md">
+                      <span
+                        class="inline-flex items-center gap-1.5 font-label-sm text-label-sm px-spacing-sm py-spacing-3xs rounded-full bg-surface-container-high text-on-surface font-semibold"
+                      >
+                        <span
+                          class="w-1.5 h-1.5 rounded-full bg-secondary"
+                        ></span>
+                        Activo
+                      </span>
+                    </td>
+                    <td
+                      class="py-spacing-md px-spacing-md text-on-surface-variant text-xs"
+                    >
+                      Ayer, 18:40 PM
+                    </td>
+                    <td class="py-spacing-md px-spacing-md text-right">
+                      <div class="flex items-center justify-end gap-1">
+                        <button
+                          class="btn-detail p-1.5 rounded-full hover:bg-surface-container-high text-on-surface-variant hover:text-primary transition-colors"
+                          title="Detalles"
+                        >
+                          <span class="material-symbols-outlined text-[18px]"
+                            >visibility</span
+                          >
+                        </button>
+                        <button
+                          class="btn-edit p-1.5 rounded-full hover:bg-surface-container-high text-on-surface-variant hover:text-primary transition-colors"
+                          title="Editar Usuario"
+                        >
+                          <span class="material-symbols-outlined text-[18px]"
+                            >edit</span
+                          >
+                        </button>
+                        <button
+                          class="btn-delete p-1.5 rounded-full hover:bg-error-container text-on-surface-variant hover:text-error transition-colors"
+                          title="Eliminar / Revocar"
+                        >
+                          <span class="material-symbols-outlined text-[18px]"
+                            >delete</span
+                          >
+                        </button>
+                      </div>
+                    </td>
+                  </tr>
+                  <!-- Row 6: Andrés Navarro -->
+                  <tr
+                    class="user-row hover:bg-surface-container-low/50 transition-colors"
+                    data-dept="Finanzas &amp; Tesorería"
+                    data-email="a.navarro@aetheria.resort"
+                    data-id="USR-8096"
+                    data-name="Andrés Navarro"
+                    data-role="Contador General"
+                    data-status="Activo"
+                    data-wallet="0x1102...33Fc"
+                  >
+                    <td class="py-spacing-md px-spacing-md text-center">
+                      <input
+                        class="row-checkbox rounded w-4 h-4 text-primary focus:ring-0 cursor-pointer"
+                        type="checkbox"
+                      />
+                    </td>
+                    <td class="py-spacing-md px-spacing-md">
+                      <div class="flex items-center gap-spacing-sm">
+                        <div
+                          class="w-10 h-10 rounded-full bg-emerald-600 text-white font-bold flex items-center justify-center text-sm shadow-sm"
+                        >
+                          AN
+                        </div>
+                        <div class="flex flex-col">
+                          <span
+                            class="font-label-md text-label-md font-semibold text-on-surface"
+                            >Andrés Navarro</span
+                          >
+                          <span class="text-xs text-on-surface-variant"
+                            >a.navarro@aetheria.resort</span
+                          >
+                          <span
+                            class="text-[10px] font-mono text-primary font-bold mt-0.5"
+                            >ID: #USR-8096</span
+                          >
+                        </div>
+                      </div>
+                    </td>
+                    <td class="py-spacing-md px-spacing-md">
+                      <span
+                        class="inline-flex items-center gap-1 font-label-sm text-label-sm px-spacing-sm py-spacing-3xs rounded-full bg-emerald-100 text-emerald-950 font-bold"
+                      >
+                        <span class="material-symbols-outlined text-[14px]"
+                          >calculate</span
+                        >
+                        Contador General
+                      </span>
+                    </td>
+                    <td class="py-spacing-md px-spacing-md">
+                      <span class="font-medium text-on-surface"
+                        >Finanzas &amp; Tesorería</span
+                      >
+                    </td>
+                    <td class="py-spacing-md px-spacing-md">
+                      <div class="flex items-center gap-spacing-2xs">
+                        <span
+                          class="font-mono text-xs px-2 py-0.5 rounded-full bg-surface-container font-semibold text-on-surface-variant"
+                          >0x1102...33Fc</span
+                        >
+                        <span
+                          class="w-2 h-2 rounded-full bg-primary"
+                          title="Smart Contract Validado"
+                        ></span>
+                      </div>
+                    </td>
+                    <td class="py-spacing-md px-spacing-md">
+                      <span
+                        class="inline-flex items-center gap-1.5 font-label-sm text-label-sm px-spacing-sm py-spacing-3xs rounded-full bg-surface-container-high text-on-surface font-semibold"
+                      >
+                        <span
+                          class="w-1.5 h-1.5 rounded-full bg-secondary"
+                        ></span>
+                        Activo
+                      </span>
+                    </td>
+                    <td
+                      class="py-spacing-md px-spacing-md text-on-surface-variant text-xs"
+                    >
+                      Hoy, 09:15 AM
+                    </td>
+                    <td class="py-spacing-md px-spacing-md text-right">
+                      <div class="flex items-center justify-end gap-1">
+                        <button
+                          class="btn-detail p-1.5 rounded-full hover:bg-surface-container-high text-on-surface-variant hover:text-primary transition-colors"
+                          title="Detalles"
+                        >
+                          <span class="material-symbols-outlined text-[18px]"
+                            >visibility</span
+                          >
+                        </button>
+                        <button
+                          class="btn-edit p-1.5 rounded-full hover:bg-surface-container-high text-on-surface-variant hover:text-primary transition-colors"
+                          title="Editar Usuario"
+                        >
+                          <span class="material-symbols-outlined text-[18px]"
+                            >edit</span
+                          >
+                        </button>
+                        <button
+                          class="btn-delete p-1.5 rounded-full hover:bg-error-container text-on-surface-variant hover:text-error transition-colors"
+                          title="Eliminar / Revocar"
+                        >
+                          <span class="material-symbols-outlined text-[18px]"
+                            >delete</span
+                          >
+                        </button>
+                      </div>
+                    </td>
+                  </tr>
+                  <!-- Row 7: Mariana Paz -->
+                  <tr
+                    class="user-row hover:bg-surface-container-low/50 transition-colors"
+                    data-dept="Front Desk &amp; Concierge"
+                    data-email="m.paz@aetheria.resort"
+                    data-id="USR-8097"
+                    data-name="Mariana Paz"
+                    data-role="Cajera Front Desk"
+                    data-status="En Turno"
+                    data-wallet="0x78ab...90Dd"
+                  >
+                    <td class="py-spacing-md px-spacing-md text-center">
+                      <input
+                        class="row-checkbox rounded w-4 h-4 text-primary focus:ring-0 cursor-pointer"
+                        type="checkbox"
+                      />
+                    </td>
+                    <td class="py-spacing-md px-spacing-md">
+                      <div class="flex items-center gap-spacing-sm">
+                        <div
+                          class="w-10 h-10 rounded-full bg-rose-500 text-white font-bold flex items-center justify-center text-sm shadow-sm"
+                        >
+                          MP
+                        </div>
+                        <div class="flex flex-col">
+                          <span
+                            class="font-label-md text-label-md font-semibold text-on-surface"
+                            >Mariana Paz</span
+                          >
+                          <span class="text-xs text-on-surface-variant"
+                            >m.paz@aetheria.resort</span
+                          >
+                          <span
+                            class="text-[10px] font-mono text-primary font-bold mt-0.5"
+                            >ID: #USR-8097</span
+                          >
+                        </div>
+                      </div>
+                    </td>
+                    <td class="py-spacing-md px-spacing-md">
+                      <span
+                        class="inline-flex items-center gap-1 font-label-sm text-label-sm px-spacing-sm py-spacing-3xs rounded-full bg-rose-100 text-rose-950 font-bold"
+                      >
+                        <span class="material-symbols-outlined text-[14px]"
+                          >point_of_sale</span
+                        >
+                        Cajera Front Desk
+                      </span>
+                    </td>
+                    <td class="py-spacing-md px-spacing-md">
+                      <span class="font-medium text-on-surface"
+                        >Front Desk &amp; Concierge</span
+                      >
+                    </td>
+                    <td class="py-spacing-md px-spacing-md">
+                      <div class="flex items-center gap-spacing-2xs">
+                        <span
+                          class="font-mono text-xs px-2 py-0.5 rounded-full bg-surface-container font-semibold text-on-surface-variant"
+                          >0x78ab...90Dd</span
+                        >
+                        <span
+                          class="w-2 h-2 rounded-full bg-primary"
+                          title="Smart Contract Validado"
+                        ></span>
+                      </div>
+                    </td>
+                    <td class="py-spacing-md px-spacing-md">
+                      <span
+                        class="inline-flex items-center gap-1.5 font-label-sm text-label-sm px-spacing-sm py-spacing-3xs rounded-full bg-primary-fixed text-on-primary-fixed-variant font-bold"
+                      >
+                        <span
+                          class="w-1.5 h-1.5 rounded-full bg-primary animate-pulse"
+                        ></span>
+                        En Turno
+                      </span>
+                    </td>
+                    <td
+                      class="py-spacing-md px-spacing-md text-on-surface-variant text-xs"
+                    >
+                      Hace 30 min (Caja Central)
+                    </td>
+                    <td class="py-spacing-md px-spacing-md text-right">
+                      <div class="flex items-center justify-end gap-1">
+                        <button
+                          class="btn-detail p-1.5 rounded-full hover:bg-surface-container-high text-on-surface-variant hover:text-primary transition-colors"
+                          title="Detalles"
+                        >
+                          <span class="material-symbols-outlined text-[18px]"
+                            >visibility</span
+                          >
+                        </button>
+                        <button
+                          class="btn-edit p-1.5 rounded-full hover:bg-surface-container-high text-on-surface-variant hover:text-primary transition-colors"
+                          title="Editar Usuario"
+                        >
+                          <span class="material-symbols-outlined text-[18px]"
+                            >edit</span
+                          >
+                        </button>
+                        <button
+                          class="btn-delete p-1.5 rounded-full hover:bg-error-container text-on-surface-variant hover:text-error transition-colors"
+                          title="Eliminar / Revocar"
+                        >
+                          <span class="material-symbols-outlined text-[18px]"
+                            >delete</span
+                          >
+                        </button>
+                      </div>
+                    </td>
+                  </tr>
+                  <!-- Row 8: Javier Ortiz -->
+                  <tr
+                    class="user-row hover:bg-surface-container-low/50 transition-colors"
+                    data-dept="Front Desk &amp; Auditoría"
+                    data-email="j.ortiz@aetheria.resort"
+                    data-id="USR-8098"
+                    data-name="Javier Ortiz"
+                    data-role="Recepcionista Noche"
+                    data-status="Inactivo"
+                    data-wallet="No asignada"
+                  >
+                    <td class="py-spacing-md px-spacing-md text-center">
+                      <input
+                        class="row-checkbox rounded w-4 h-4 text-primary focus:ring-0 cursor-pointer"
+                        type="checkbox"
+                      />
+                    </td>
+                    <td class="py-spacing-md px-spacing-md">
+                      <div class="flex items-center gap-spacing-sm">
+                        <div
+                          class="w-10 h-10 rounded-full bg-outline-variant text-on-surface-variant font-bold flex items-center justify-center text-sm shadow-sm"
+                        >
+                          JO
+                        </div>
+                        <div class="flex flex-col">
+                          <span
+                            class="font-label-md text-label-md font-semibold text-on-surface"
+                            >Javier Ortiz</span
+                          >
+                          <span class="text-xs text-on-surface-variant"
+                            >j.ortiz@aetheria.resort</span
+                          >
+                          <span
+                            class="text-[10px] font-mono text-primary font-bold mt-0.5"
+                            >ID: #USR-8098</span
+                          >
+                        </div>
+                      </div>
+                    </td>
+                    <td class="py-spacing-md px-spacing-md">
+                      <span
+                        class="inline-flex items-center gap-1 font-label-sm text-label-sm px-spacing-sm py-spacing-3xs rounded-full bg-cyan-100 text-cyan-950 font-bold"
+                      >
+                        <span class="material-symbols-outlined text-[14px]"
+                          >nightlight</span
+                        >
+                        Recepcionista Noche
+                      </span>
+                    </td>
+                    <td class="py-spacing-md px-spacing-md">
+                      <span class="font-medium text-on-surface"
+                        >Front Desk &amp; Auditoría</span
+                      >
+                    </td>
+                    <td class="py-spacing-md px-spacing-md">
+                      <div class="flex items-center gap-spacing-2xs">
+                        <span
+                          class="font-mono text-xs px-2 py-0.5 rounded-full bg-error-container/40 text-error font-semibold"
+                          >Pendiente Web3</span
+                        >
+                      </div>
+                    </td>
+                    <td class="py-spacing-md px-spacing-md">
+                      <span
+                        class="inline-flex items-center gap-1.5 font-label-sm text-label-sm px-spacing-sm py-spacing-3xs rounded-full bg-surface-container text-on-surface-variant font-semibold"
+                      >
+                        <span
+                          class="w-1.5 h-1.5 rounded-full bg-outline"
+                        ></span>
+                        Inactivo
+                      </span>
+                    </td>
+                    <td
+                      class="py-spacing-md px-spacing-md text-on-surface-variant text-xs"
+                    >
+                      Hace 3 días
+                    </td>
+                    <td class="py-spacing-md px-spacing-md text-right">
+                      <div class="flex items-center justify-end gap-1">
+                        <button
+                          class="btn-detail p-1.5 rounded-full hover:bg-surface-container-high text-on-surface-variant hover:text-primary transition-colors"
+                          title="Detalles"
+                        >
+                          <span class="material-symbols-outlined text-[18px]"
+                            >visibility</span
+                          >
+                        </button>
+                        <button
+                          class="btn-edit p-1.5 rounded-full hover:bg-surface-container-high text-on-surface-variant hover:text-primary transition-colors"
+                          title="Editar Usuario"
+                        >
+                          <span class="material-symbols-outlined text-[18px]"
+                            >edit</span
+                          >
+                        </button>
+                        <button
+                          class="btn-delete p-1.5 rounded-full hover:bg-error-container text-on-surface-variant hover:text-error transition-colors"
+                          title="Eliminar / Revocar"
+                        >
+                          <span class="material-symbols-outlined text-[18px]"
+                            >delete</span
+                          >
+                        </button>
+                      </div>
+                    </td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <!-- TABLE FOOTER / DATATABLES PAGINATION -->
+            <div
+              class="flex flex-col sm:flex-row sm:items-center justify-between gap-spacing-md pt-spacing-sm"
+            >
+              <span
+                class="font-body-sm text-body-sm text-on-surface-variant"
+                id="tableInfo"
+              >
+                Mostrando <strong class="text-on-surface">1 a 8</strong> de
+                <strong class="text-on-surface">48</strong> usuarios registrados
+              </span>
+              <div class="flex items-center gap-1">
+                <button
+                  class="px-spacing-sm py-spacing-2xs rounded-full text-on-surface-variant hover:bg-surface-container-high font-label-sm text-label-sm flex items-center gap-1 transition-colors"
+                >
+                  <span class="material-symbols-outlined text-[16px]"
+                    >chevron_left</span
+                  >
+                  Anterior
+                </button>
+                <button
+                  class="w-8 h-8 rounded-full bg-primary text-on-primary font-label-sm text-label-sm font-bold flex items-center justify-center shadow-[0_4px_12px_-2px_rgba(0,197,229,0.5)]"
+                >
+                  1
+                </button>
+                <button
+                  class="w-8 h-8 rounded-full text-on-surface hover:bg-surface-container-high font-label-sm text-label-sm font-semibold flex items-center justify-center transition-colors"
+                >
+                  2
+                </button>
+                <button
+                  class="w-8 h-8 rounded-full text-on-surface hover:bg-surface-container-high font-label-sm text-label-sm font-semibold flex items-center justify-center transition-colors"
+                >
+                  3
+                </button>
+                <span class="px-1 text-on-surface-variant font-bold">...</span>
+                <button
+                  class="w-8 h-8 rounded-full text-on-surface hover:bg-surface-container-high font-label-sm text-label-sm font-semibold flex items-center justify-center transition-colors"
+                >
+                  6
+                </button>
+                <button
+                  class="px-spacing-sm py-spacing-2xs rounded-full text-on-surface-variant hover:bg-surface-container-high font-label-sm text-label-sm flex items-center gap-1 transition-colors"
+                >
+                  Siguiente
+                  <span class="material-symbols-outlined text-[16px]"
+                    >chevron_right</span
+                  >
+                </button>
+              </div>
+            </div>
+          </div>
+          <!-- MODAL 1: CREAR NUEVO USUARIO -->
+          <div
+            class="fixed inset-0 z-50 flex items-center justify-center p-spacing-md bg-inverse-surface/40 backdrop-blur-md hidden transition-opacity"
+            id="modalCreate"
+          >
+            <div
+              class="bg-surface-container-lowest w-full max-w-2xl rounded-3xl shadow-[0_25px_50px_-12px_rgba(0,0,0,0.25)] flex flex-col overflow-hidden max-h-[90vh]"
+            >
+              <!-- Modal Header -->
+              <div
+                class="px-spacing-xl py-spacing-lg bg-surface-container-low flex items-center justify-between"
+              >
+                <div class="flex items-center gap-spacing-sm">
+                  <div
+                    class="w-10 h-10 rounded-full bg-gradient-to-tr from-primary to-primary-container flex items-center justify-center text-on-primary"
+                  >
+                    <span class="material-symbols-outlined text-[22px]"
+                      >person_add</span
+                    >
+                  </div>
+                  <div>
+                    <h3
+                      class="font-headline-sm text-headline-sm font-bold text-on-surface"
+                    >
+                      Crear Nuevo Usuario
+                    </h3>
+                    <p
+                      class="font-body-sm text-body-sm text-on-surface-variant"
+                    >
+                      Registrar personal, permisos de rol y credenciales Web 3.0
+                    </p>
+                  </div>
+                </div>
+                <button
+                  class="w-9 h-9 rounded-full bg-surface-container hover:bg-surface-container-high text-on-surface flex items-center justify-center transition-colors"
+                  id="btnCloseCreate"
+                >
+                  <span class="material-symbols-outlined text-[20px]"
+                    >close</span
+                  >
+                </button>
+              </div>
+              <!-- Form Body with Scroll -->
+              <form
+                class="p-spacing-xl overflow-y-auto flex flex-col gap-spacing-lg"
+                id="formCreateUser"
+              >
+                <!-- Tab navigation within modal -->
+                <div
+                  class="flex items-center gap-spacing-xs p-1 bg-surface-container-low rounded-full"
+                >
+                  <button
+                    class="flex-1 py-spacing-2xs rounded-full bg-surface-container-lowest text-on-surface font-label-sm text-label-sm font-bold shadow-sm"
+                    type="button"
+                  >
+                    1. Perfil &amp; Personal
+                  </button>
+                  <button
+                    class="flex-1 py-spacing-2xs rounded-full text-on-surface-variant font-label-sm text-label-sm font-semibold"
+                    type="button"
+                  >
+                    2. Permisos Hotel
+                  </button>
+                  <button
+                    class="flex-1 py-spacing-2xs rounded-full text-on-surface-variant font-label-sm text-label-sm font-semibold"
+                    type="button"
+                  >
+                    3. Web3 &amp; NFC
+                  </button>
+                </div>
+                <!-- Section 1: Personal Data -->
+                <div class="flex flex-col gap-spacing-md">
+                  <span
+                    class="font-label-sm text-label-sm font-bold uppercase tracking-wider text-primary"
+                    >Información Personal</span
+                  >
+                  <div class="grid grid-cols-1 md:grid-cols-2 gap-spacing-md">
+                    <div class="flex flex-col gap-1">
+                      <label
+                        class="font-label-sm text-label-sm font-semibold text-on-surface"
+                        >Nombre Completo *</label
+                      >
+                      <input
+                        class="px-spacing-md py-spacing-xs rounded-full bg-surface-container-low text-on-surface font-body-sm text-body-sm focus:outline-none focus:ring-2 focus:ring-primary/40"
+                        placeholder="ej. Gabriel Morales"
+                        required=""
+                        type="text"
+                      />
+                    </div>
+                    <div class="flex flex-col gap-1">
+                      <label
+                        class="font-label-sm text-label-sm font-semibold text-on-surface"
+                        >Correo Corporativo *</label
+                      >
+                      <input
+                        class="px-spacing-md py-spacing-xs rounded-full bg-surface-container-low text-on-surface font-body-sm text-body-sm focus:outline-none focus:ring-2 focus:ring-primary/40"
+                        placeholder="g.morales@aetheria.resort"
+                        required=""
+                        type="email"
+                      />
+                    </div>
+                    <div class="flex flex-col gap-1">
+                      <label
+                        class="font-label-sm text-label-sm font-semibold text-on-surface"
+                        >Teléfono / Móvil Interno</label
+                      >
+                      <input
+                        class="px-spacing-md py-spacing-xs rounded-full bg-surface-container-low text-on-surface font-body-sm text-body-sm focus:outline-none focus:ring-2 focus:ring-primary/40"
+                        placeholder="+52 998 555 0192"
+                        type="tel"
+                      />
+                    </div>
+                    <div class="flex flex-col gap-1">
+                      <label
+                        class="font-label-sm text-label-sm font-semibold text-on-surface"
+                        >Identificación Oficial / Pasaporte</label
+                      >
+                      <input
+                        class="px-spacing-md py-spacing-xs rounded-full bg-surface-container-low text-on-surface font-body-sm text-body-sm focus:outline-none focus:ring-2 focus:ring-primary/40"
+                        placeholder="ID-MEX-881920"
+                        type="text"
+                      />
+                    </div>
+                  </div>
+                </div>
+                <!-- Section 2: Hotel Role & Dept -->
+                <div class="flex flex-col gap-spacing-md">
+                  <span
+                    class="font-label-sm text-label-sm font-bold uppercase tracking-wider text-primary"
+                    >Rol Operativo &amp; Departamento</span
+                  >
+                  <div class="grid grid-cols-1 md:grid-cols-2 gap-spacing-md">
+                    <div class="flex flex-col gap-1">
+                      <label
+                        class="font-label-sm text-label-sm font-semibold text-on-surface"
+                        >Rol Hotelero *</label
+                      >
+                      <select
+                        class="px-spacing-md py-spacing-xs rounded-full bg-surface-container-low text-on-surface font-body-sm text-body-sm focus:outline-none focus:ring-2 focus:ring-primary/40 cursor-pointer"
+                        required=""
+                      >
+                        <option value="">Seleccione un rol...</option>
+                        <option value="Administrador">
+                          Administrador General
+                        </option>
+                        <option value="Gerente General">Gerente General</option>
+                        <option value="Recepcionista Senior">
+                          Recepcionista
+                        </option>
+                        <option value="Ama de Llaves Ejecutiva">
+                          Ama de Llaves
+                        </option>
+                        <option value="Técnico de Mantenimiento">
+                          Mantenimiento
+                        </option>
+                        <option value="Contador General">Contador</option>
+                        <option value="Cajera Front Desk">
+                          Cajero Front Desk
+                        </option>
+                      </select>
+                    </div>
+                    <div class="flex flex-col gap-1">
+                      <label
+                        class="font-label-sm text-label-sm font-semibold text-on-surface"
+                        >Departamento</label
+                      >
+                      <select
+                        class="px-spacing-md py-spacing-xs rounded-full bg-surface-container-low text-on-surface font-body-sm text-body-sm focus:outline-none focus:ring-2 focus:ring-primary/40 cursor-pointer"
+                      >
+                        <option value="Front Desk">
+                          Front Desk &amp; Concierge
+                        </option>
+                        <option value="Housekeeping">
+                          Housekeeping &amp; Suites
+                        </option>
+                        <option value="Mantenimiento">
+                          Servicios Técnicos &amp; Domótica
+                        </option>
+                        <option value="Finanzas">
+                          Finanzas &amp; Tesorería
+                        </option>
+                        <option value="Operaciones">
+                          Operaciones Generales
+                        </option>
+                      </select>
+                    </div>
+                  </div>
+                  <!-- Permissions Checkboxes -->
+                  <div
+                    class="p-spacing-md rounded-2xl bg-surface-container-low/60 flex flex-col gap-spacing-xs"
+                  >
+                    <span
+                      class="font-label-sm text-label-sm font-bold text-on-surface"
+                      >Permisos Críticos Habilitados:</span
+                    >
+                    <div
+                      class="grid grid-cols-1 sm:grid-cols-2 gap-spacing-xs font-body-sm text-body-sm"
+                    >
+                      <label
+                        class="flex items-center gap-spacing-xs cursor-pointer"
+                      >
+                        <input
+                          checked=""
+                          class="rounded text-primary focus:ring-0"
+                          type="checkbox"
+                        />
+                        <span class=""
+                          >Check-in &amp; Check-out de Huéspedes</span
+                        >
+                      </label>
+                      <label
+                        class="flex items-center gap-spacing-xs cursor-pointer"
+                      >
+                        <input
+                          checked=""
+                          class="rounded text-primary focus:ring-0"
+                          type="checkbox"
+                        />
+                        <span class="">Emisión de Llaves Digitales NFC</span>
+                      </label>
+                      <label
+                        class="flex items-center gap-spacing-xs cursor-pointer"
+                      >
+                        <input
+                          class="rounded text-primary focus:ring-0"
+                          type="checkbox"
+                        />
+                        <span class=""
+                          >Autorización de Reembolsos / Pagos Web3</span
+                        >
+                      </label>
+                      <label
+                        class="flex items-center gap-spacing-xs cursor-pointer"
+                      >
+                        <input
+                          class="rounded text-primary focus:ring-0"
+                          type="checkbox"
+                        />
+                        <span class=""
+                          >Bloqueo de Habitaciones (Mantenimiento)</span
+                        >
+                      </label>
+                    </div>
+                  </div>
+                </div>
+                <!-- Section 3: Web 3.0 & NFC ID -->
+                <div class="flex flex-col gap-spacing-md">
+                  <span
+                    class="font-label-sm text-label-sm font-bold uppercase tracking-wider text-primary"
+                    >Credenciales Web 3.0 &amp; Hardware NFC</span
+                  >
+                  <div class="grid grid-cols-1 md:grid-cols-2 gap-spacing-md">
+                    <div class="flex flex-col gap-1">
+                      <label
+                        class="font-label-sm text-label-sm font-semibold text-on-surface"
+                        >Dirección Wallet (Ethereum / Polygon)</label
+                      >
+                      <input
+                        class="px-spacing-md py-spacing-xs rounded-full bg-surface-container-low text-on-surface font-mono text-xs focus:outline-none focus:ring-2 focus:ring-primary/40"
+                        placeholder="0x..."
+                        type="text"
+                      />
+                    </div>
+                    <div class="flex flex-col gap-1">
+                      <label
+                        class="font-label-sm text-label-sm font-semibold text-on-surface"
+                        >Identificador Tarjeta NFC Física</label
+                      >
+                      <input
+                        class="px-spacing-md py-spacing-xs rounded-full bg-surface-container-low text-on-surface font-body-sm text-body-sm focus:outline-none focus:ring-2 focus:ring-primary/40"
+                        placeholder="NFC-AETH-99214"
+                        type="text"
+                      />
+                    </div>
+                  </div>
+                </div>
+                <!-- Modal Footer Actions -->
+                <div
+                  class="flex items-center justify-end gap-spacing-sm pt-spacing-sm"
+                >
+                  <button
+                    class="px-spacing-lg py-spacing-xs rounded-full bg-surface-container hover:bg-surface-container-high text-on-surface font-label-md text-label-md font-semibold transition-colors"
+                    id="btnCancelCreate"
+                    type="button"
+                  >
+                    Cancelar
+                  </button>
+                  <button
+                    class="px-spacing-xl py-spacing-xs rounded-full bg-gradient-to-r from-primary to-primary-container text-on-primary font-label-md text-label-md font-bold shadow-[0_10px_25px_-5px_rgba(0,197,229,0.4)] hover:shadow-[0_12px_28px_-5px_rgba(0,197,229,0.55)] transition-all"
+                    type="submit"
+                  >
+                    Guardar Usuario
+                  </button>
+                </div>
+              </form>
+            </div>
+          </div>
+          <!-- MODAL 2: EDITAR USUARIO -->
+          <div
+            class="fixed inset-0 z-50 flex items-center justify-center p-spacing-md bg-inverse-surface/40 backdrop-blur-md hidden transition-opacity"
+            id="modalEdit"
+          >
+            <div
+              class="bg-surface-container-lowest w-full max-w-2xl rounded-3xl shadow-[0_25px_50px_-12px_rgba(0,0,0,0.25)] flex flex-col overflow-hidden max-h-[90vh]"
+            >
+              <!-- Header -->
+              <div
+                class="px-spacing-xl py-spacing-lg bg-surface-container-low flex items-center justify-between"
+              >
+                <div class="flex items-center gap-spacing-sm">
+                  <div
+                    class="w-10 h-10 rounded-full bg-secondary flex items-center justify-center text-on-secondary"
+                  >
+                    <span class="material-symbols-outlined text-[22px]"
+                      >edit_square</span
+                    >
+                  </div>
+                  <div>
+                    <h3
+                      class="font-headline-sm text-headline-sm font-bold text-on-surface"
+                    >
+                      Modificar Usuario
+                    </h3>
+                    <p
+                      class="font-body-sm text-body-sm text-on-surface-variant"
+                      id="editSubtitle"
+                    >
+                      Editando expediente de Sofía Ramírez (#USR-8093)
+                    </p>
+                  </div>
+                </div>
+                <button
+                  class="w-9 h-9 rounded-full bg-surface-container hover:bg-surface-container-high text-on-surface flex items-center justify-center transition-colors"
+                  id="btnCloseEdit"
+                >
+                  <span class="material-symbols-outlined text-[20px]"
+                    >close</span
+                  >
+                </button>
+              </div>
+              <!-- Form Body -->
+              <form
+                class="p-spacing-xl overflow-y-auto flex flex-col gap-spacing-lg"
+                id="formEditUser"
+              >
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-spacing-md">
+                  <div class="flex flex-col gap-1">
+                    <label
+                      class="font-label-sm text-label-sm font-semibold text-on-surface"
+                      >Nombre Completo</label
+                    >
+                    <input
+                      class="px-spacing-md py-spacing-xs rounded-full bg-surface-container-low text-on-surface font-body-sm text-body-sm focus:outline-none focus:ring-2 focus:ring-primary/40"
+                      id="editName"
+                      type="text"
+                      value="Sofía Ramírez"
+                    />
+                  </div>
+                  <div class="flex flex-col gap-1">
+                    <label
+                      class="font-label-sm text-label-sm font-semibold text-on-surface"
+                      >Correo Corporativo</label
+                    >
+                    <input
+                      class="px-spacing-md py-spacing-xs rounded-full bg-surface-container-low text-on-surface font-body-sm text-body-sm focus:outline-none focus:ring-2 focus:ring-primary/40"
+                      id="editEmail"
+                      type="email"
+                      value="s.ramirez@aetheria.resort"
+                    />
+                  </div>
+                  <div class="flex flex-col gap-1">
+                    <label
+                      class="font-label-sm text-label-sm font-semibold text-on-surface"
+                      >Rol Hotelero</label
+                    >
+                    <select
+                      class="px-spacing-md py-spacing-xs rounded-full bg-surface-container-low text-on-surface font-body-sm text-body-sm focus:outline-none focus:ring-2 focus:ring-primary/40 cursor-pointer"
+                      id="editRole"
+                    >
+                      <option value="Administrador">Administrador</option>
+                      <option value="Gerente General">Gerente General</option>
+                      <option selected="" value="Recepcionista Senior">
+                        Recepcionista Senior
+                      </option>
+                      <option value="Ama de Llaves Ejecutiva">
+                        Ama de Llaves Ejecutiva
+                      </option>
+                      <option value="Técnico de Mantenimiento">
+                        Técnico de Mantenimiento
+                      </option>
+                      <option value="Contador General">Contador General</option>
+                      <option value="Cajera Front Desk">
+                        Cajera Front Desk
+                      </option>
+                    </select>
+                  </div>
+                  <div class="flex flex-col gap-1">
+                    <label
+                      class="font-label-sm text-label-sm font-semibold text-on-surface"
+                      >Estado del Usuario</label
+                    >
+                    <select
+                      class="px-spacing-md py-spacing-xs rounded-full bg-surface-container-low text-on-surface font-body-sm text-body-sm focus:outline-none focus:ring-2 focus:ring-primary/40 cursor-pointer"
+                      id="editStatus"
+                    >
+                      <option selected="" value="En Turno">En Turno</option>
+                      <option value="Activo">Activo</option>
+                      <option value="Inactivo">
+                        Inactivo / Fuera de servicio
+                      </option>
+                    </select>
+                  </div>
+                  <div class="flex flex-col gap-1 md:col-span-2">
+                    <label
+                      class="font-label-sm text-label-sm font-semibold text-on-surface"
+                      >Wallet Web3 Vinculada</label
+                    >
+                    <div class="flex items-center gap-spacing-xs">
+                      <input
+                        class="flex-1 px-spacing-md py-spacing-xs rounded-full bg-surface-container-low text-on-surface font-mono text-xs focus:outline-none focus:ring-2 focus:ring-primary/40"
+                        id="editWallet"
+                        type="text"
+                        value="0x524cd9883bbf910029ad"
+                      />
+                      <button
+                        class="px-spacing-md py-spacing-xs rounded-full bg-surface-container hover:bg-surface-container-high text-primary font-label-sm text-label-sm font-semibold"
+                        type="button"
+                      >
+                        Re-sincronizar
+                      </button>
+                    </div>
+                  </div>
+                </div>
+                <div
+                  class="p-spacing-md rounded-2xl bg-surface-container-low/60 flex items-center justify-between"
+                >
+                  <div>
+                    <span
+                      class="font-label-md text-label-md font-semibold text-on-surface block"
+                      >Restablecer Token de Autenticación 2FA</span
+                    >
+                    <span
+                      class="font-body-sm text-body-sm text-on-surface-variant"
+                      >Generará un nuevo código QR en el próximo inicio de
+                      sesión.</span
+                    >
+                  </div>
+                  <button
+                    class="px-spacing-md py-spacing-2xs rounded-full bg-surface-container text-on-surface font-label-sm text-label-sm font-semibold hover:bg-surface-container-high"
+                    type="button"
+                  >
+                    Reset 2FA
+                  </button>
+                </div>
+                <div
+                  class="flex items-center justify-end gap-spacing-sm pt-spacing-sm"
+                >
+                  <button
+                    class="px-spacing-lg py-spacing-xs rounded-full bg-surface-container hover:bg-surface-container-high text-on-surface font-label-md text-label-md font-semibold transition-colors"
+                    id="btnCancelEdit"
+                    type="button"
+                  >
+                    Descartar
+                  </button>
+                  <button
+                    class="px-spacing-xl py-spacing-xs rounded-full bg-gradient-to-r from-primary to-primary-container text-on-primary font-label-md text-label-md font-bold shadow-[0_10px_25px_-5px_rgba(0,197,229,0.4)] hover:shadow-[0_12px_28px_-5px_rgba(0,197,229,0.55)] transition-all"
+                    type="submit"
+                  >
+                    Actualizar Cambios
+                  </button>
+                </div>
+              </form>
+            </div>
+          </div>
+          <!-- MODAL 3: CONFIRMAR ELIMINACIÓN / DESACTIVACIÓN -->
+          <div
+            class="fixed inset-0 z-50 flex items-center justify-center p-spacing-md bg-inverse-surface/40 backdrop-blur-md hidden transition-opacity"
+            id="modalDelete"
+          >
+            <div
+              class="bg-surface-container-lowest w-full max-w-md rounded-3xl shadow-[0_25px_50px_-12px_rgba(0,0,0,0.25)] flex flex-col p-spacing-xl"
+            >
+              <div
+                class="w-14 h-14 rounded-2xl bg-error-container text-on-error-container flex items-center justify-center mb-spacing-md self-center"
+              >
+                <span class="material-symbols-outlined text-[32px]"
+                  >warning</span
+                >
+              </div>
+              <h3
+                class="font-headline-sm text-headline-sm font-bold text-on-surface text-center"
+              >
+                ¿Revocar Acceso al Usuario?
+              </h3>
+              <p
+                class="font-body-sm text-body-sm text-on-surface-variant text-center mt-spacing-xs mb-spacing-lg"
+              >
+                Esta acción desvinculará permanentemente el contrato inteligente
+                asociado, invalidará la tarjeta de acceso digital NFC y cerrará
+                todas las sesiones activas en los terminales del resort.
+              </p>
+              <div
+                class="p-spacing-sm rounded-xl bg-surface-container-low mb-spacing-lg flex items-center gap-spacing-xs"
+              >
+                <span class="material-symbols-outlined text-primary text-[20px]"
+                  >badge</span
+                >
+                <div class="flex flex-col text-xs">
+                  <strong
+                    class="text-on-surface font-semibold"
+                    id="deleteUserName"
+                    >Valeria Santos</strong
+                  >
+                  <span class="text-on-surface-variant" id="deleteUserEmail"
+                    >v.santos@aetheria.resort</span
+                  >
+                </div>
+              </div>
+              <div class="flex items-center justify-center gap-spacing-sm">
+                <button
+                  class="flex-1 py-spacing-xs rounded-full bg-surface-container hover:bg-surface-container-high text-on-surface font-label-md text-label-md font-semibold transition-colors text-center"
+                  id="btnCancelDelete"
+                >
+                  Cancelar
+                </button>
+                <button
+                  class="flex-1 py-spacing-xs rounded-full bg-error text-on-error font-label-md text-label-md font-bold shadow-[0_8px_20px_-4px_rgba(186,26,26,0.35)] hover:shadow-[0_10px_24px_-4px_rgba(186,26,26,0.5)] transition-all text-center"
+                  id="btnConfirmDelete"
+                >
+                  Confirmar Revocación
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- INTERACTIVE SCRIPT (DATATABLES SIMULATION & MODAL CONTROL) -->
+        <script>
+          (function () {
+            // DOM Elements
+            const searchInput = document.getElementById("searchInput");
+            const roleFilter = document.getElementById("roleFilter");
+            const statusFilter = document.getElementById("statusFilter");
+            const resetFiltersBtn = document.getElementById("resetFilters");
+            const rows = Array.from(document.querySelectorAll(".user-row"));
+            const tableInfo = document.getElementById("tableInfo");
+            const selectAllCheckbox = document.getElementById("selectAll");
+            const rowCheckboxes = document.querySelectorAll(".row-checkbox");
+
+            // Modals
+            const modalCreate = document.getElementById("modalCreate");
+            const btnOpenCreate = document.getElementById("btnOpenCreate");
+            const btnCloseCreate = document.getElementById("btnCloseCreate");
+            const btnCancelCreate = document.getElementById("btnCancelCreate");
+            const formCreateUser = document.getElementById("formCreateUser");
+
+            const modalEdit = document.getElementById("modalEdit");
+            const btnCloseEdit = document.getElementById("btnCloseEdit");
+            const btnCancelEdit = document.getElementById("btnCancelEdit");
+            const formEditUser = document.getElementById("formEditUser");
+            const editName = document.getElementById("editName");
+            const editEmail = document.getElementById("editEmail");
+            const editRole = document.getElementById("editRole");
+            const editStatus = document.getElementById("editStatus");
+            const editWallet = document.getElementById("editWallet");
+            const editSubtitle = document.getElementById("editSubtitle");
+
+            const modalDelete = document.getElementById("modalDelete");
+            const btnCancelDelete = document.getElementById("btnCancelDelete");
+            const btnConfirmDelete =
+              document.getElementById("btnConfirmDelete");
+            const deleteUserName = document.getElementById("deleteUserName");
+            const deleteUserEmail = document.getElementById("deleteUserEmail");
+
+            let activeRowForDelete = null;
+
+            // Filter Logic
+            function applyFilters() {
+              const term = searchInput.value.toLowerCase().trim();
+              const role = roleFilter.value;
+              const status = statusFilter.value;
+
+              let visibleCount = 0;
+
+              rows.forEach((row) => {
+                const rName = (
+                  row.getAttribute("data-name") || ""
+                ).toLowerCase();
+                const rEmail = (
+                  row.getAttribute("data-email") || ""
+                ).toLowerCase();
+                const rRole = row.getAttribute("data-role") || "";
+                const rStatus = row.getAttribute("data-status") || "";
+                const rId = (row.getAttribute("data-id") || "").toLowerCase();
+                const rWallet = (
+                  row.getAttribute("data-wallet") || ""
+                ).toLowerCase();
+
+                const matchesSearch =
+                  !term ||
+                  rName.includes(term) ||
+                  rEmail.includes(term) ||
+                  rRole.toLowerCase().includes(term) ||
+                  rId.includes(term) ||
+                  rWallet.includes(term);
+
+                const matchesRole = role === "all" || rRole.includes(role);
+                const matchesStatus = status === "all" || rStatus === status;
+
+                if (matchesSearch && matchesRole && matchesStatus) {
+                  row.style.display = "";
+                  visibleCount++;
+                } else {
+                  row.style.display = "none";
+                }
+              });
+
+              tableInfo.innerHTML = `Mostrando <strong class="text-on-surface">1 a ${visibleCount}</strong> de <strong class="text-on-surface">48</strong> usuarios registrados`;
+            }
+
+            searchInput.addEventListener("input", applyFilters);
+            roleFilter.addEventListener("change", applyFilters);
+            statusFilter.addEventListener("change", applyFilters);
+
+            resetFiltersBtn.addEventListener("click", () => {
+              searchInput.value = "";
+              roleFilter.value = "all";
+              statusFilter.value = "all";
+              applyFilters();
+            });
+
+            // Select All Checkbox
+            if (selectAllCheckbox) {
+              selectAllCheckbox.addEventListener("change", (e) => {
+                rowCheckboxes.forEach((cb) => (cb.checked = e.target.checked));
+              });
+            }
+
+            // Modal Utilities
+            function openModal(modal) {
+              modal.classList.remove("hidden");
+            }
+            function closeModal(modal) {
+              modal.classList.add("hidden");
+            }
+
+            // Create Modal Triggers
+            if (btnOpenCreate)
+              btnOpenCreate.addEventListener("click", () =>
+                openModal(modalCreate),
+              );
+            if (btnCloseCreate)
+              btnCloseCreate.addEventListener("click", () =>
+                closeModal(modalCreate),
+              );
+            if (btnCancelCreate)
+              btnCancelCreate.addEventListener("click", () =>
+                closeModal(modalCreate),
+              );
+            modalCreate.addEventListener("click", (e) => {
+              if (e.target === modalCreate) closeModal(modalCreate);
+            });
+
+            formCreateUser.addEventListener("submit", (e) => {
+              e.preventDefault();
+              closeModal(modalCreate);
+              alert(
+                "¡Usuario guardado y contrato Web 3.0 sincronizado con éxito!",
+              );
+              formCreateUser.reset();
+            });
+
+            // Edit Modal Handlers
+            document.querySelectorAll(".btn-edit").forEach((btn) => {
+              btn.addEventListener("click", (e) => {
+                const row = e.target.closest(".user-row");
+                if (!row) return;
+
+                const uName = row.getAttribute("data-name");
+                const uEmail = row.getAttribute("data-email");
+                const uRole = row.getAttribute("data-role");
+                const uStatus = row.getAttribute("data-status");
+                const uWallet = row.getAttribute("data-wallet");
+                const uId = row.getAttribute("data-id");
+
+                editName.value = uName || "";
+                editEmail.value = uEmail || "";
+                editRole.value = uRole || "Administrador";
+                editStatus.value = uStatus || "Activo";
+                editWallet.value = uWallet || "";
+                editSubtitle.textContent = `Editando expediente de ${uName} (#${uId})`;
+
+                openModal(modalEdit);
+              });
+            });
+
+            if (btnCloseEdit)
+              btnCloseEdit.addEventListener("click", () =>
+                closeModal(modalEdit),
+              );
+            if (btnCancelEdit)
+              btnCancelEdit.addEventListener("click", () =>
+                closeModal(modalEdit),
+              );
+            modalEdit.addEventListener("click", (e) => {
+              if (e.target === modalEdit) closeModal(modalEdit);
+            });
+
+            formEditUser.addEventListener("submit", (e) => {
+              e.preventDefault();
+              closeModal(modalEdit);
+              alert(
+                "Cambios actualizados en la base central y cadena de bloques.",
+              );
+            });
+
+            // Delete Modal Handlers
+            document.querySelectorAll(".btn-delete").forEach((btn) => {
+              btn.addEventListener("click", (e) => {
+                activeRowForDelete = e.target.closest(".user-row");
+                if (!activeRowForDelete) return;
+
+                deleteUserName.textContent =
+                  activeRowForDelete.getAttribute("data-name");
+                deleteUserEmail.textContent =
+                  activeRowForDelete.getAttribute("data-email");
+                openModal(modalDelete);
+              });
+            });
+
+            if (btnCancelDelete)
+              btnCancelDelete.addEventListener("click", () =>
+                closeModal(modalDelete),
+              );
+            modalDelete.addEventListener("click", (e) => {
+              if (e.target === modalDelete) closeModal(modalDelete);
+            });
+
+            if (btnConfirmDelete) {
+              btnConfirmDelete.addEventListener("click", () => {
+                if (activeRowForDelete) {
+                  activeRowForDelete.remove();
+                  applyFilters();
+                }
+                closeModal(modalDelete);
+              });
+            }
+
+            // Detail Button placeholder
+            document.querySelectorAll(".btn-detail").forEach((btn) => {
+              btn.addEventListener("click", (e) => {
+                const row = e.target.closest(".user-row");
+                alert(
+                  `Consultando bitácora de accesos y logs de auditoría para: ${row.getAttribute("data-name")}`,
+                );
+              });
+            });
+          })();
+        </script>
+      </main>
+    </div>
+    <script defer src="../assets/js/validation.js"></script>
+  </body>
+</html>

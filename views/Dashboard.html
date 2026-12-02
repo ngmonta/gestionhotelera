@@ -1,0 +1,1782 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <link href="../assets/css/styles.css" rel="stylesheet" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200"
+      rel="stylesheet"
+    />
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+      rel="stylesheet"
+    />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "on-secondary-fixed-variant": "#004b73",
+              "surface-container-low": "#f2f3ff",
+              outline: "#6c797d",
+              "surface-variant": "#dae2fd",
+              "on-tertiary-fixed-variant": "#004c69",
+              "secondary-container": "#5bb8fe",
+              error: "#ba1a1a",
+              "inverse-primary": "#38d8f8",
+              tertiary: "#00668a",
+              "on-surface-variant": "#3c494d",
+              "on-primary-fixed-variant": "#004e5c",
+              "on-tertiary-fixed": "#001e2c",
+              "surface-container-high": "#e2e7ff",
+              "on-background": "#131b2e",
+              "tertiary-container": "#3dc0fb",
+              "surface-container-highest": "#dae2fd",
+              "on-tertiary": "#ffffff",
+              "on-secondary-container": "#00476e",
+              "on-error": "#ffffff",
+              "inverse-on-surface": "#eef0ff",
+              "on-error-container": "#93000a",
+              "outline-variant": "#bbc9cd",
+              background: "#faf8ff",
+              "surface-container-lowest": "#ffffff",
+              "secondary-fixed": "#cce5ff",
+              "surface-container": "#eaedff",
+              "primary-fixed": "#abedff",
+              "surface-bright": "#faf8ff",
+              "tertiary-fixed-dim": "#7bd0ff",
+              "primary-container": "#00c5e5",
+              "surface-dim": "#d2d9f4",
+              "error-container": "#ffdad6",
+              "on-surface": "#131b2e",
+              "on-primary-container": "#004d5b",
+              primary: "#00687a",
+              "on-primary": "#ffffff",
+              surface: "#faf8ff",
+              "tertiary-fixed": "#c4e7ff",
+              "on-secondary-fixed": "#001d31",
+              "surface-tint": "#00687a",
+              "secondary-fixed-dim": "#93ccff",
+              "primary-fixed-dim": "#38d8f8",
+              secondary: "#006398",
+              "inverse-surface": "#283044",
+              "on-primary-fixed": "#001f26",
+              "on-tertiary-container": "#004b68",
+              "on-secondary": "#ffffff",
+            },
+            borderRadius: {
+              DEFAULT: "1rem",
+              lg: "2rem",
+              xl: "3rem",
+              full: "9999px",
+            },
+            spacing: {
+              "gutter-tablet": "1.5rem",
+              "spacing-2xl": "3rem",
+              "gutter-desktop": "2rem",
+              "spacing-3xs": "0.125rem",
+              "spacing-3xl": "4rem",
+              "spacing-md": "1rem",
+              "spacing-4xl": "6rem",
+              "spacing-xs": "0.5rem",
+              "container-max": "80rem",
+              "gutter-mobile": "1rem",
+              "spacing-xl": "2rem",
+              "spacing-sm": "0.75rem",
+              "spacing-lg": "1.5rem",
+              "spacing-2xs": "0.25rem",
+            },
+            fontFamily: {
+              "headline-md": ["Plus Jakarta Sans"],
+              "headline-xl-mobile": ["Plus Jakarta Sans"],
+              "label-lg": ["Plus Jakarta Sans"],
+              "headline-xl": ["Plus Jakarta Sans"],
+              "headline-lg-mobile": ["Plus Jakarta Sans"],
+              "body-sm": ["Plus Jakarta Sans"],
+              "label-sm": ["Plus Jakarta Sans"],
+              "body-lg": ["Plus Jakarta Sans"],
+              "headline-lg": ["Plus Jakarta Sans"],
+              "label-md": ["Plus Jakarta Sans"],
+              "body-md": ["Plus Jakarta Sans"],
+              "headline-sm": ["Plus Jakarta Sans"],
+            },
+            fontSize: {
+              "headline-md": [
+                "28px",
+                {
+                  lineHeight: "36px",
+                  letterSpacing: "-0.01em",
+                  fontWeight: "600",
+                },
+              ],
+              "headline-xl-mobile": [
+                "36px",
+                {
+                  lineHeight: "44px",
+                  letterSpacing: "-0.02em",
+                  fontWeight: "700",
+                },
+              ],
+              "label-lg": [
+                "15px",
+                {
+                  lineHeight: "20px",
+                  letterSpacing: "0.02em",
+                  fontWeight: "600",
+                },
+              ],
+              "headline-xl": [
+                "56px",
+                {
+                  lineHeight: "64px",
+                  letterSpacing: "-0.03em",
+                  fontWeight: "700",
+                },
+              ],
+              "headline-lg-mobile": [
+                "28px",
+                {
+                  lineHeight: "36px",
+                  letterSpacing: "-0.01em",
+                  fontWeight: "600",
+                },
+              ],
+              "body-sm": [
+                "13px",
+                {
+                  lineHeight: "20px",
+                  letterSpacing: "0.01em",
+                  fontWeight: "400",
+                },
+              ],
+              "label-sm": [
+                "11px",
+                {
+                  lineHeight: "16px",
+                  letterSpacing: "0.06em",
+                  fontWeight: "700",
+                },
+              ],
+              "body-lg": [
+                "18px",
+                { lineHeight: "28px", letterSpacing: "0em", fontWeight: "400" },
+              ],
+              "headline-lg": [
+                "40px",
+                {
+                  lineHeight: "48px",
+                  letterSpacing: "-0.02em",
+                  fontWeight: "600",
+                },
+              ],
+              "label-md": [
+                "13px",
+                {
+                  lineHeight: "18px",
+                  letterSpacing: "0.03em",
+                  fontWeight: "600",
+                },
+              ],
+              "body-md": [
+                "15px",
+                { lineHeight: "24px", letterSpacing: "0em", fontWeight: "400" },
+              ],
+              "headline-sm": [
+                "20px",
+                { lineHeight: "28px", letterSpacing: "0em", fontWeight: "600" },
+              ],
+            },
+          },
+        },
+      };
+    </script>
+  </head>
+  <body
+    class="bg-background font-body-md text-body-md text-on-surface antialiased"
+  >
+    <aside
+      class="fixed left-0 top-0 h-full w-72 z-50 flex flex-col justify-between overflow-hidden"
+      style="
+        background: linear-gradient(
+          rgb(8, 47, 73) 0%,
+          rgba(14, 116, 144, 0.85) 50%,
+          rgb(15, 23, 42) 100%
+        );
+        backdrop-filter: blur(20px);
+        border-right: 1px solid rgba(56, 189, 248, 0.2);
+        box-shadow: rgba(8, 47, 73, 0.35) 4px 0px 28px -2px;
+      "
+    >
+      <div class="flex flex-col">
+        <div
+          class="px-spacing-lg pt-spacing-lg pb-spacing-md flex items-center gap-spacing-xs"
+        >
+          <div
+            class="w-9 h-9 rounded-DEFAULT flex items-center justify-center shadow-md"
+            style="
+              background: linear-gradient(
+                135deg,
+                rgb(0, 197, 229),
+                rgb(0, 104, 122)
+              );
+              border: 1px solid rgba(255, 255, 255, 0.25);
+            "
+          >
+            <span class="material-symbols-outlined text-white text-[22px]"
+              >apartment</span
+            >
+          </div>
+          <div>
+            <span
+              class="font-headline-sm text-headline-sm font-bold tracking-tight text-white block leading-none"
+              >AETHERIA</span
+            ><span
+              class="font-label-sm text-label-sm font-bold tracking-widest block mt-spacing-3xs text-primary-fixed"
+              >HOSPITALITY OS</span
+            >
+          </div>
+        </div>
+        <div class="px-spacing-lg py-spacing-xs">
+          <div
+            class="p-spacing-xs rounded-DEFAULT flex items-center justify-between"
+            style="
+              background: rgba(8, 47, 73, 0.65);
+              backdrop-filter: blur(12px);
+              border: 1px solid rgba(56, 189, 248, 0.25);
+            "
+          >
+            <div class="flex items-center gap-spacing-2xs">
+              <span
+                class="w-2 h-2 rounded-full animate-pulse bg-primary-container"
+              ></span
+              ><span
+                class="font-label-sm text-label-sm font-semibold text-white"
+                >Red Web 3.0 Node</span
+              >
+            </div>
+            <span
+              class="font-label-sm text-label-sm font-bold px-spacing-2xs py-spacing-3xs rounded-full bg-primary-container/20 text-primary-fixed border border-primary-container/30"
+              >v2.4.1</span
+            >
+          </div>
+        </div>
+        <nav class="flex flex-col gap-spacing-3xs px-spacing-sm mt-spacing-xs">
+          <a
+            class="flex items-center gap-spacing-sm px-spacing-md py-spacing-xs rounded-DEFAULT transition-all group hover:bg-white/10"
+            data-path="gestion-de-usuarios"
+            href="Gestionusuario.html"
+            style="color: rgba(226, 232, 255, 0.88)"
+            ><span
+              class="material-symbols-outlined group-hover:text-white transition-colors text-[20px] text-primary-fixed/80"
+              >manage_accounts</span
+            ><span
+              class="font-label-md text-label-md font-medium group-hover:text-white"
+              >Gestión de Usuarios</span
+            ></a
+          ><a
+            class="flex items-center gap-spacing-sm px-spacing-md py-spacing-xs rounded-DEFAULT transition-all group hover:bg-white/10"
+            data-path="reservas-y-check-in-out"
+            href="#"
+            style="color: rgba(226, 232, 255, 0.88)"
+            ><span
+              class="material-symbols-outlined group-hover:text-white transition-colors text-[20px] text-primary-fixed/80"
+              >hotel</span
+            ><span
+              class="font-label-md text-label-md font-medium group-hover:text-white"
+              >Reservas y Check-in/out</span
+            ></a
+          ><a
+            class="flex items-center gap-spacing-sm px-spacing-md py-spacing-xs rounded-DEFAULT transition-all group hover:bg-white/10"
+            data-path="gestion-de-habitaciones"
+            href="GestionHabitaciones.html"
+            style="color: rgba(226, 232, 255, 0.88)"
+            ><span
+              class="material-symbols-outlined group-hover:text-white transition-colors text-[20px] text-primary-fixed/80"
+              >meeting_room</span
+            ><span
+              class="font-label-md text-label-md font-medium group-hover:text-white"
+              >Gestión de Habitaciones</span
+            ></a
+          ><a
+            class="flex items-center gap-spacing-sm px-spacing-md py-spacing-xs rounded-DEFAULT transition-all group hover:bg-white/10"
+            data-path="facturacion-y-pagos"
+            href="#"
+            style="color: rgba(226, 232, 255, 0.88)"
+            ><span
+              class="material-symbols-outlined group-hover:text-white transition-colors text-[20px] text-primary-fixed/80"
+              >account_balance_wallet</span
+            ><span
+              class="font-label-md text-label-md font-medium group-hover:text-white"
+              >Facturación y Pagos</span
+            ></a
+          ><a
+            class="flex items-center gap-spacing-sm px-spacing-md py-spacing-xs rounded-DEFAULT transition-all group hover:bg-white/10"
+            data-path="servicios-adicionales"
+            href="#"
+            style="color: rgba(226, 232, 255, 0.88)"
+            ><span
+              class="material-symbols-outlined group-hover:text-white transition-colors text-[20px] text-primary-fixed/80"
+              >spa</span
+            ><span
+              class="font-label-md text-label-md font-medium group-hover:text-white"
+              >Servicios Adicionales</span
+            ></a
+          ><a
+            class="flex items-center gap-spacing-sm px-spacing-md py-spacing-xs rounded-DEFAULT transition-all group hover:bg-white/10"
+            data-path="reportes-e-inteligencia-de-negocio"
+            href="#"
+            style="color: rgba(226, 232, 255, 0.88)"
+            ><span
+              class="material-symbols-outlined group-hover:text-white transition-colors text-[20px] text-primary-fixed/80"
+              >analytics</span
+            ><span
+              class="font-label-md text-label-md font-medium group-hover:text-white"
+              >Reportes e Inteligencia</span
+            ></a
+          ><a
+            class="flex items-center gap-spacing-sm px-spacing-md py-spacing-xs rounded-DEFAULT transition-all group hover:bg-white/10"
+            data-path="mantenimiento"
+            href="#"
+            style="color: rgba(226, 232, 255, 0.88)"
+            ><span
+              class="material-symbols-outlined group-hover:text-white transition-colors text-[20px] text-primary-fixed/80"
+              >handyman</span
+            ><span
+              class="font-label-md text-label-md font-medium group-hover:text-white"
+              >Mantenimiento</span
+            ></a
+          >
+        </nav>
+      </div>
+      <div class="p-spacing-md flex flex-col gap-spacing-sm">
+        <div
+          class="rounded-DEFAULT p-spacing-sm backdrop-blur-md"
+          style="
+            background: rgba(8, 47, 73, 0.65);
+            backdrop-filter: blur(16px);
+            border: 1px solid rgba(56, 189, 248, 0.25);
+          "
+        >
+          <div class="flex items-center justify-between mb-spacing-xs">
+            <div class="flex items-center gap-spacing-2xs">
+              <span class="w-2 h-2 rounded-full bg-primary-container"></span
+              ><span class="font-label-sm text-label-sm font-medium text-white"
+                >En línea</span
+              >
+            </div>
+            <span
+              class="font-label-sm text-label-sm font-bold px-spacing-2xs py-spacing-3xs rounded-full bg-primary-container/20 text-primary-fixed border border-primary-container/30"
+              >Riviera Maya</span
+            >
+          </div>
+          <div class="flex items-center gap-spacing-xs">
+            <div
+              class="w-9 h-9 rounded-full flex items-center justify-center shrink-0"
+              style="
+                background: rgba(0, 197, 229, 0.25);
+                border: 1px solid rgba(56, 189, 248, 0.35);
+              "
+            >
+              <span class="material-symbols-outlined text-[20px] text-white"
+                >shield_person</span
+              >
+            </div>
+            <div class="flex flex-col min-w-0 flex-1">
+              <span
+                class="font-label-md text-label-md font-semibold text-white truncate"
+                >Valeria Santos</span
+              ><span
+                class="font-label-sm text-label-sm truncate text-primary-fixed"
+                >Administrador General</span
+              >
+            </div>
+          </div>
+        </div>
+        <button
+          class="w-full flex items-center justify-center gap-spacing-xs py-spacing-xs px-spacing-sm rounded-DEFAULT transition-colors hover:bg-white/10 text-white"
+          data-logout
+          type="button"
+          style="
+            background: rgba(8, 47, 73, 0.45);
+            border: 1px solid rgba(56, 189, 248, 0.2);
+          "
+        >
+          <span class="material-symbols-outlined text-[18px] text-primary-fixed"
+            >logout</span
+          ><span class="font-label-md text-label-md font-semibold"
+            >Cerrar Sesión</span
+          >
+        </button>
+      </div>
+    </aside>
+    <div class="pl-72">
+      <header
+        class="fixed top-0 left-72 right-0 h-16 bg-surface-container-lowest/75 backdrop-blur-xl z-40 flex items-center justify-between px-gutter-desktop shadow-[0_1px_8px_rgba(0,0,0,0.03)]"
+      >
+        <div class="flex items-center gap-spacing-md flex-1 max-w-xl">
+          <div
+            class="flex items-center gap-spacing-2xs text-on-surface-variant"
+          >
+            <span
+              class="font-label-sm text-label-sm font-semibold uppercase tracking-wider"
+              >PMS</span
+            ><span class="material-symbols-outlined text-[14px]"
+              >chevron_right</span
+            ><span class="font-label-sm text-label-sm font-bold text-on-surface"
+              >Riviera Maya Hub</span
+            >
+          </div>
+          <div class="relative flex-1">
+            <span
+              class="material-symbols-outlined absolute left-spacing-sm top-1/2 -translate-y-1/2 text-outline text-[18px]"
+              >search</span
+            ><input
+              class="w-full pl-9 pr-spacing-sm py-spacing-2xs rounded-full bg-surface-container-low/60 text-on-surface placeholder:text-outline font-body-sm text-body-sm focus:outline-none focus:ring-2 focus:ring-primary/20"
+              placeholder="Buscar habitación, huésped, contrato Web3 o reserva..."
+              type="text"
+            />
+          </div>
+        </div>
+        <div class="flex items-center gap-spacing-sm">
+          <div
+            class="hidden lg:flex items-center gap-spacing-2xs px-spacing-sm py-spacing-2xs bg-surface-container-low rounded-full"
+          >
+            <span class="w-2 h-2 rounded-full bg-primary animate-ping"></span
+            ><span
+              class="font-label-sm text-label-sm text-on-surface-variant font-medium"
+              >Red Web 3.0 Sincronizada</span
+            >
+          </div>
+          <button
+            class="relative p-spacing-xs rounded-full hover:bg-surface-container-high text-on-surface-variant hover:text-on-surface transition-colors"
+          >
+            <span class="material-symbols-outlined text-[20px]"
+              >notifications</span
+            ><span
+              class="absolute top-1 right-1 w-2 h-2 rounded-full bg-error"
+            ></span></button
+          ><button
+            class="flex items-center gap-spacing-2xs px-spacing-md py-spacing-xs rounded-full bg-gradient-to-r from-primary to-primary-container text-on-primary font-label-md text-label-md font-bold shadow-[0_10px_25px_-5px_rgba(0,197,229,0.35)] hover:shadow-[0_12px_28px_-5px_rgba(0,197,229,0.5)] transition-all"
+          >
+            <span class="material-symbols-outlined text-[18px]">add</span
+            ><span class="">Nueva Reserva</span>
+          </button>
+          <div
+            class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"
+          >
+            <span class="material-symbols-outlined text-on-primary text-[18px]"
+              >person</span
+            >
+          </div>
+        </div>
+      </header>
+      <main class="w-full pt-16 px-gutter-desktop pb-spacing-2xl">
+        <div class="flex flex-col w-full">
+          <!-- Subtle Ambient Glow Orbs behind Hero/Top area -->
+          <div class="relative w-full overflow-hidden">
+            <div
+              class="absolute -top-24 -left-20 w-96 h-96 bg-primary-container/10 rounded-full blur-3xl pointer-events-none"
+            ></div>
+            <div
+              class="absolute top-10 right-10 w-80 h-80 bg-secondary-container/15 rounded-full blur-3xl pointer-events-none"
+            ></div>
+            <!-- Executive Greeting & Action Bar -->
+            <section class="relative z-10 pt-spacing-sm pb-spacing-lg">
+              <div
+                class="flex flex-col xl:flex-row xl:items-end justify-between gap-spacing-md"
+              >
+                <div>
+                  <div class="flex items-center gap-spacing-xs mb-spacing-2xs">
+                    <span
+                      class="inline-flex items-center gap-spacing-2xs px-spacing-sm py-spacing-3xs rounded-full bg-primary/10 text-primary font-label-sm text-label-sm uppercase tracking-wider"
+                    >
+                      <span
+                        class="w-2 h-2 rounded-full bg-primary-container animate-ping"
+                      ></span>
+                      Smart Contracts Activos • PMS Riviera Maya
+                    </span>
+                    <span class="text-outline-variant text-body-sm">•</span>
+                    <span class="font-label-sm text-label-sm text-outline"
+                      >Ethereum Node #8824</span
+                    >
+                  </div>
+                  <h1
+                    class="font-headline-lg text-headline-lg text-on-surface tracking-tight"
+                  >
+                    ¡Bienvenido de vuelta,
+                    <span
+                      class="text-transparent bg-clip-text bg-gradient-to-r from-primary to-primary-container"
+                      >Carlos Mendoza</span
+                    >!
+                  </h1>
+                  <p
+                    class="font-body-md text-body-md text-on-surface-variant mt-spacing-3xs"
+                  >
+                    Administrador General • Resumen ejecutivo y sincronización
+                    descentralizada en tiempo real.
+                  </p>
+                </div>
+                <!-- Controls: Time Range & Express Actions -->
+                <div class="flex flex-wrap items-center gap-spacing-sm">
+                  <!-- Segmented Filter Pill -->
+                  <div
+                    class="bg-surface-container-low p-spacing-3xs rounded-full flex items-center shadow-sm"
+                  >
+                    <button
+                      class="px-spacing-md py-spacing-2xs rounded-full bg-surface-container-lowest font-label-md text-label-md text-primary font-bold shadow-sm transition-all"
+                      id="filter-today"
+                      onclick="setActivePeriod(this)"
+                    >
+                      Hoy
+                    </button>
+                    <button
+                      class="px-spacing-md py-spacing-2xs rounded-full font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-all"
+                      id="filter-week"
+                      onclick="setActivePeriod(this)"
+                    >
+                      Semana
+                    </button>
+                    <button
+                      class="px-spacing-md py-spacing-2xs rounded-full font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-all"
+                      id="filter-month"
+                      onclick="setActivePeriod(this)"
+                    >
+                      Mes
+                    </button>
+                  </div>
+                  <!-- Secondary Action: Export -->
+                  <button
+                    class="flex items-center gap-spacing-2xs px-spacing-md py-spacing-xs rounded-full bg-surface-container-lowest text-on-surface hover:bg-surface-container-high transition-all shadow-sm group"
+                  >
+                    <span
+                      class="material-symbols-outlined text-[18px] text-primary group-hover:scale-110 transition-transform"
+                      >download</span
+                    >
+                    <span class="font-label-md text-label-md font-semibold"
+                      >Exportar Resumen</span
+                    >
+                  </button>
+                  <!-- Primary Action: Express Check-In -->
+                  <button
+                    class="flex items-center gap-spacing-2xs px-spacing-lg py-spacing-xs rounded-full bg-gradient-to-r from-primary to-primary-container text-on-primary font-label-lg text-label-lg font-bold shadow-[0_10px_25px_-5px_rgba(0,197,229,0.4)] hover:shadow-[0_14px_30px_-5px_rgba(0,197,229,0.55)] transition-all transform hover:-translate-y-0.5"
+                    onclick="triggerModal()"
+                  >
+                    <span class="material-symbols-outlined text-[20px]"
+                      >add_circle</span
+                    >
+                    <span class="">+ Check-in Express</span>
+                  </button>
+                </div>
+              </div>
+            </section>
+            <!-- 4 High-Impact KPI Cards Grid -->
+            <section
+              class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-spacing-md mb-spacing-xl"
+            >
+              <!-- Card 1: Ocupación Total -->
+              <div
+                class="relative bg-surface-container-lowest/80 backdrop-blur-xl rounded-DEFAULT p-spacing-lg shadow-[0_20px_40px_-15px_rgba(15,23,42,0.06)] flex flex-col justify-between overflow-hidden group hover:-translate-y-1 transition-all duration-300"
+              >
+                <div
+                  class="absolute -right-6 -bottom-6 w-28 h-28 bg-primary-container/10 rounded-full blur-xl group-hover:scale-125 transition-transform"
+                ></div>
+                <div>
+                  <div class="flex items-center justify-between mb-spacing-sm">
+                    <span
+                      class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider font-bold"
+                      >Ocupación Total</span
+                    >
+                    <div
+                      class="w-8 h-8 rounded-full bg-primary-fixed flex items-center justify-center text-on-primary-fixed-variant"
+                    >
+                      <span class="material-symbols-outlined text-[18px]"
+                        >bed</span
+                      >
+                    </div>
+                  </div>
+                  <div class="flex items-baseline gap-spacing-xs">
+                    <span
+                      class="font-headline-xl text-headline-xl text-on-surface leading-none font-bold"
+                      >92.4%</span
+                    >
+                    <span
+                      class="inline-flex items-center text-primary font-label-sm text-label-sm font-bold bg-primary-fixed/50 px-spacing-2xs py-spacing-3xs rounded-full"
+                    >
+                      <span class="material-symbols-outlined text-[14px]"
+                        >arrow_upward</span
+                      >+4.2%
+                    </span>
+                  </div>
+                  <p
+                    class="font-body-sm text-body-sm text-on-surface-variant mt-spacing-2xs"
+                  >
+                    231 de 250 habitaciones ocupadas
+                  </p>
+                </div>
+                <div class="mt-spacing-md">
+                  <div
+                    class="w-full bg-surface-container h-2 rounded-full overflow-hidden"
+                  >
+                    <div
+                      class="bg-gradient-to-r from-primary to-primary-container h-full rounded-full transition-all duration-1000"
+                      style="width: 92.4%"
+                    ></div>
+                  </div>
+                  <div
+                    class="flex justify-between font-label-sm text-label-sm text-outline mt-spacing-3xs"
+                  >
+                    <span class="">Objetivo mensual: 88%</span>
+                    <span class="text-primary font-semibold">Superado</span>
+                  </div>
+                </div>
+              </div>
+              <!-- Card 2: Llegadas & Check-ins Hoy -->
+              <div
+                class="relative bg-surface-container-lowest/80 backdrop-blur-xl rounded-DEFAULT p-spacing-lg shadow-[0_20px_40px_-15px_rgba(15,23,42,0.06)] flex flex-col justify-between overflow-hidden group hover:-translate-y-1 transition-all duration-300"
+              >
+                <div
+                  class="absolute -right-6 -bottom-6 w-28 h-28 bg-secondary-container/10 rounded-full blur-xl group-hover:scale-125 transition-transform"
+                ></div>
+                <div>
+                  <div class="flex items-center justify-between mb-spacing-sm">
+                    <span
+                      class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider font-bold"
+                      >Llegadas Hoy</span
+                    >
+                    <div
+                      class="w-8 h-8 rounded-full bg-secondary-fixed flex items-center justify-center text-on-secondary-fixed-variant"
+                    >
+                      <span class="material-symbols-outlined text-[18px]"
+                        >login</span
+                      >
+                    </div>
+                  </div>
+                  <div class="flex items-baseline gap-spacing-xs">
+                    <span
+                      class="font-headline-xl text-headline-xl text-on-surface leading-none font-bold"
+                      >38</span
+                    >
+                    <span
+                      class="font-label-md text-label-md text-outline font-medium"
+                      >esperadas</span
+                    >
+                  </div>
+                  <p
+                    class="font-body-sm text-body-sm text-on-surface-variant mt-spacing-2xs"
+                  >
+                    14 ya completaron su registro en resort
+                  </p>
+                </div>
+                <div
+                  class="mt-spacing-md flex items-center justify-between p-spacing-xs rounded-DEFAULT bg-surface-container-low"
+                >
+                  <div class="flex items-center gap-spacing-2xs">
+                    <span
+                      class="material-symbols-outlined text-primary text-[18px]"
+                      >contactless</span
+                    >
+                    <span
+                      class="font-label-sm text-label-sm text-on-surface font-semibold"
+                      >28 Llaves NFC emitidas</span
+                    >
+                  </div>
+                  <span
+                    class="font-label-sm text-label-sm text-primary font-bold"
+                    >73.6%</span
+                  >
+                </div>
+              </div>
+              <!-- Card 3: Salidas & Check-outs Hoy -->
+              <div
+                class="relative bg-surface-container-lowest/80 backdrop-blur-xl rounded-DEFAULT p-spacing-lg shadow-[0_20px_40px_-15px_rgba(15,23,42,0.06)] flex flex-col justify-between overflow-hidden group hover:-translate-y-1 transition-all duration-300"
+              >
+                <div
+                  class="absolute -right-6 -bottom-6 w-28 h-28 bg-surface-container-highest/60 rounded-full blur-xl group-hover:scale-125 transition-transform"
+                ></div>
+                <div>
+                  <div class="flex items-center justify-between mb-spacing-sm">
+                    <span
+                      class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider font-bold"
+                      >Salidas Hoy</span
+                    >
+                    <div
+                      class="w-8 h-8 rounded-full bg-surface-container-high flex items-center justify-center text-on-surface"
+                    >
+                      <span class="material-symbols-outlined text-[18px]"
+                        >logout</span
+                      >
+                    </div>
+                  </div>
+                  <div class="flex items-baseline gap-spacing-xs">
+                    <span
+                      class="font-headline-xl text-headline-xl text-on-surface leading-none font-bold"
+                      >26</span
+                    >
+                    <span
+                      class="font-label-md text-label-md text-outline font-medium"
+                      >programados</span
+                    >
+                  </div>
+                  <p
+                    class="font-body-sm text-body-sm text-on-surface-variant mt-spacing-2xs"
+                  >
+                    18 Check-outs express auto-liquidados
+                  </p>
+                </div>
+                <div
+                  class="mt-spacing-md flex items-center justify-between p-spacing-xs rounded-DEFAULT bg-surface-container-low"
+                >
+                  <div class="flex items-center gap-spacing-2xs">
+                    <span
+                      class="material-symbols-outlined text-outline text-[18px]"
+                      >fact_check</span
+                    >
+                    <span
+                      class="font-label-sm text-label-sm text-on-surface-variant font-medium"
+                      >8 habitaciones en revisión</span
+                    >
+                  </div>
+                  <span class="w-2 h-2 rounded-full bg-secondary"></span>
+                </div>
+              </div>
+              <!-- Card 4: Ingresos del Día & RevPAR -->
+              <div
+                class="relative bg-gradient-to-br from-inverse-surface to-on-surface text-on-primary rounded-DEFAULT p-spacing-lg shadow-[0_20px_40px_-15px_rgba(15,23,42,0.18)] flex flex-col justify-between overflow-hidden group hover:-translate-y-1 transition-all duration-300"
+              >
+                <div
+                  class="absolute -right-10 -bottom-10 w-36 h-36 bg-primary-container/20 rounded-full blur-2xl group-hover:scale-125 transition-transform"
+                ></div>
+                <div>
+                  <div class="flex items-center justify-between mb-spacing-sm">
+                    <span
+                      class="font-label-sm text-label-sm text-primary-fixed uppercase tracking-wider font-bold"
+                      >Ingresos del Día</span
+                    >
+                    <div
+                      class="w-8 h-8 rounded-full bg-surface-container-lowest/10 backdrop-blur-md flex items-center justify-center text-primary-container"
+                    >
+                      <span class="material-symbols-outlined text-[18px]"
+                        >account_balance_wallet</span
+                      >
+                    </div>
+                  </div>
+                  <div class="flex items-baseline gap-spacing-xs">
+                    <span
+                      class="font-headline-xl text-headline-xl text-surface-container-lowest leading-none font-bold"
+                      >$48,920</span
+                    >
+                    <span
+                      class="font-label-sm text-label-sm text-primary-container font-semibold"
+                      >USD</span
+                    >
+                  </div>
+                  <p
+                    class="font-body-sm text-body-sm text-outline-variant mt-spacing-2xs"
+                  >
+                    Liquidación cripto &amp; FIAT unificada
+                  </p>
+                </div>
+                <div
+                  class="mt-spacing-md pt-spacing-xs flex items-center justify-between"
+                >
+                  <div>
+                    <span
+                      class="block font-label-sm text-label-sm text-outline-variant"
+                      >RevPAR</span
+                    >
+                    <span
+                      class="font-label-md text-label-md text-surface-container-lowest font-bold"
+                      >$195.68</span
+                    >
+                  </div>
+                  <span class="text-outline text-body-sm">|</span>
+                  <div class="text-right">
+                    <span
+                      class="block font-label-sm text-label-sm text-outline-variant"
+                      >Ticket Medio</span
+                    >
+                    <span
+                      class="font-label-md text-label-md text-surface-container-lowest font-bold"
+                      >$310.00</span
+                    >
+                  </div>
+                </div>
+              </div>
+            </section>
+            <!-- Main Content Split Grid: 8 Columns Central + 4 Columns Quick Control -->
+            <div class="grid grid-cols-1 xl:grid-cols-12 gap-spacing-lg">
+              <!-- Central Operational Flow (8 Cols) -->
+              <div class="xl:col-span-8 flex flex-col gap-spacing-lg">
+                <!-- Visual Room Status & Inventory Distribution -->
+                <div
+                  class="bg-surface-container-lowest/85 backdrop-blur-xl rounded-DEFAULT p-spacing-lg shadow-[0_20px_40px_-15px_rgba(15,23,42,0.06)]"
+                >
+                  <div
+                    class="flex flex-col sm:flex-row sm:items-center justify-between gap-spacing-sm mb-spacing-md"
+                  >
+                    <div>
+                      <h2
+                        class="font-headline-sm text-headline-sm text-on-surface tracking-tight font-bold"
+                      >
+                        Distribución de Inventario en Tiempo Real
+                      </h2>
+                      <p
+                        class="font-body-sm text-body-sm text-on-surface-variant"
+                      >
+                        Monitoreo por categorías de propiedad e infraestructura
+                      </p>
+                    </div>
+                    <!-- Legend Badges -->
+                    <div class="flex flex-wrap items-center gap-spacing-xs">
+                      <span
+                        class="inline-flex items-center gap-spacing-3xs font-label-sm text-label-sm px-spacing-xs py-spacing-3xs rounded-full bg-primary-fixed text-on-primary-fixed-variant font-medium"
+                      >
+                        <span
+                          class="w-1.5 h-1.5 rounded-full bg-primary"
+                        ></span>
+                        Ocupada (231)
+                      </span>
+                      <span
+                        class="inline-flex items-center gap-spacing-3xs font-label-sm text-label-sm px-spacing-xs py-spacing-3xs rounded-full bg-surface-container text-on-surface font-medium"
+                      >
+                        <span
+                          class="w-1.5 h-1.5 rounded-full bg-secondary-container"
+                        ></span>
+                        Disponible (11)
+                      </span>
+                      <span
+                        class="inline-flex items-center gap-spacing-3xs font-label-sm text-label-sm px-spacing-xs py-spacing-3xs rounded-full bg-surface-container-high text-on-surface font-medium"
+                      >
+                        <span
+                          class="w-1.5 h-1.5 rounded-full bg-outline"
+                        ></span>
+                        Limpieza (5)
+                      </span>
+                      <span
+                        class="inline-flex items-center gap-spacing-3xs font-label-sm text-label-sm px-spacing-xs py-spacing-3xs rounded-full bg-error-container text-on-error-container font-medium"
+                      >
+                        <span class="w-1.5 h-1.5 rounded-full bg-error"></span>
+                        Mant. (3)
+                      </span>
+                    </div>
+                  </div>
+                  <!-- Room Categories Grid with Visual Mini-Charts -->
+                  <div
+                    class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-spacing-sm"
+                  >
+                    <!-- Category 1 -->
+                    <div
+                      class="bg-surface-container-low/80 p-spacing-md rounded-DEFAULT hover:bg-surface-container transition-colors"
+                    >
+                      <div
+                        class="flex items-center justify-between mb-spacing-xs"
+                      >
+                        <span
+                          class="font-label-md text-label-md font-bold text-on-surface"
+                          >Suites Presidenciales</span
+                        >
+                        <span
+                          class="font-label-sm text-label-sm text-primary font-bold"
+                          >12/12</span
+                        >
+                      </div>
+                      <div
+                        class="w-full bg-surface-container-highest h-2 rounded-full overflow-hidden mb-spacing-xs"
+                      >
+                        <div
+                          class="bg-primary h-full rounded-full"
+                          style="width: 100%"
+                        ></div>
+                      </div>
+                      <div
+                        class="flex justify-between items-center text-body-sm font-body-sm text-on-surface-variant"
+                      >
+                        <span class="">100% Ocupación</span>
+                        <span
+                          class="font-label-sm text-label-sm text-primary font-semibold"
+                          >$850/noche</span
+                        >
+                      </div>
+                    </div>
+                    <!-- Category 2 -->
+                    <div
+                      class="bg-surface-container-low/80 p-spacing-md rounded-DEFAULT hover:bg-surface-container transition-colors"
+                    >
+                      <div
+                        class="flex items-center justify-between mb-spacing-xs"
+                      >
+                        <span
+                          class="font-label-md text-label-md font-bold text-on-surface"
+                          >Villas de Playa</span
+                        >
+                        <span
+                          class="font-label-sm text-label-sm text-primary font-bold"
+                          >36/40</span
+                        >
+                      </div>
+                      <div
+                        class="w-full bg-surface-container-highest h-2 rounded-full overflow-hidden mb-spacing-xs"
+                      >
+                        <div
+                          class="bg-primary-container h-full rounded-full"
+                          style="width: 90%"
+                        ></div>
+                      </div>
+                      <div
+                        class="flex justify-between items-center text-body-sm font-body-sm text-on-surface-variant"
+                      >
+                        <span class="">90% Ocupación</span>
+                        <span
+                          class="font-label-sm text-label-sm text-primary font-semibold"
+                          >$540/noche</span
+                        >
+                      </div>
+                    </div>
+                    <!-- Category 3 -->
+                    <div
+                      class="bg-surface-container-low/80 p-spacing-md rounded-DEFAULT hover:bg-surface-container transition-colors"
+                    >
+                      <div
+                        class="flex items-center justify-between mb-spacing-xs"
+                      >
+                        <span
+                          class="font-label-md text-label-md font-bold text-on-surface"
+                          >Cabañas Deluxe</span
+                        >
+                        <span
+                          class="font-label-sm text-label-sm text-primary font-bold"
+                          >68/75</span
+                        >
+                      </div>
+                      <div
+                        class="w-full bg-surface-container-highest h-2 rounded-full overflow-hidden mb-spacing-xs"
+                      >
+                        <div
+                          class="bg-secondary h-full rounded-full"
+                          style="width: 90.6%"
+                        ></div>
+                      </div>
+                      <div
+                        class="flex justify-between items-center text-body-sm font-body-sm text-on-surface-variant"
+                      >
+                        <span class="">90.6% Ocupación</span>
+                        <span
+                          class="font-label-sm text-label-sm text-primary font-semibold"
+                          >$320/noche</span
+                        >
+                      </div>
+                    </div>
+                    <!-- Category 4 -->
+                    <div
+                      class="bg-surface-container-low/80 p-spacing-md rounded-DEFAULT hover:bg-surface-container transition-colors"
+                    >
+                      <div
+                        class="flex items-center justify-between mb-spacing-xs"
+                      >
+                        <span
+                          class="font-label-md text-label-md font-bold text-on-surface"
+                          >Hab. Estándar Sol</span
+                        >
+                        <span
+                          class="font-label-sm text-label-sm text-primary font-bold"
+                          >115/123</span
+                        >
+                      </div>
+                      <div
+                        class="w-full bg-surface-container-highest h-2 rounded-full overflow-hidden mb-spacing-xs"
+                      >
+                        <div
+                          class="bg-tertiary-container h-full rounded-full"
+                          style="width: 93.4%"
+                        ></div>
+                      </div>
+                      <div
+                        class="flex justify-between items-center text-body-sm font-body-sm text-on-surface-variant"
+                      >
+                        <span class="">93.5% Ocupación</span>
+                        <span
+                          class="font-label-sm text-label-sm text-primary font-semibold"
+                          >$210/noche</span
+                        >
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <!-- Priority Check-in & Interactive Reservation Table -->
+                <div
+                  class="bg-surface-container-lowest/85 backdrop-blur-xl rounded-DEFAULT p-spacing-lg shadow-[0_20px_40px_-15px_rgba(15,23,42,0.06)]"
+                >
+                  <div
+                    class="flex flex-col sm:flex-row sm:items-center justify-between gap-spacing-sm mb-spacing-md"
+                  >
+                    <div>
+                      <h2
+                        class="font-headline-sm text-headline-sm text-on-surface tracking-tight font-bold"
+                      >
+                        Próximos Check-ins y Reservas Prioritarias
+                      </h2>
+                      <p
+                        class="font-body-sm text-body-sm text-on-surface-variant"
+                      >
+                        Huéspedes verificados con contrato inteligente o
+                        liquidación express
+                      </p>
+                    </div>
+                    <div class="flex items-center gap-spacing-2xs">
+                      <button
+                        class="px-spacing-sm py-spacing-2xs rounded-full bg-surface-container-low text-on-surface-variant hover:text-on-surface font-label-sm text-label-sm font-semibold flex items-center gap-spacing-3xs"
+                      >
+                        <span class="material-symbols-outlined text-[16px]"
+                          >filter_list</span
+                        >
+                        Filtrar
+                      </button>
+                      <button
+                        class="px-spacing-sm py-spacing-2xs rounded-full bg-surface-container-low text-on-surface-variant hover:text-on-surface font-label-sm text-label-sm font-semibold"
+                      >
+                        Ver todos (38)
+                      </button>
+                    </div>
+                  </div>
+                  <!-- Table Container -->
+                  <div class="overflow-x-auto">
+                    <table class="w-full text-left">
+                      <thead>
+                        <tr
+                          class="bg-surface-container-low text-on-surface-variant font-label-sm text-label-sm uppercase tracking-wider"
+                        >
+                          <th
+                            class="py-spacing-sm px-spacing-md rounded-l-DEFAULT"
+                          >
+                            Huésped
+                          </th>
+                          <th class="py-spacing-sm px-spacing-md">
+                            Habitación &amp; Tipo
+                          </th>
+                          <th class="py-spacing-sm px-spacing-md">Estancia</th>
+                          <th class="py-spacing-sm px-spacing-md">Estado</th>
+                          <th class="py-spacing-sm px-spacing-md">
+                            Monto Total
+                          </th>
+                          <th
+                            class="py-spacing-sm px-spacing-md rounded-r-DEFAULT text-right"
+                          >
+                            Acciones
+                          </th>
+                        </tr>
+                      </thead>
+                      <tbody class="divide-y-0">
+                        <!-- Row 1 -->
+                        <tr
+                          class="hover:bg-surface-container-low/50 transition-colors group"
+                        >
+                          <td class="py-spacing-sm px-spacing-md">
+                            <div class="flex items-center gap-spacing-xs">
+                              <div
+                                class="w-9 h-9 rounded-full bg-primary-fixed flex items-center justify-center font-bold text-on-primary-fixed-variant text-label-md"
+                              >
+                                AL
+                              </div>
+                              <div class="min-w-0">
+                                <span
+                                  class="font-label-md text-label-md font-bold text-on-surface block"
+                                  >Alejandra Loreto</span
+                                >
+                                <span
+                                  class="font-body-sm text-body-sm text-outline flex items-center gap-spacing-3xs"
+                                >
+                                  <span
+                                    class="material-symbols-outlined text-[12px] text-primary"
+                                    >verified</span
+                                  >
+                                  VIP Web3 Club
+                                </span>
+                              </div>
+                            </div>
+                          </td>
+                          <td class="py-spacing-sm px-spacing-md">
+                            <span
+                              class="font-label-md text-label-md font-bold text-on-surface block"
+                              >Villa 04</span
+                            >
+                            <span
+                              class="font-body-sm text-body-sm text-on-surface-variant"
+                              >Oceanfront Villa</span
+                            >
+                          </td>
+                          <td class="py-spacing-sm px-spacing-md">
+                            <span
+                              class="font-label-md text-label-md text-on-surface block"
+                              >24 Oct - 29 Oct</span
+                            >
+                            <span class="font-body-sm text-body-sm text-outline"
+                              >5 noches</span
+                            >
+                          </td>
+                          <td class="py-spacing-sm px-spacing-md">
+                            <span
+                              class="inline-flex items-center gap-spacing-3xs px-spacing-xs py-spacing-3xs rounded-full bg-primary-fixed text-on-primary-fixed-variant font-label-sm text-label-sm font-semibold"
+                            >
+                              <span
+                                class="material-symbols-outlined text-[14px]"
+                                >nfc</span
+                              >
+                              Llave NFC Activa
+                            </span>
+                          </td>
+                          <td class="py-spacing-sm px-spacing-md">
+                            <span
+                              class="font-label-md text-label-md font-bold text-on-surface block"
+                              >$2,700 USD</span
+                            >
+                            <span
+                              class="font-label-sm text-label-sm text-primary font-medium"
+                              >1.12 ETH (Pagado)</span
+                            >
+                          </td>
+                          <td class="py-spacing-sm px-spacing-md text-right">
+                            <div
+                              class="flex items-center justify-end gap-spacing-2xs"
+                            >
+                              <button
+                                class="p-spacing-2xs rounded-full hover:bg-surface-container text-on-surface-variant hover:text-primary transition-colors"
+                                title="Detalles"
+                              >
+                                <span
+                                  class="material-symbols-outlined text-[18px]"
+                                  >visibility</span
+                                >
+                              </button>
+                              <button
+                                class="px-spacing-sm py-spacing-2xs rounded-full bg-primary text-on-primary font-label-sm text-label-sm font-bold shadow-sm hover:shadow-md transition-all"
+                              >
+                                Check-in
+                              </button>
+                            </div>
+                          </td>
+                        </tr>
+                        <!-- Row 2 -->
+                        <tr
+                          class="hover:bg-surface-container-low/50 transition-colors group"
+                        >
+                          <td class="py-spacing-sm px-spacing-md">
+                            <div class="flex items-center gap-spacing-xs">
+                              <div
+                                class="w-9 h-9 rounded-full bg-secondary-fixed flex items-center justify-center font-bold text-on-secondary-fixed-variant text-label-md"
+                              >
+                                MS
+                              </div>
+                              <div class="min-w-0">
+                                <span
+                                  class="font-label-md text-label-md font-bold text-on-surface block"
+                                  >Marcus Sterling</span
+                                >
+                                <span
+                                  class="font-body-sm text-body-sm text-outline"
+                                  >Direct Booking</span
+                                >
+                              </div>
+                            </div>
+                          </td>
+                          <td class="py-spacing-sm px-spacing-md">
+                            <span
+                              class="font-label-md text-label-md font-bold text-on-surface block"
+                              >Suite 501</span
+                            >
+                            <span
+                              class="font-body-sm text-body-sm text-on-surface-variant"
+                              >Presidencial Penthouse</span
+                            >
+                          </td>
+                          <td class="py-spacing-sm px-spacing-md">
+                            <span
+                              class="font-label-md text-label-md text-on-surface block"
+                              >24 Oct - 27 Oct</span
+                            >
+                            <span class="font-body-sm text-body-sm text-outline"
+                              >3 noches</span
+                            >
+                          </td>
+                          <td class="py-spacing-sm px-spacing-md">
+                            <span
+                              class="inline-flex items-center gap-spacing-3xs px-spacing-xs py-spacing-3xs rounded-full bg-surface-container-highest text-on-surface font-label-sm text-label-sm font-semibold"
+                            >
+                              <span
+                                class="material-symbols-outlined text-[14px]"
+                                >check_circle</span
+                              >
+                              Check-in Online
+                            </span>
+                          </td>
+                          <td class="py-spacing-sm px-spacing-md">
+                            <span
+                              class="font-label-md text-label-md font-bold text-on-surface block"
+                              >$2,550 USD</span
+                            >
+                            <span
+                              class="font-label-sm text-label-sm text-secondary font-medium"
+                              >Tarjeta Visa ****4281</span
+                            >
+                          </td>
+                          <td class="py-spacing-sm px-spacing-md text-right">
+                            <div
+                              class="flex items-center justify-end gap-spacing-2xs"
+                            >
+                              <button
+                                class="px-spacing-sm py-spacing-2xs rounded-full bg-surface-container text-primary hover:bg-primary hover:text-on-primary font-label-sm text-label-sm font-semibold transition-all"
+                                title="Asignar Llave Digital"
+                              >
+                                Asignar Llave
+                              </button>
+                            </div>
+                          </td>
+                        </tr>
+                        <!-- Row 3 -->
+                        <tr
+                          class="hover:bg-surface-container-low/50 transition-colors group"
+                        >
+                          <td class="py-spacing-sm px-spacing-md">
+                            <div class="flex items-center gap-spacing-xs">
+                              <div
+                                class="w-9 h-9 rounded-full bg-surface-container-high flex items-center justify-center font-bold text-on-surface text-label-md"
+                              >
+                                EG
+                              </div>
+                              <div class="min-w-0">
+                                <span
+                                  class="font-label-md text-label-md font-bold text-on-surface block"
+                                  >Elena Gómez R.</span
+                                >
+                                <span
+                                  class="font-body-sm text-body-sm text-outline flex items-center gap-spacing-3xs"
+                                >
+                                  <span
+                                    class="material-symbols-outlined text-[12px] text-tertiary"
+                                    >diamond</span
+                                  >
+                                  Aetheria Member
+                                </span>
+                              </div>
+                            </div>
+                          </td>
+                          <td class="py-spacing-sm px-spacing-md">
+                            <span
+                              class="font-label-md text-label-md font-bold text-on-surface block"
+                              >Cabaña 112</span
+                            >
+                            <span
+                              class="font-body-sm text-body-sm text-on-surface-variant"
+                              >Deluxe Garden View</span
+                            >
+                          </td>
+                          <td class="py-spacing-sm px-spacing-md">
+                            <span
+                              class="font-label-md text-label-md text-on-surface block"
+                              >24 Oct - 26 Oct</span
+                            >
+                            <span class="font-body-sm text-body-sm text-outline"
+                              >2 noches</span
+                            >
+                          </td>
+                          <td class="py-spacing-sm px-spacing-md">
+                            <span
+                              class="inline-flex items-center gap-spacing-3xs px-spacing-xs py-spacing-3xs rounded-full bg-surface-container text-outline font-label-sm text-label-sm font-semibold"
+                            >
+                              <span
+                                class="material-symbols-outlined text-[14px]"
+                                >schedule</span
+                              >
+                              Confirmada (Llegada 17:00)
+                            </span>
+                          </td>
+                          <td class="py-spacing-sm px-spacing-md">
+                            <span
+                              class="font-label-md text-label-md font-bold text-on-surface block"
+                              >$640 USD</span
+                            >
+                            <span
+                              class="font-label-sm text-label-sm text-on-surface-variant font-medium"
+                              >Liquidado</span
+                            >
+                          </td>
+                          <td class="py-spacing-sm px-spacing-md text-right">
+                            <div
+                              class="flex items-center justify-end gap-spacing-2xs"
+                            >
+                              <button
+                                class="p-spacing-2xs rounded-full hover:bg-surface-container text-on-surface-variant hover:text-primary transition-colors"
+                                title="Detalles"
+                              >
+                                <span
+                                  class="material-symbols-outlined text-[18px]"
+                                  >more_vert</span
+                                >
+                              </button>
+                            </div>
+                          </td>
+                        </tr>
+                      </tbody>
+                    </table>
+                  </div>
+                </div>
+              </div>
+              <!-- Quick Control Side Panel (4 Cols) -->
+              <div class="xl:col-span-4 flex flex-col gap-spacing-lg">
+                <!-- Operational Maintenance & Housekeeping Alerts -->
+                <div
+                  class="bg-surface-container-lowest/85 backdrop-blur-xl rounded-DEFAULT p-spacing-lg shadow-[0_20px_40px_-15px_rgba(15,23,42,0.06)]"
+                >
+                  <div class="flex items-center justify-between mb-spacing-md">
+                    <div class="flex items-center gap-spacing-xs">
+                      <span
+                        class="w-2.5 h-2.5 rounded-full bg-error animate-pulse"
+                      ></span>
+                      <h2
+                        class="font-headline-sm text-headline-sm text-on-surface font-bold"
+                      >
+                        Alertas Operativas
+                      </h2>
+                    </div>
+                    <span
+                      class="px-spacing-xs py-spacing-3xs rounded-full bg-error-container text-on-error-container font-label-sm text-label-sm font-bold"
+                    >
+                      3 Pendientes
+                    </span>
+                  </div>
+                  <div class="flex flex-col gap-spacing-sm">
+                    <!-- Alert 1 -->
+                    <div
+                      class="p-spacing-sm rounded-DEFAULT bg-surface-container-low hover:bg-surface-container transition-colors flex items-start gap-spacing-sm"
+                    >
+                      <div
+                        class="p-spacing-xs rounded-full bg-error-container text-on-error-container shrink-0 mt-0.5"
+                      >
+                        <span class="material-symbols-outlined text-[18px]"
+                          >ac_unit</span
+                        >
+                      </div>
+                      <div class="min-w-0 flex-1">
+                        <div class="flex items-center justify-between">
+                          <span
+                            class="font-label-md text-label-md font-bold text-on-surface truncate"
+                            >Revisión AC Suite 402</span
+                          >
+                          <span
+                            class="font-label-sm text-label-sm text-error font-semibold"
+                            >Urgente</span
+                          >
+                        </div>
+                        <p
+                          class="font-body-sm text-body-sm text-on-surface-variant mt-spacing-3xs"
+                        >
+                          Técnico Juan R. en sitio (Llegada huésped 18:30)
+                        </p>
+                        <div
+                          class="flex items-center justify-between mt-spacing-xs"
+                        >
+                          <span class="font-label-sm text-label-sm text-outline"
+                            >Hace 18 min</span
+                          >
+                          <button
+                            class="font-label-sm text-label-sm text-primary font-bold hover:underline"
+                          >
+                            Resolver
+                          </button>
+                        </div>
+                      </div>
+                    </div>
+                    <!-- Alert 2 -->
+                    <div
+                      class="p-spacing-sm rounded-DEFAULT bg-surface-container-low hover:bg-surface-container transition-colors flex items-start gap-spacing-sm"
+                    >
+                      <div
+                        class="p-spacing-xs rounded-full bg-secondary-fixed text-on-secondary-fixed-variant shrink-0 mt-0.5"
+                      >
+                        <span class="material-symbols-outlined text-[18px]"
+                          >cleaning_services</span
+                        >
+                      </div>
+                      <div class="min-w-0 flex-1">
+                        <div class="flex items-center justify-between">
+                          <span
+                            class="font-label-md text-label-md font-bold text-on-surface truncate"
+                            >Limpieza prioritaria Villa 12</span
+                          >
+                          <span
+                            class="font-label-sm text-label-sm text-secondary font-semibold"
+                            >En Proceso</span
+                          >
+                        </div>
+                        <p
+                          class="font-body-sm text-body-sm text-on-surface-variant mt-spacing-3xs"
+                        >
+                          Equipo Ama de Llaves asignado #03. 80% completado.
+                        </p>
+                        <div
+                          class="flex items-center justify-between mt-spacing-xs"
+                        >
+                          <span class="font-label-sm text-label-sm text-outline"
+                            >Hace 34 min</span
+                          >
+                          <button
+                            class="font-label-sm text-label-sm text-primary font-bold hover:underline"
+                          >
+                            Inspeccionar
+                          </button>
+                        </div>
+                      </div>
+                    </div>
+                    <!-- Alert 3 -->
+                    <div
+                      class="p-spacing-sm rounded-DEFAULT bg-surface-container-low hover:bg-surface-container transition-colors flex items-start gap-spacing-sm"
+                    >
+                      <div
+                        class="p-spacing-xs rounded-full bg-primary-fixed text-on-primary-fixed-variant shrink-0 mt-0.5"
+                      >
+                        <span class="material-symbols-outlined text-[18px]"
+                          >sensor_door</span
+                        >
+                      </div>
+                      <div class="min-w-0 flex-1">
+                        <div class="flex items-center justify-between">
+                          <span
+                            class="font-label-md text-label-md font-bold text-on-surface truncate"
+                            >Batería Cerradura NFC Hab 215</span
+                          >
+                          <span
+                            class="font-label-sm text-label-sm text-on-surface-variant font-medium"
+                            >Bajo (14%)</span
+                          >
+                        </div>
+                        <p
+                          class="font-body-sm text-body-sm text-on-surface-variant mt-spacing-3xs"
+                        >
+                          Reemplazo preventivo requerido antes de 21:00 hrs.
+                        </p>
+                        <div
+                          class="flex items-center justify-between mt-spacing-xs"
+                        >
+                          <span class="font-label-sm text-label-sm text-outline"
+                            >Hace 1 h</span
+                          >
+                          <button
+                            class="font-label-sm text-label-sm text-primary font-bold hover:underline"
+                          >
+                            Asignar
+                          </button>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <!-- Beach Club & Spa POS Live Activity -->
+                <div
+                  class="bg-surface-container-lowest/85 backdrop-blur-xl rounded-DEFAULT p-spacing-lg shadow-[0_20px_40px_-15px_rgba(15,23,42,0.06)]"
+                >
+                  <div class="flex items-center justify-between mb-spacing-md">
+                    <div>
+                      <h2
+                        class="font-headline-sm text-headline-sm text-on-surface font-bold"
+                      >
+                        Beach Club &amp; Spa POS
+                      </h2>
+                      <p
+                        class="font-body-sm text-body-sm text-on-surface-variant"
+                      >
+                        Consumos y reservas activas hoy
+                      </p>
+                    </div>
+                    <span
+                      class="material-symbols-outlined text-primary text-[24px]"
+                      >pool</span
+                    >
+                  </div>
+                  <!-- Quick Micro-Metrics -->
+                  <div class="grid grid-cols-2 gap-spacing-xs mb-spacing-md">
+                    <div
+                      class="p-spacing-xs bg-surface-container-low rounded-DEFAULT"
+                    >
+                      <span
+                        class="font-label-sm text-label-sm text-outline block"
+                        >Beach Club Barra</span
+                      >
+                      <span
+                        class="font-headline-sm text-headline-sm font-bold text-on-surface"
+                        >$12,480</span
+                      >
+                      <span
+                        class="font-label-sm text-label-sm text-primary block mt-spacing-3xs"
+                        >84 transacciones</span
+                      >
+                    </div>
+                    <div
+                      class="p-spacing-xs bg-surface-container-low rounded-DEFAULT"
+                    >
+                      <span
+                        class="font-label-sm text-label-sm text-outline block"
+                        >Aetheria Maya Spa</span
+                      >
+                      <span
+                        class="font-headline-sm text-headline-sm font-bold text-on-surface"
+                        >19 / 22</span
+                      >
+                      <span
+                        class="font-label-sm text-label-sm text-secondary block mt-spacing-3xs"
+                        >Citas reservadas</span
+                      >
+                    </div>
+                  </div>
+                  <!-- Dynamic Live Feed -->
+                  <div class="space-y-spacing-xs">
+                    <div
+                      class="flex items-center justify-between py-spacing-2xs border-b border-surface-container/50"
+                    >
+                      <div class="flex items-center gap-spacing-xs">
+                        <span
+                          class="w-2 h-2 rounded-full bg-primary-container"
+                        ></span>
+                        <span
+                          class="font-label-md text-label-md text-on-surface"
+                          >Masaje Maya Obsidiana (Cabina 2)</span
+                        >
+                      </div>
+                      <span
+                        class="font-label-sm text-label-sm font-bold text-on-surface"
+                        >16:30</span
+                      >
+                    </div>
+                    <div
+                      class="flex items-center justify-between py-spacing-2xs border-b border-surface-container/50"
+                    >
+                      <div class="flex items-center gap-spacing-xs">
+                        <span
+                          class="w-2 h-2 rounded-full bg-secondary-container"
+                        ></span>
+                        <span
+                          class="font-label-md text-label-md text-on-surface"
+                          >Consumo Camastro #18 (Villa 04)</span
+                        >
+                      </div>
+                      <span
+                        class="font-label-sm text-label-sm font-bold text-primary"
+                        >$185 USD</span
+                      >
+                    </div>
+                    <div
+                      class="flex items-center justify-between py-spacing-2xs"
+                    >
+                      <div class="flex items-center gap-spacing-xs">
+                        <span class="w-2 h-2 rounded-full bg-primary"></span>
+                        <span
+                          class="font-label-md text-label-md text-on-surface"
+                          >Cata Vinos del Caribe (Rooftop)</span
+                        >
+                      </div>
+                      <span
+                        class="font-label-sm text-label-sm font-bold text-on-surface"
+                        >19:00</span
+                      >
+                    </div>
+                  </div>
+                  <!-- Bottom Shortcut to POS -->
+                  <button
+                    class="w-full mt-spacing-md py-spacing-xs rounded-full bg-surface-container text-on-surface hover:bg-surface-container-high transition-colors font-label-md text-label-md font-semibold flex items-center justify-center gap-spacing-2xs"
+                  >
+                    <span class="material-symbols-outlined text-[18px]"
+                      >receipt_long</span
+                    >
+                    Abrir Terminal POS Hotelera
+                  </button>
+                </div>
+                <!-- Navigation Flow & Landing Simulation -->
+                <div
+                  class="p-spacing-md rounded-DEFAULT bg-gradient-to-r from-surface-container-low to-surface-container flex items-center justify-between shadow-sm"
+                >
+                  <div class="flex items-center gap-spacing-xs">
+                    <div
+                      class="w-8 h-8 rounded-full bg-surface-container-lowest flex items-center justify-center text-primary shadow-sm"
+                    >
+                      <span class="material-symbols-outlined text-[18px]"
+                        >launch</span
+                      >
+                    </div>
+                    <div>
+                      <span
+                        class="font-label-md text-label-md font-bold text-on-surface block"
+                        >Portal Público &amp; Landing</span
+                      >
+                      <span
+                        class="font-body-sm text-body-sm text-on-surface-variant"
+                        >Revisar experiencia de reserva para huéspedes</span
+                      >
+                    </div>
+                  </div>
+                  <a
+                    class="px-spacing-sm py-spacing-2xs rounded-full bg-surface-container-lowest text-primary hover:text-on-primary hover:bg-primary font-label-sm text-label-sm font-bold shadow-sm transition-all"
+                    href="#"
+                  >
+                    Ir al Portal
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- Express Check-In Interactive Glass Modal (Hidden by Default) -->
+          <div
+            class="fixed inset-0 z-50 flex items-center justify-center bg-inverse-surface/40 backdrop-blur-md opacity-0 pointer-events-none transition-opacity duration-300"
+            id="express-checkin-modal"
+          >
+            <div
+              class="bg-surface-container-lowest/95 backdrop-blur-2xl rounded-lg p-spacing-xl max-w-lg w-full mx-spacing-md shadow-[0_25px_50px_-12px_rgba(15,23,42,0.25)] border-t border-surface-container-lowest transform scale-95 transition-transform duration-300"
+            >
+              <div class="flex items-center justify-between mb-spacing-md">
+                <div class="flex items-center gap-spacing-xs">
+                  <div
+                    class="w-10 h-10 rounded-full bg-primary-fixed flex items-center justify-center text-primary"
+                  >
+                    <span class="material-symbols-outlined text-[24px]"
+                      >contactless</span
+                    >
+                  </div>
+                  <div>
+                    <h3
+                      class="font-headline-sm text-headline-sm font-bold text-on-surface"
+                    >
+                      Check-in Express NFC
+                    </h3>
+                    <p class="font-body-sm text-body-sm text-outline">
+                      Emisión instantánea de llave digital segura
+                    </p>
+                  </div>
+                </div>
+                <button
+                  class="w-8 h-8 rounded-full hover:bg-surface-container flex items-center justify-center text-outline transition-colors"
+                  onclick="triggerModal()"
+                >
+                  <span class="material-symbols-outlined text-[20px]"
+                    >close</span
+                  >
+                </button>
+              </div>
+              <div class="space-y-spacing-sm mb-spacing-lg">
+                <div>
+                  <label
+                    class="block font-label-sm text-label-sm text-on-surface-variant font-semibold mb-spacing-3xs"
+                    >Código de Reserva o Wallet ID</label
+                  >
+                  <div class="relative">
+                    <input
+                      class="w-full bg-surface-container-low px-spacing-md py-spacing-xs rounded-full text-on-surface font-label-md text-label-md focus:outline-none focus:ring-2 focus:ring-primary/20"
+                      type="text"
+                      value="AETH-8849-0X72A"
+                    />
+                    <span
+                      class="material-symbols-outlined absolute right-3 top-2.5 text-primary text-[20px]"
+                      >check_circle</span
+                    >
+                  </div>
+                </div>
+                <div class="grid grid-cols-2 gap-spacing-sm">
+                  <div>
+                    <label
+                      class="block font-label-sm text-label-sm text-on-surface-variant font-semibold mb-spacing-3xs"
+                      >Habitación Asignada</label
+                    >
+                    <input
+                      class="w-full bg-surface-container px-spacing-md py-spacing-xs rounded-full text-on-surface font-label-md text-label-md focus:outline-none"
+                      readonly=""
+                      type="text"
+                      value="Villa 08 - Beachfront"
+                    />
+                  </div>
+                  <div>
+                    <label
+                      class="block font-label-sm text-label-sm text-on-surface-variant font-semibold mb-spacing-3xs"
+                      >Método de Acceso</label
+                    >
+                    <select
+                      class="w-full bg-surface-container-low px-spacing-md py-spacing-xs rounded-full text-on-surface font-label-md text-label-md focus:outline-none"
+                    >
+                      <option>Apple / Google Wallet NFC</option>
+                      <option>Tarjeta RFID Frecuente</option>
+                      <option>Código PIN Seguro</option>
+                    </select>
+                  </div>
+                </div>
+                <div
+                  class="p-spacing-sm rounded-DEFAULT bg-primary-fixed/40 flex items-center gap-spacing-xs"
+                >
+                  <span
+                    class="material-symbols-outlined text-primary text-[20px]"
+                    >lock</span
+                  >
+                  <span
+                    class="font-body-sm text-body-sm text-on-primary-fixed-variant"
+                    >El contrato inteligente retendrá el depósito de garantía
+                    ($500 USD) automáticamente en escrow.</span
+                  >
+                </div>
+              </div>
+              <div class="flex items-center justify-end gap-spacing-sm">
+                <button
+                  class="px-spacing-md py-spacing-xs rounded-full font-label-md text-label-md text-on-surface-variant hover:bg-surface-container transition-colors"
+                  onclick="triggerModal()"
+                >
+                  Cancelar
+                </button>
+                <button
+                  class="px-spacing-lg py-spacing-xs rounded-full bg-gradient-to-r from-primary to-primary-container text-on-primary font-label-md text-label-md font-bold shadow-md hover:shadow-lg transition-all"
+                  onclick="confirmCheckin()"
+                >
+                  Generar y Enviar Llave
+                </button>
+              </div>
+            </div>
+          </div>
+          <script>
+            function setActivePeriod(btn) {
+              const parent = btn.parentElement;
+              parent.querySelectorAll("button").forEach((b) => {
+                b.className =
+                  "px-spacing-md py-spacing-2xs rounded-full font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-all";
+              });
+              btn.className =
+                "px-spacing-md py-spacing-2xs rounded-full bg-surface-container-lowest font-label-md text-label-md text-primary font-bold shadow-sm transition-all";
+            }
+
+            function triggerModal() {
+              const modal = document.getElementById("express-checkin-modal");
+              const card = modal.querySelector("div");
+              if (modal.classList.contains("pointer-events-none")) {
+                modal.classList.remove("pointer-events-none", "opacity-0");
+                modal.classList.add("opacity-100");
+                card.classList.remove("scale-95");
+                card.classList.add("scale-100");
+              } else {
+                modal.classList.add("opacity-0", "pointer-events-none");
+                modal.classList.remove("opacity-100");
+                card.classList.add("scale-95");
+                card.classList.remove("scale-100");
+              }
+            }
+
+            function confirmCheckin() {
+              triggerModal();
+              // Optional subtle notification toast could trigger here
+            }
+          </script>
+        </div>
+      </main>
+    </div>
+    <script defer src="../assets/js/validation.js"></script>
+  </body>
+</html>

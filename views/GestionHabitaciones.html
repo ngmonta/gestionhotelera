@@ -1,0 +1,2821 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <link href="../assets/css/styles.css" rel="stylesheet" />
+    <title>Gestión de Habitaciones · Aetheria Hospitality OS</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200"
+      rel="stylesheet"
+    />
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+      rel="stylesheet"
+    />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "on-secondary-fixed-variant": "#004b73",
+              "surface-container-low": "#f2f3ff",
+              outline: "#6c797d",
+              "surface-variant": "#dae2fd",
+              "on-tertiary-fixed-variant": "#004c69",
+              "secondary-container": "#5bb8fe",
+              error: "#ba1a1a",
+              "inverse-primary": "#38d8f8",
+              tertiary: "#00668a",
+              "on-surface-variant": "#3c494d",
+              "on-primary-fixed-variant": "#004e5c",
+              "on-tertiary-fixed": "#001e2c",
+              "surface-container-high": "#e2e7ff",
+              "on-background": "#131b2e",
+              "tertiary-container": "#3dc0fb",
+              "surface-container-highest": "#dae2fd",
+              "on-tertiary": "#ffffff",
+              "on-secondary-container": "#00476e",
+              "on-error": "#ffffff",
+              "inverse-on-surface": "#eef0ff",
+              "on-error-container": "#93000a",
+              "outline-variant": "#bbc9cd",
+              background: "#faf8ff",
+              "surface-container-lowest": "#ffffff",
+              "secondary-fixed": "#cce5ff",
+              "surface-container": "#eaedff",
+              "primary-fixed": "#abedff",
+              "surface-bright": "#faf8ff",
+              "tertiary-fixed-dim": "#7bd0ff",
+              "primary-container": "#00c5e5",
+              "surface-dim": "#d2d9f4",
+              "error-container": "#ffdad6",
+              "on-surface": "#131b2e",
+              "on-primary-container": "#004d5b",
+              primary: "#00687a",
+              "on-primary": "#ffffff",
+              surface: "#faf8ff",
+              "tertiary-fixed": "#c4e7ff",
+              "on-secondary-fixed": "#001d31",
+              "surface-tint": "#00687a",
+              "secondary-fixed-dim": "#93ccff",
+              "primary-fixed-dim": "#38d8f8",
+              secondary: "#006398",
+              "inverse-surface": "#283044",
+              "on-primary-fixed": "#001f26",
+              "on-tertiary-container": "#004b68",
+              "on-secondary": "#ffffff",
+            },
+            borderRadius: {
+              DEFAULT: "1rem",
+              lg: "2rem",
+              xl: "3rem",
+              full: "9999px",
+            },
+            spacing: {
+              "gutter-tablet": "1.5rem",
+              "spacing-2xl": "3rem",
+              "gutter-desktop": "2rem",
+              "spacing-3xs": "0.125rem",
+              "spacing-3xl": "4rem",
+              "spacing-md": "1rem",
+              "spacing-4xl": "6rem",
+              "spacing-xs": "0.5rem",
+              "container-max": "80rem",
+              "gutter-mobile": "1rem",
+              "spacing-xl": "2rem",
+              "spacing-sm": "0.75rem",
+              "spacing-lg": "1.5rem",
+              "spacing-2xs": "0.25rem",
+            },
+            fontFamily: {
+              "headline-md": ["Plus Jakarta Sans"],
+              "headline-xl-mobile": ["Plus Jakarta Sans"],
+              "label-lg": ["Plus Jakarta Sans"],
+              "headline-xl": ["Plus Jakarta Sans"],
+              "headline-lg-mobile": ["Plus Jakarta Sans"],
+              "body-sm": ["Plus Jakarta Sans"],
+              "label-sm": ["Plus Jakarta Sans"],
+              "body-lg": ["Plus Jakarta Sans"],
+              "headline-lg": ["Plus Jakarta Sans"],
+              "label-md": ["Plus Jakarta Sans"],
+              "body-md": ["Plus Jakarta Sans"],
+              "headline-sm": ["Plus Jakarta Sans"],
+            },
+            fontSize: {
+              "headline-md": [
+                "28px",
+                {
+                  lineHeight: "36px",
+                  letterSpacing: "-0.01em",
+                  fontWeight: "600",
+                },
+              ],
+              "headline-xl-mobile": [
+                "36px",
+                {
+                  lineHeight: "44px",
+                  letterSpacing: "-0.02em",
+                  fontWeight: "700",
+                },
+              ],
+              "label-lg": [
+                "15px",
+                {
+                  lineHeight: "20px",
+                  letterSpacing: "0.02em",
+                  fontWeight: "600",
+                },
+              ],
+              "headline-xl": [
+                "56px",
+                {
+                  lineHeight: "64px",
+                  letterSpacing: "-0.03em",
+                  fontWeight: "700",
+                },
+              ],
+              "headline-lg-mobile": [
+                "28px",
+                {
+                  lineHeight: "36px",
+                  letterSpacing: "-0.01em",
+                  fontWeight: "600",
+                },
+              ],
+              "body-sm": [
+                "13px",
+                {
+                  lineHeight: "20px",
+                  letterSpacing: "0.01em",
+                  fontWeight: "400",
+                },
+              ],
+              "label-sm": [
+                "11px",
+                {
+                  lineHeight: "16px",
+                  letterSpacing: "0.06em",
+                  fontWeight: "700",
+                },
+              ],
+              "body-lg": [
+                "18px",
+                { lineHeight: "28px", letterSpacing: "0em", fontWeight: "400" },
+              ],
+              "headline-lg": [
+                "40px",
+                {
+                  lineHeight: "48px",
+                  letterSpacing: "-0.02em",
+                  fontWeight: "600",
+                },
+              ],
+              "label-md": [
+                "13px",
+                {
+                  lineHeight: "18px",
+                  letterSpacing: "0.03em",
+                  fontWeight: "600",
+                },
+              ],
+              "body-md": [
+                "15px",
+                { lineHeight: "24px", letterSpacing: "0em", fontWeight: "400" },
+              ],
+              "headline-sm": [
+                "20px",
+                { lineHeight: "28px", letterSpacing: "0em", fontWeight: "600" },
+              ],
+            },
+          },
+        },
+      };
+    </script>
+  </head>
+  <body
+    class="bg-background font-body-md text-body-md text-on-surface antialiased"
+  >
+    <aside
+      class="fixed left-0 top-0 h-full w-72 z-50 flex flex-col justify-between shadow-2xl"
+      style="
+        background: linear-gradient(
+          rgb(8, 47, 73) 0%,
+          rgba(14, 116, 144, 0.85) 50%,
+          rgb(15, 23, 42) 100%
+        );
+        backdrop-filter: blur(20px);
+        border-right: 1px solid rgba(56, 189, 248, 0.2);
+        box-shadow: rgba(0, 0, 0, 0.25) 4px 0px 24px;
+      "
+    >
+      <div class="flex flex-col">
+        <!-- Logo & Brand Header -->
+        <div
+          class="px-spacing-lg pt-spacing-lg pb-spacing-md flex items-center gap-spacing-xs"
+        >
+          <div
+            class="w-9 h-9 rounded-DEFAULT bg-gradient-to-tr from-primary to-primary-container flex items-center justify-center shadow-[0_10px_25px_-5px_rgba(0,197,229,0.4)] ring-1 ring-white/20"
+          >
+            <span class="material-symbols-outlined text-white text-[22px]"
+              >apartment</span
+            >
+          </div>
+          <div>
+            <span
+              class="font-headline-sm text-headline-sm font-bold tracking-tight text-white block leading-none drop-shadow-sm"
+              >AETHERIA</span
+            >
+            <span
+              class="font-label-sm text-label-sm font-bold tracking-widest text-primary-fixed-dim block mt-spacing-3xs"
+              >HOSPITALITY OS</span
+            >
+          </div>
+        </div>
+
+        <!-- Node Status Badge -->
+        <div class="px-spacing-lg py-spacing-xs">
+          <div
+            class="p-spacing-xs rounded-DEFAULT flex items-center justify-between"
+            style="
+              background: rgba(255, 255, 255, 0.08);
+              border: 1px solid rgba(56, 189, 248, 0.25);
+              backdrop-filter: blur(12px);
+            "
+          >
+            <div class="flex items-center gap-spacing-2xs">
+              <span
+                class="w-2 h-2 rounded-full bg-primary-fixed-dim animate-pulse"
+              ></span>
+              <span
+                class="font-label-sm text-label-sm text-cyan-100 font-semibold"
+                >Red Web 3.0 Node</span
+              >
+            </div>
+            <span
+              class="font-label-sm text-label-sm text-white font-bold px-spacing-2xs py-spacing-3xs rounded-full"
+              style="
+                background: rgba(0, 197, 229, 0.25);
+                border: 1px solid rgba(0, 197, 229, 0.4);
+              "
+              >v2.4.1</span
+            >
+          </div>
+        </div>
+
+        <!-- Navigation Links -->
+        <nav class="flex flex-col gap-spacing-3xs px-spacing-sm mt-spacing-xs">
+          <a
+            class="flex items-center gap-spacing-sm px-spacing-md py-spacing-xs rounded-DEFAULT text-cyan-100/75 hover:text-white transition-all group"
+            data-path="gestion-de-usuarios"
+            href="Gestionusuario.html"
+            style="transition: all 0.2s ease"
+            onmouseover="this.style.background = 'rgba(255,255,255,0.08)'"
+            onmouseout="this.style.background = 'transparent'"
+          >
+            <span
+              class="material-symbols-outlined text-cyan-200/70 group-hover:text-primary-fixed-dim transition-colors text-[20px]"
+              >manage_accounts</span
+            >
+            <span class="font-label-md text-label-md font-medium"
+              >Gestión de Usuarios</span
+            >
+          </a>
+          <a
+            class="flex items-center gap-spacing-sm px-spacing-md py-spacing-xs rounded-DEFAULT text-cyan-100/75 hover:text-white transition-all group"
+            data-path="reservas-y-check-in-out"
+            href="#"
+            style="transition: all 0.2s ease"
+            onmouseover="this.style.background = 'rgba(255,255,255,0.08)'"
+            onmouseout="this.style.background = 'transparent'"
+          >
+            <span
+              class="material-symbols-outlined text-cyan-200/70 group-hover:text-primary-fixed-dim transition-colors text-[20px]"
+              >hotel</span
+            >
+            <span class="font-label-md text-label-md font-medium"
+              >Reservas y Check-in/out</span
+            >
+          </a>
+          <!-- Active Item: Gestión de Habitaciones -->
+          <a
+            class="flex items-center gap-spacing-sm px-spacing-md py-spacing-xs rounded-DEFAULT font-semibold transition-all"
+            data-path="gestion-de-habitaciones"
+            href="#"
+            style="
+              background: linear-gradient(
+                90deg,
+                rgba(0, 197, 229, 0.28) 0%,
+                rgba(14, 116, 144, 0.35) 100%
+              );
+              border: 1px solid rgba(56, 189, 248, 0.45);
+              color: #ffffff;
+              box-shadow: 0 4px 20px rgba(0, 197, 229, 0.25);
+            "
+          >
+            <span
+              class="material-symbols-outlined text-[20px] text-primary-fixed-dim"
+              >meeting_room</span
+            >
+            <span class="font-label-md text-label-md text-white font-bold"
+              >Gestión de Habitaciones</span
+            >
+          </a>
+          <a
+            class="flex items-center gap-spacing-sm px-spacing-md py-spacing-xs rounded-DEFAULT text-cyan-100/75 hover:text-white transition-all group"
+            data-path="facturacion-y-pagos"
+            href="#"
+            style="transition: all 0.2s ease"
+            onmouseover="this.style.background = 'rgba(255,255,255,0.08)'"
+            onmouseout="this.style.background = 'transparent'"
+          >
+            <span
+              class="material-symbols-outlined text-cyan-200/70 group-hover:text-primary-fixed-dim transition-colors text-[20px]"
+              >account_balance_wallet</span
+            >
+            <span class="font-label-md text-label-md font-medium"
+              >Facturación y Pagos</span
+            >
+          </a>
+          <a
+            class="flex items-center gap-spacing-sm px-spacing-md py-spacing-xs rounded-DEFAULT text-cyan-100/75 hover:text-white transition-all group"
+            data-path="servicios-adicionales"
+            href="#"
+            style="transition: all 0.2s ease"
+            onmouseover="this.style.background = 'rgba(255,255,255,0.08)'"
+            onmouseout="this.style.background = 'transparent'"
+          >
+            <span
+              class="material-symbols-outlined text-cyan-200/70 group-hover:text-primary-fixed-dim transition-colors text-[20px]"
+              >spa</span
+            >
+            <span class="font-label-md text-label-md font-medium"
+              >Servicios Adicionales</span
+            >
+          </a>
+          <a
+            class="flex items-center gap-spacing-sm px-spacing-md py-spacing-xs rounded-DEFAULT text-cyan-100/75 hover:text-white transition-all group"
+            data-path="reportes-e-inteligencia-de-negocio"
+            href="#"
+            style="transition: all 0.2s ease"
+            onmouseover="this.style.background = 'rgba(255,255,255,0.08)'"
+            onmouseout="this.style.background = 'transparent'"
+          >
+            <span
+              class="material-symbols-outlined text-cyan-200/70 group-hover:text-primary-fixed-dim transition-colors text-[20px]"
+              >analytics</span
+            >
+            <span class="font-label-md text-label-md font-medium"
+              >Reportes e Inteligencia</span
+            >
+          </a>
+          <a
+            class="flex items-center gap-spacing-sm px-spacing-md py-spacing-xs rounded-DEFAULT text-cyan-100/75 hover:text-white transition-all group"
+            data-path="mantenimiento"
+            href="#"
+            style="transition: all 0.2s ease"
+            onmouseover="this.style.background = 'rgba(255,255,255,0.08)'"
+            onmouseout="this.style.background = 'transparent'"
+          >
+            <span
+              class="material-symbols-outlined text-cyan-200/70 group-hover:text-primary-fixed-dim transition-colors text-[20px]"
+              >handyman</span
+            >
+            <span class="font-label-md text-label-md font-medium"
+              >Mantenimiento</span
+            >
+          </a>
+        </nav>
+      </div>
+
+      <!-- Bottom User Profile and Logout -->
+      <div class="p-spacing-md flex flex-col gap-spacing-sm">
+        <div
+          class="rounded-DEFAULT p-spacing-sm"
+          style="
+            background: rgba(255, 255, 255, 0.07);
+            border: 1px solid rgba(56, 189, 248, 0.2);
+            backdrop-filter: blur(16px);
+          "
+        >
+          <div class="flex items-center justify-between mb-spacing-xs">
+            <div class="flex items-center gap-spacing-2xs">
+              <span class="w-2 h-2 rounded-full bg-emerald-400"></span>
+              <span
+                class="font-label-sm text-label-sm text-cyan-100/80 font-medium"
+                >En línea</span
+              >
+            </div>
+            <span
+              class="font-label-sm text-label-sm text-cyan-100 font-bold px-spacing-2xs py-spacing-3xs rounded-full"
+              style="
+                background: rgba(0, 197, 229, 0.25);
+                border: 1px solid rgba(0, 197, 229, 0.35);
+              "
+              >Riviera Maya</span
+            >
+          </div>
+          <div class="flex items-center gap-spacing-xs">
+            <div
+              class="w-9 h-9 rounded-full bg-gradient-to-tr from-primary to-secondary flex items-center justify-center shrink-0 ring-1 ring-white/30"
+            >
+              <span class="material-symbols-outlined text-white text-[20px]"
+                >shield_person</span
+              >
+            </div>
+            <div class="flex flex-col min-w-0 flex-1">
+              <span
+                class="font-label-md text-label-md font-semibold text-white truncate"
+                >Valeria Santos</span
+              >
+              <span
+                class="font-label-sm text-label-sm text-cyan-200/70 truncate"
+                >Administrador General</span
+              >
+            </div>
+          </div>
+        </div>
+        <button
+          class="w-full flex items-center justify-center gap-spacing-xs py-spacing-xs px-spacing-sm rounded-DEFAULT text-cyan-100/80 hover:text-white transition-all"
+          data-logout
+          type="button"
+          style="
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+          "
+          onmouseover="this.style.background = 'rgba(255, 255, 255, 0.12)'"
+          onmouseout="this.style.background = 'rgba(255, 255, 255, 0.05)'"
+        >
+          <span class="material-symbols-outlined text-[18px] text-cyan-200"
+            >logout</span
+          >
+          <span class="font-label-md text-label-md font-semibold"
+            >Cerrar Sesión</span
+          >
+        </button>
+      </div>
+    </aside>
+    <div class="pl-72">
+      <header
+        class="fixed top-0 left-72 right-0 h-16 bg-surface-container-lowest/75 backdrop-blur-xl z-40 flex items-center justify-between px-gutter-desktop shadow-[0_1px_8px_rgba(0,0,0,0.03)]"
+      >
+        <div class="flex items-center gap-spacing-md flex-1 max-w-xl">
+          <div
+            class="flex items-center gap-spacing-2xs text-on-surface-variant"
+          >
+            <span
+              class="font-label-sm text-label-sm font-semibold uppercase tracking-wider"
+              >PMS</span
+            ><span class="material-symbols-outlined text-[14px]"
+              >chevron_right</span
+            ><span class="font-label-sm text-label-sm font-bold text-on-surface"
+              >Riviera Maya Hub</span
+            >
+          </div>
+          <div class="relative flex-1">
+            <span
+              class="material-symbols-outlined absolute left-spacing-sm top-1/2 -translate-y-1/2 text-outline text-[18px]"
+              >search</span
+            ><input
+              class="w-full pl-9 pr-spacing-sm py-spacing-2xs rounded-full bg-surface-container-low/60 text-on-surface placeholder:text-outline font-body-sm text-body-sm focus:outline-none focus:ring-2 focus:ring-primary/20"
+              placeholder="Buscar habitación, huésped, contrato Web3 o reserva..."
+              type="text"
+            />
+          </div>
+        </div>
+        <div class="flex items-center gap-spacing-sm">
+          <div
+            class="hidden lg:flex items-center gap-spacing-2xs px-spacing-sm py-spacing-2xs bg-surface-container-low rounded-full"
+          >
+            <span class="w-2 h-2 rounded-full bg-primary animate-ping"></span
+            ><span
+              class="font-label-sm text-label-sm text-on-surface-variant font-medium"
+              >Red Web 3.0 Sincronizada</span
+            >
+          </div>
+          <button
+            class="relative p-spacing-xs rounded-full hover:bg-surface-container-high text-on-surface-variant hover:text-on-surface transition-colors"
+          >
+            <span class="material-symbols-outlined text-[20px]"
+              >notifications</span
+            ><span
+              class="absolute top-1 right-1 w-2 h-2 rounded-full bg-error"
+            ></span></button
+          ><button
+            class="flex items-center gap-spacing-2xs px-spacing-md py-spacing-xs rounded-full bg-gradient-to-r from-primary to-primary-container text-on-primary font-label-md text-label-md font-bold shadow-[0_10px_25px_-5px_rgba(0,197,229,0.35)] hover:shadow-[0_12px_28px_-5px_rgba(0,197,229,0.5)] transition-all"
+          >
+            <span class="material-symbols-outlined text-[18px]">add</span
+            ><span class="">Nueva Reserva</span>
+          </button>
+          <div
+            class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"
+          >
+            <span class="material-symbols-outlined text-on-primary text-[18px]"
+              >person</span
+            >
+          </div>
+        </div>
+      </header>
+      <main class="w-full pt-16 px-gutter-desktop pb-spacing-2xl">
+        <div class="flex flex-col w-full pb-spacing-3xl">
+          <!-- BREADCRUMBS & SECTION HEADER -->
+          <div
+            class="flex flex-col md:flex-row md:items-center justify-between gap-spacing-md mb-spacing-xl"
+          >
+            <div class="flex flex-col">
+              <div
+                class="flex items-center gap-spacing-2xs text-on-surface-variant mb-spacing-2xs"
+              >
+                <span
+                  class="font-label-sm text-label-sm font-semibold tracking-wider uppercase text-primary"
+                  >PMS</span
+                >
+                <span class="material-symbols-outlined text-[14px]"
+                  >chevron_right</span
+                >
+                <span
+                  class="font-label-sm text-label-sm text-on-surface-variant font-medium"
+                  >Operaciones</span
+                >
+                <span class="material-symbols-outlined text-[14px]"
+                  >chevron_right</span
+                >
+                <span
+                  class="font-label-sm text-label-sm font-bold text-on-surface"
+                  >Gestión de Habitaciones</span
+                >
+              </div>
+              <h1
+                class="font-headline-md text-headline-md text-on-surface font-bold tracking-tight"
+              >
+                Gestión de Habitaciones y Tarifas
+              </h1>
+              <p
+                class="font-body-sm text-body-sm text-on-surface-variant mt-spacing-3xs max-w-2xl"
+              >
+                Inventario de habitaciones por piso y tipo, tarifas por
+                temporada, amenidades inteligentes y bitácora de estados en
+                Riviera Maya Hub.
+              </p>
+            </div>
+            <!-- ACTIONS -->
+            <div class="flex items-center gap-spacing-xs flex-wrap">
+              <button
+                class="flex items-center gap-spacing-xs px-spacing-md py-spacing-xs rounded-full bg-surface-container-lowest text-on-surface font-label-md text-label-md font-semibold shadow-sm hover:bg-surface-container-high transition-all"
+              >
+                <span class="material-symbols-outlined text-[18px] text-primary"
+                  >file_download</span
+                >
+                <span class="">Exportar CSV</span>
+              </button>
+              <button
+                class="flex items-center gap-spacing-xs px-spacing-lg py-spacing-xs rounded-full bg-gradient-to-r from-primary to-primary-container text-on-primary font-label-md text-label-md font-bold shadow-[0_10px_25px_-5px_rgba(0,197,229,0.4)] hover:shadow-[0_12px_28px_-5px_rgba(0,197,229,0.55)] transition-all"
+                id="btnOpenCreate"
+              >
+                <span class="material-symbols-outlined text-[20px]"
+                  >add_home_work</span
+                >
+                <span class="">+ Nueva Habitación</span>
+              </button>
+            </div>
+          </div>
+          <!-- KPI SUMMARY CARDS -->
+          <div
+            class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-spacing-md mb-spacing-xl"
+          >
+            <!-- Card 1 -->
+            <div
+              class="p-spacing-lg rounded-2xl bg-surface-container-lowest shadow-[0_12px_30px_-10px_rgba(0,0,0,0.04)] flex flex-col justify-between relative overflow-hidden group"
+            >
+              <div
+                class="absolute -right-4 -top-4 w-24 h-24 rounded-full bg-primary/10 blur-xl group-hover:scale-125 transition-transform"
+              ></div>
+              <div class="flex items-center justify-between mb-spacing-md">
+                <span
+                  class="font-label-sm text-label-sm font-bold tracking-wider text-on-surface-variant uppercase"
+                  >Habitaciones Totales</span
+                >
+                <div
+                  class="w-10 h-10 rounded-xl bg-surface-container-low flex items-center justify-center text-primary"
+                >
+                  <span class="material-symbols-outlined text-[22px]"
+                    >meeting_room</span
+                  >
+                </div>
+              </div>
+              <div>
+                <div class="flex items-baseline gap-spacing-xs">
+                  <span
+                    class="font-headline-lg text-headline-lg font-bold text-on-surface leading-none"
+                    >250</span
+                  >
+                  <span
+                    class="font-label-sm text-label-sm font-bold text-primary px-spacing-2xs py-spacing-3xs rounded-full bg-primary-fixed"
+                    >4 pisos</span
+                  >
+                </div>
+                <p
+                  class="font-body-sm text-body-sm text-on-surface-variant mt-spacing-2xs"
+                >
+                  Distribuidas en 4 tipos de habitación
+                </p>
+              </div>
+            </div>
+            <!-- Card 2 -->
+            <div
+              class="p-spacing-lg rounded-2xl bg-surface-container-lowest shadow-[0_12px_30px_-10px_rgba(0,0,0,0.04)] flex flex-col justify-between relative overflow-hidden group"
+            >
+              <div
+                class="absolute -right-4 -top-4 w-24 h-24 rounded-full bg-emerald-200/30 blur-xl group-hover:scale-125 transition-transform"
+              ></div>
+              <div class="flex items-center justify-between mb-spacing-md">
+                <span
+                  class="font-label-sm text-label-sm font-bold tracking-wider text-on-surface-variant uppercase"
+                  >Disponibles Ahora</span
+                >
+                <div
+                  class="w-10 h-10 rounded-xl bg-surface-container-low flex items-center justify-center text-emerald-600"
+                >
+                  <span class="material-symbols-outlined text-[22px]"
+                    >check_circle</span
+                  >
+                </div>
+              </div>
+              <div>
+                <div class="flex items-baseline gap-spacing-xs">
+                  <span
+                    class="font-headline-lg text-headline-lg font-bold text-on-surface leading-none"
+                    >14</span
+                  >
+                  <span
+                    class="font-label-sm text-label-sm font-bold text-emerald-700 px-spacing-2xs py-spacing-3xs rounded-full bg-emerald-100"
+                    >5.6%</span
+                  >
+                </div>
+                <p
+                  class="font-body-sm text-body-sm text-on-surface-variant mt-spacing-2xs"
+                >
+                  Listas para check-in inmediato
+                </p>
+              </div>
+            </div>
+            <!-- Card 3 -->
+            <div
+              class="p-spacing-lg rounded-2xl bg-surface-container-lowest shadow-[0_12px_30px_-10px_rgba(0,0,0,0.04)] flex flex-col justify-between relative overflow-hidden group"
+            >
+              <div
+                class="absolute -right-4 -top-4 w-24 h-24 rounded-full bg-primary-container/20 blur-xl group-hover:scale-125 transition-transform"
+              ></div>
+              <div class="flex items-center justify-between mb-spacing-md">
+                <span
+                  class="font-label-sm text-label-sm font-bold tracking-wider text-on-surface-variant uppercase"
+                  >Ocupación Actual</span
+                >
+                <div
+                  class="w-10 h-10 rounded-xl bg-surface-container-low flex items-center justify-center text-primary"
+                >
+                  <span class="material-symbols-outlined text-[22px]"
+                    >bed</span
+                  >
+                </div>
+              </div>
+              <div>
+                <div class="flex items-baseline gap-spacing-xs">
+                  <span
+                    class="font-headline-lg text-headline-lg font-bold text-on-surface leading-none"
+                    >92.4%</span
+                  >
+                  <span
+                    class="font-label-sm text-label-sm font-bold text-primary px-spacing-2xs py-spacing-3xs rounded-full bg-primary-fixed"
+                    >231 ocupadas</span
+                  >
+                </div>
+                <div
+                  class="w-full bg-surface-container-low h-1.5 rounded-full mt-spacing-2xs overflow-hidden"
+                >
+                  <div
+                    class="bg-gradient-to-r from-primary to-primary-container h-full rounded-full w-[92.4%]"
+                  ></div>
+                </div>
+              </div>
+            </div>
+            <!-- Card 4 -->
+            <div
+              class="p-spacing-lg rounded-2xl bg-surface-container-lowest shadow-[0_12px_30px_-10px_rgba(0,0,0,0.04)] flex flex-col justify-between relative overflow-hidden group"
+            >
+              <div
+                class="absolute -right-4 -top-4 w-24 h-24 rounded-full bg-orange-200/30 blur-xl group-hover:scale-125 transition-transform"
+              ></div>
+              <div class="flex items-center justify-between mb-spacing-md">
+                <span
+                  class="font-label-sm text-label-sm font-bold tracking-wider text-on-surface-variant uppercase"
+                  >Limpieza / Mantenimiento</span
+                >
+                <div
+                  class="w-10 h-10 rounded-xl bg-surface-container-low flex items-center justify-center text-orange-600"
+                >
+                  <span class="material-symbols-outlined text-[22px]"
+                    >build</span
+                  >
+                </div>
+              </div>
+              <div>
+                <div class="flex items-baseline gap-spacing-xs">
+                  <span
+                    class="font-headline-lg text-headline-lg font-bold text-on-surface leading-none"
+                    >5</span
+                  >
+                  <span
+                    class="font-label-sm text-label-sm font-semibold text-on-surface-variant"
+                    >habitaciones</span
+                  >
+                </div>
+                <p
+                  class="font-body-sm text-body-sm text-on-surface-variant mt-spacing-2xs"
+                >
+                  3 en limpieza · 2 en mantenimiento técnico
+                </p>
+              </div>
+            </div>
+          </div>
+          <!-- MAIN DATA TABLE CONTAINER -->
+          <div
+            class="bg-surface-container-lowest rounded-3xl shadow-[0_20px_40px_-15px_rgba(15,23,42,0.05)] p-spacing-lg flex flex-col gap-spacing-lg"
+          >
+            <!-- CONTROLS & FILTER BAR -->
+            <div
+              class="flex flex-col lg:flex-row lg:items-center justify-between gap-spacing-md pb-spacing-xs"
+            >
+              <!-- Search Input -->
+              <div class="relative flex-1 max-w-md">
+                <span
+                  class="material-symbols-outlined absolute left-spacing-sm top-1/2 -translate-y-1/2 text-outline text-[20px]"
+                  >search</span
+                >
+                <input
+                  class="w-full pl-10 pr-spacing-md py-spacing-xs rounded-full bg-surface-container-low text-on-surface placeholder:text-outline font-body-sm text-body-sm focus:outline-none focus:bg-surface-container-lowest shadow-sm transition-all"
+                  id="searchInput"
+                  placeholder="Buscar por número, piso, tipo o estado..."
+                  type="text"
+                />
+              </div>
+              <!-- Filters & Page Length -->
+              <div class="flex flex-wrap items-center gap-spacing-sm">
+                <!-- Records selector -->
+                <div class="flex items-center gap-spacing-2xs">
+                  <span
+                    class="font-label-sm text-label-sm text-on-surface-variant font-medium"
+                    >Mostrar</span
+                  >
+                  <select
+                    class="bg-surface-container-low text-on-surface font-label-sm text-label-sm font-semibold rounded-full px-spacing-sm py-spacing-2xs focus:outline-none cursor-pointer"
+                    id="pageSizeSelect"
+                  >
+                    <option value="10">10</option>
+                    <option value="25">25</option>
+                    <option value="50">50</option>
+                  </select>
+                </div>
+                <!-- Piso Filter -->
+                <div class="flex items-center gap-spacing-2xs">
+                  <select
+                    class="bg-surface-container-low text-on-surface font-label-sm text-label-sm font-semibold rounded-full px-spacing-md py-spacing-2xs focus:outline-none cursor-pointer"
+                    id="floorFilter"
+                  >
+                    <option value="all">Todos los Pisos</option>
+                    <option value="Piso 1">Piso 1</option>
+                    <option value="Piso 2">Piso 2</option>
+                    <option value="Piso 3">Piso 3</option>
+                    <option value="Piso 4">Piso 4 · Penthouse</option>
+                  </select>
+                </div>
+                <!-- Tipo Filter -->
+                <div class="flex items-center gap-spacing-2xs">
+                  <select
+                    class="bg-surface-container-low text-on-surface font-label-sm text-label-sm font-semibold rounded-full px-spacing-md py-spacing-2xs focus:outline-none cursor-pointer"
+                    id="typeFilter"
+                  >
+                    <option value="all">Todos los Tipos</option>
+                    <option value="Estándar">Estándar</option>
+                    <option value="Deluxe">Deluxe</option>
+                    <option value="Suite Junior">Suite Junior</option>
+                    <option value="Suite Presidencial">
+                      Suite Presidencial
+                    </option>
+                  </select>
+                </div>
+                <!-- Status Filter -->
+                <div class="flex items-center gap-spacing-2xs">
+                  <select
+                    class="bg-surface-container-low text-on-surface font-label-sm text-label-sm font-semibold rounded-full px-spacing-md py-spacing-2xs focus:outline-none cursor-pointer"
+                    id="statusFilter"
+                  >
+                    <option value="all">Todos los Estados</option>
+                    <option value="Disponible">Disponible</option>
+                    <option value="Ocupada">Ocupada</option>
+                    <option value="Limpieza">Limpieza</option>
+                    <option value="Mantenimiento">Mantenimiento</option>
+                    <option value="Fuera de Servicio">
+                      Fuera de Servicio
+                    </option>
+                  </select>
+                </div>
+                <button
+                  class="p-spacing-2xs rounded-full hover:bg-surface-container-high text-on-surface-variant transition-colors"
+                  id="resetFilters"
+                  title="Restablecer filtros"
+                >
+                  <span class="material-symbols-outlined text-[20px]"
+                    >restart_alt</span
+                  >
+                </button>
+              </div>
+            </div>
+            <!-- TABLE WRAPPER -->
+            <div class="overflow-x-auto">
+              <table class="w-full text-left align-middle" id="roomsTable">
+                <thead>
+                  <tr
+                    class="bg-surface-container-low/70 text-on-surface-variant font-label-sm text-label-sm uppercase tracking-wider"
+                  >
+                    <th
+                      class="py-spacing-sm px-spacing-md rounded-l-xl w-12 text-center"
+                    >
+                      <input
+                        class="rounded w-4 h-4 text-primary focus:ring-0 cursor-pointer"
+                        id="selectAll"
+                        type="checkbox"
+                      />
+                    </th>
+                    <th class="py-spacing-sm px-spacing-md">Habitación</th>
+                    <th class="py-spacing-sm px-spacing-md">
+                      Tipo &amp; Capacidad
+                    </th>
+                    <th class="py-spacing-sm px-spacing-md">Estado</th>
+                    <th class="py-spacing-sm px-spacing-md">Tarifa Vigente</th>
+                    <th class="py-spacing-sm px-spacing-md">Amenidades</th>
+                    <th
+                      class="py-spacing-sm px-spacing-md rounded-r-xl text-right"
+                    >
+                      Acciones
+                    </th>
+                  </tr>
+                </thead>
+                <tbody
+                  class="font-body-sm text-body-sm text-on-surface"
+                  id="tableBody"
+                >
+                  <!-- Row 1 -->
+                  <tr
+                    class="room-row hover:bg-surface-container-low/50 transition-colors"
+                    data-amenidades="Wifi de Alta Velocidad, Aire Acondicionado"
+                    data-descripcion="Habitación estándar orientada al jardín tropical."
+                    data-estado="Disponible"
+                    data-floor="Piso 1"
+                    data-id="HAB-101"
+                    data-number="101"
+                    data-precio="89.00"
+                    data-temporada="Temporada Alta 2026"
+                    data-type="Estándar"
+                  >
+                    <td class="py-spacing-md px-spacing-md text-center">
+                      <input
+                        class="row-checkbox rounded w-4 h-4 text-primary focus:ring-0 cursor-pointer"
+                        type="checkbox"
+                      />
+                    </td>
+                    <td class="py-spacing-md px-spacing-md">
+                      <div class="flex items-center gap-spacing-sm">
+                        <div
+                          class="w-10 h-10 rounded-xl bg-gradient-to-tr from-primary to-primary-container text-on-primary font-bold flex items-center justify-center text-sm shadow-sm"
+                        >
+                          101
+                        </div>
+                        <div class="flex flex-col">
+                          <span
+                            class="font-label-md text-label-md font-semibold text-on-surface"
+                            >Habitación 101</span
+                          >
+                          <span class="text-xs text-on-surface-variant"
+                            >Piso 1</span
+                          >
+                          <span
+                            class="text-[10px] font-mono text-primary font-bold mt-0.5"
+                            >ID: #HAB-101</span
+                          >
+                        </div>
+                      </div>
+                    </td>
+                    <td class="py-spacing-md px-spacing-md">
+                      <span
+                        class="inline-flex items-center gap-1 font-label-sm text-label-sm px-spacing-sm py-spacing-3xs rounded-full bg-surface-container-high text-on-surface font-bold"
+                        >Estándar</span
+                      >
+                      <div class="text-xs text-on-surface-variant mt-1">
+                        2 adultos · 1 niño
+                      </div>
+                    </td>
+                    <td class="py-spacing-md px-spacing-md">
+                      <span
+                        class="inline-flex items-center gap-1.5 font-label-sm text-label-sm px-spacing-sm py-spacing-3xs rounded-full bg-emerald-100 text-emerald-900 font-bold"
+                      >
+                        <span class="material-symbols-outlined text-[14px]"
+                          >check_circle</span
+                        >
+                        Disponible
+                      </span>
+                    </td>
+                    <td class="py-spacing-md px-spacing-md">
+                      <span class="font-semibold text-on-surface"
+                        >$89.00 / noche</span
+                      >
+                      <div class="text-xs text-on-surface-variant">
+                        Temporada Alta 2026
+                      </div>
+                    </td>
+                    <td class="py-spacing-md px-spacing-md">
+                      <div class="flex flex-wrap gap-1 max-w-[180px]">
+                        <span
+                          class="text-[10px] font-bold px-2 py-0.5 rounded-full bg-surface-container-high text-on-surface-variant"
+                          >Wifi</span
+                        >
+                        <span
+                          class="text-[10px] font-bold px-2 py-0.5 rounded-full bg-surface-container-high text-on-surface-variant"
+                          >A/C</span
+                        >
+                      </div>
+                    </td>
+                    <td class="py-spacing-md px-spacing-md text-right">
+                      <div class="flex items-center justify-end gap-1">
+                        <button
+                          class="btn-history p-1.5 rounded-full hover:bg-surface-container-high text-on-surface-variant hover:text-primary transition-colors"
+                          title="Historial de Estados"
+                        >
+                          <span class="material-symbols-outlined text-[18px]"
+                            >history</span
+                          >
+                        </button>
+                        <button
+                          class="btn-edit p-1.5 rounded-full hover:bg-surface-container-high text-on-surface-variant hover:text-primary transition-colors"
+                          title="Editar Habitación"
+                        >
+                          <span class="material-symbols-outlined text-[18px]"
+                            >edit</span
+                          >
+                        </button>
+                        <button
+                          class="btn-delete p-1.5 rounded-full hover:bg-error-container text-on-surface-variant hover:text-error transition-colors"
+                          title="Eliminar Habitación"
+                        >
+                          <span class="material-symbols-outlined text-[18px]"
+                            >delete</span
+                          >
+                        </button>
+                      </div>
+                    </td>
+                  </tr>
+                  <!-- Row 2 -->
+                  <tr
+                    class="room-row hover:bg-surface-container-low/50 transition-colors"
+                    data-amenidades="Wifi de Alta Velocidad, Aire Acondicionado, Smart TV 4K"
+                    data-descripcion="Habitación estándar con balcón interior."
+                    data-estado="Ocupada"
+                    data-floor="Piso 1"
+                    data-id="HAB-102"
+                    data-number="102"
+                    data-precio="89.00"
+                    data-temporada="Temporada Alta 2026"
+                    data-type="Estándar"
+                  >
+                    <td class="py-spacing-md px-spacing-md text-center">
+                      <input
+                        class="row-checkbox rounded w-4 h-4 text-primary focus:ring-0 cursor-pointer"
+                        type="checkbox"
+                      />
+                    </td>
+                    <td class="py-spacing-md px-spacing-md">
+                      <div class="flex items-center gap-spacing-sm">
+                        <div
+                          class="w-10 h-10 rounded-xl bg-gradient-to-tr from-primary to-primary-container text-on-primary font-bold flex items-center justify-center text-sm shadow-sm"
+                        >
+                          102
+                        </div>
+                        <div class="flex flex-col">
+                          <span
+                            class="font-label-md text-label-md font-semibold text-on-surface"
+                            >Habitación 102</span
+                          >
+                          <span class="text-xs text-on-surface-variant"
+                            >Piso 1</span
+                          >
+                          <span
+                            class="text-[10px] font-mono text-primary font-bold mt-0.5"
+                            >ID: #HAB-102</span
+                          >
+                        </div>
+                      </div>
+                    </td>
+                    <td class="py-spacing-md px-spacing-md">
+                      <span
+                        class="inline-flex items-center gap-1 font-label-sm text-label-sm px-spacing-sm py-spacing-3xs rounded-full bg-surface-container-high text-on-surface font-bold"
+                        >Estándar</span
+                      >
+                      <div class="text-xs text-on-surface-variant mt-1">
+                        2 adultos · 1 niño
+                      </div>
+                    </td>
+                    <td class="py-spacing-md px-spacing-md">
+                      <span
+                        class="inline-flex items-center gap-1.5 font-label-sm text-label-sm px-spacing-sm py-spacing-3xs rounded-full bg-primary-fixed text-on-primary-fixed-variant font-bold"
+                      >
+                        <span
+                          class="w-1.5 h-1.5 rounded-full bg-primary animate-pulse"
+                        ></span>
+                        Ocupada
+                      </span>
+                    </td>
+                    <td class="py-spacing-md px-spacing-md">
+                      <span class="font-semibold text-on-surface"
+                        >$89.00 / noche</span
+                      >
+                      <div class="text-xs text-on-surface-variant">
+                        Temporada Alta 2026
+                      </div>
+                    </td>
+                    <td class="py-spacing-md px-spacing-md">
+                      <div class="flex flex-wrap gap-1 max-w-[180px]">
+                        <span
+                          class="text-[10px] font-bold px-2 py-0.5 rounded-full bg-surface-container-high text-on-surface-variant"
+                          >Wifi</span
+                        >
+                        <span
+                          class="text-[10px] font-bold px-2 py-0.5 rounded-full bg-surface-container-high text-on-surface-variant"
+                          >+2</span
+                        >
+                      </div>
+                    </td>
+                    <td class="py-spacing-md px-spacing-md text-right">
+                      <div class="flex items-center justify-end gap-1">
+                        <button
+                          class="btn-history p-1.5 rounded-full hover:bg-surface-container-high text-on-surface-variant hover:text-primary transition-colors"
+                          title="Historial de Estados"
+                        >
+                          <span class="material-symbols-outlined text-[18px]"
+                            >history</span
+                          >
+                        </button>
+                        <button
+                          class="btn-edit p-1.5 rounded-full hover:bg-surface-container-high text-on-surface-variant hover:text-primary transition-colors"
+                          title="Editar Habitación"
+                        >
+                          <span class="material-symbols-outlined text-[18px]"
+                            >edit</span
+                          >
+                        </button>
+                        <button
+                          class="btn-delete p-1.5 rounded-full hover:bg-error-container text-on-surface-variant hover:text-error transition-colors"
+                          title="Eliminar Habitación"
+                        >
+                          <span class="material-symbols-outlined text-[18px]"
+                            >delete</span
+                          >
+                        </button>
+                      </div>
+                    </td>
+                  </tr>
+                  <!-- Row 3 -->
+                  <tr
+                    class="room-row hover:bg-surface-container-low/50 transition-colors"
+                    data-amenidades="Wifi de Alta Velocidad, Vista al Mar, Minibar Inteligente"
+                    data-descripcion="Deluxe con vista parcial al mar."
+                    data-estado="Limpieza"
+                    data-floor="Piso 2"
+                    data-id="HAB-205"
+                    data-number="205"
+                    data-precio="145.00"
+                    data-temporada="Temporada Alta 2026"
+                    data-type="Deluxe"
+                  >
+                    <td class="py-spacing-md px-spacing-md text-center">
+                      <input
+                        class="row-checkbox rounded w-4 h-4 text-primary focus:ring-0 cursor-pointer"
+                        type="checkbox"
+                      />
+                    </td>
+                    <td class="py-spacing-md px-spacing-md">
+                      <div class="flex items-center gap-spacing-sm">
+                        <div
+                          class="w-10 h-10 rounded-xl bg-gradient-to-tr from-primary to-primary-container text-on-primary font-bold flex items-center justify-center text-sm shadow-sm"
+                        >
+                          205
+                        </div>
+                        <div class="flex flex-col">
+                          <span
+                            class="font-label-md text-label-md font-semibold text-on-surface"
+                            >Habitación 205</span
+                          >
+                          <span class="text-xs text-on-surface-variant"
+                            >Piso 2</span
+                          >
+                          <span
+                            class="text-[10px] font-mono text-primary font-bold mt-0.5"
+                            >ID: #HAB-205</span
+                          >
+                        </div>
+                      </div>
+                    </td>
+                    <td class="py-spacing-md px-spacing-md">
+                      <span
+                        class="inline-flex items-center gap-1 font-label-sm text-label-sm px-spacing-sm py-spacing-3xs rounded-full bg-secondary-container/40 text-on-secondary-container font-bold"
+                        >Deluxe</span
+                      >
+                      <div class="text-xs text-on-surface-variant mt-1">
+                        2 adultos · 2 niños
+                      </div>
+                    </td>
+                    <td class="py-spacing-md px-spacing-md">
+                      <span
+                        class="inline-flex items-center gap-1.5 font-label-sm text-label-sm px-spacing-sm py-spacing-3xs rounded-full bg-amber-100 text-amber-900 font-bold"
+                      >
+                        <span class="material-symbols-outlined text-[14px]"
+                          >cleaning_services</span
+                        >
+                        Limpieza
+                      </span>
+                    </td>
+                    <td class="py-spacing-md px-spacing-md">
+                      <span class="font-semibold text-on-surface"
+                        >$145.00 / noche</span
+                      >
+                      <div class="text-xs text-on-surface-variant">
+                        Temporada Alta 2026
+                      </div>
+                    </td>
+                    <td class="py-spacing-md px-spacing-md">
+                      <div class="flex flex-wrap gap-1 max-w-[180px]">
+                        <span
+                          class="text-[10px] font-bold px-2 py-0.5 rounded-full bg-surface-container-high text-on-surface-variant"
+                          >Vista al Mar</span
+                        >
+                        <span
+                          class="text-[10px] font-bold px-2 py-0.5 rounded-full bg-surface-container-high text-on-surface-variant"
+                          >+1</span
+                        >
+                      </div>
+                    </td>
+                    <td class="py-spacing-md px-spacing-md text-right">
+                      <div class="flex items-center justify-end gap-1">
+                        <button
+                          class="btn-history p-1.5 rounded-full hover:bg-surface-container-high text-on-surface-variant hover:text-primary transition-colors"
+                          title="Historial de Estados"
+                        >
+                          <span class="material-symbols-outlined text-[18px]"
+                            >history</span
+                          >
+                        </button>
+                        <button
+                          class="btn-edit p-1.5 rounded-full hover:bg-surface-container-high text-on-surface-variant hover:text-primary transition-colors"
+                          title="Editar Habitación"
+                        >
+                          <span class="material-symbols-outlined text-[18px]"
+                            >edit</span
+                          >
+                        </button>
+                        <button
+                          class="btn-delete p-1.5 rounded-full hover:bg-error-container text-on-surface-variant hover:text-error transition-colors"
+                          title="Eliminar Habitación"
+                        >
+                          <span class="material-symbols-outlined text-[18px]"
+                            >delete</span
+                          >
+                        </button>
+                      </div>
+                    </td>
+                  </tr>
+                  <!-- Row 4 -->
+                  <tr
+                    class="room-row hover:bg-surface-container-low/50 transition-colors"
+                    data-amenidades="Vista al Mar, Balcón, Wifi de Alta Velocidad"
+                    data-descripcion="Deluxe con balcón privado frente al jardín."
+                    data-estado="Disponible"
+                    data-floor="Piso 2"
+                    data-id="HAB-210"
+                    data-number="210"
+                    data-precio="145.00"
+                    data-temporada="Temporada Alta 2026"
+                    data-type="Deluxe"
+                  >
+                    <td class="py-spacing-md px-spacing-md text-center">
+                      <input
+                        class="row-checkbox rounded w-4 h-4 text-primary focus:ring-0 cursor-pointer"
+                        type="checkbox"
+                      />
+                    </td>
+                    <td class="py-spacing-md px-spacing-md">
+                      <div class="flex items-center gap-spacing-sm">
+                        <div
+                          class="w-10 h-10 rounded-xl bg-gradient-to-tr from-primary to-primary-container text-on-primary font-bold flex items-center justify-center text-sm shadow-sm"
+                        >
+                          210
+                        </div>
+                        <div class="flex flex-col">
+                          <span
+                            class="font-label-md text-label-md font-semibold text-on-surface"
+                            >Habitación 210</span
+                          >
+                          <span class="text-xs text-on-surface-variant"
+                            >Piso 2</span
+                          >
+                          <span
+                            class="text-[10px] font-mono text-primary font-bold mt-0.5"
+                            >ID: #HAB-210</span
+                          >
+                        </div>
+                      </div>
+                    </td>
+                    <td class="py-spacing-md px-spacing-md">
+                      <span
+                        class="inline-flex items-center gap-1 font-label-sm text-label-sm px-spacing-sm py-spacing-3xs rounded-full bg-secondary-container/40 text-on-secondary-container font-bold"
+                        >Deluxe</span
+                      >
+                      <div class="text-xs text-on-surface-variant mt-1">
+                        2 adultos · 2 niños
+                      </div>
+                    </td>
+                    <td class="py-spacing-md px-spacing-md">
+                      <span
+                        class="inline-flex items-center gap-1.5 font-label-sm text-label-sm px-spacing-sm py-spacing-3xs rounded-full bg-emerald-100 text-emerald-900 font-bold"
+                      >
+                        <span class="material-symbols-outlined text-[14px]"
+                          >check_circle</span
+                        >
+                        Disponible
+                      </span>
+                    </td>
+                    <td class="py-spacing-md px-spacing-md">
+                      <span class="font-semibold text-on-surface"
+                        >$145.00 / noche</span
+                      >
+                      <div class="text-xs text-on-surface-variant">
+                        Temporada Alta 2026
+                      </div>
+                    </td>
+                    <td class="py-spacing-md px-spacing-md">
+                      <div class="flex flex-wrap gap-1 max-w-[180px]">
+                        <span
+                          class="text-[10px] font-bold px-2 py-0.5 rounded-full bg-surface-container-high text-on-surface-variant"
+                          >Vista al Mar</span
+                        >
+                        <span
+                          class="text-[10px] font-bold px-2 py-0.5 rounded-full bg-surface-container-high text-on-surface-variant"
+                          >Balcón</span
+                        >
+                      </div>
+                    </td>
+                    <td class="py-spacing-md px-spacing-md text-right">
+                      <div class="flex items-center justify-end gap-1">
+                        <button
+                          class="btn-history p-1.5 rounded-full hover:bg-surface-container-high text-on-surface-variant hover:text-primary transition-colors"
+                          title="Historial de Estados"
+                        >
+                          <span class="material-symbols-outlined text-[18px]"
+                            >history</span
+                          >
+                        </button>
+                        <button
+                          class="btn-edit p-1.5 rounded-full hover:bg-surface-container-high text-on-surface-variant hover:text-primary transition-colors"
+                          title="Editar Habitación"
+                        >
+                          <span class="material-symbols-outlined text-[18px]"
+                            >edit</span
+                          >
+                        </button>
+                        <button
+                          class="btn-delete p-1.5 rounded-full hover:bg-error-container text-on-surface-variant hover:text-error transition-colors"
+                          title="Eliminar Habitación"
+                        >
+                          <span class="material-symbols-outlined text-[18px]"
+                            >delete</span
+                          >
+                        </button>
+                      </div>
+                    </td>
+                  </tr>
+                  <!-- Row 5 -->
+                  <tr
+                    class="room-row hover:bg-surface-container-low/50 transition-colors"
+                    data-amenidades="Jacuzzi Privado, Vista al Mar, Minibar Inteligente"
+                    data-descripcion="Suite Junior con sala de estar independiente."
+                    data-estado="Ocupada"
+                    data-floor="Piso 3"
+                    data-id="HAB-301"
+                    data-number="301"
+                    data-precio="230.00"
+                    data-temporada="Temporada Alta 2026"
+                    data-type="Suite Junior"
+                  >
+                    <td class="py-spacing-md px-spacing-md text-center">
+                      <input
+                        class="row-checkbox rounded w-4 h-4 text-primary focus:ring-0 cursor-pointer"
+                        type="checkbox"
+                      />
+                    </td>
+                    <td class="py-spacing-md px-spacing-md">
+                      <div class="flex items-center gap-spacing-sm">
+                        <div
+                          class="w-10 h-10 rounded-xl bg-gradient-to-tr from-primary to-primary-container text-on-primary font-bold flex items-center justify-center text-sm shadow-sm"
+                        >
+                          301
+                        </div>
+                        <div class="flex flex-col">
+                          <span
+                            class="font-label-md text-label-md font-semibold text-on-surface"
+                            >Habitación 301</span
+                          >
+                          <span class="text-xs text-on-surface-variant"
+                            >Piso 3</span
+                          >
+                          <span
+                            class="text-[10px] font-mono text-primary font-bold mt-0.5"
+                            >ID: #HAB-301</span
+                          >
+                        </div>
+                      </div>
+                    </td>
+                    <td class="py-spacing-md px-spacing-md">
+                      <span
+                        class="inline-flex items-center gap-1 font-label-sm text-label-sm px-spacing-sm py-spacing-3xs rounded-full bg-purple-100 text-purple-900 font-bold"
+                        >Suite Junior</span
+                      >
+                      <div class="text-xs text-on-surface-variant mt-1">
+                        3 adultos · 2 niños
+                      </div>
+                    </td>
+                    <td class="py-spacing-md px-spacing-md">
+                      <span
+                        class="inline-flex items-center gap-1.5 font-label-sm text-label-sm px-spacing-sm py-spacing-3xs rounded-full bg-primary-fixed text-on-primary-fixed-variant font-bold"
+                      >
+                        <span
+                          class="w-1.5 h-1.5 rounded-full bg-primary animate-pulse"
+                        ></span>
+                        Ocupada
+                      </span>
+                    </td>
+                    <td class="py-spacing-md px-spacing-md">
+                      <span class="font-semibold text-on-surface"
+                        >$230.00 / noche</span
+                      >
+                      <div class="text-xs text-on-surface-variant">
+                        Temporada Alta 2026
+                      </div>
+                    </td>
+                    <td class="py-spacing-md px-spacing-md">
+                      <div class="flex flex-wrap gap-1 max-w-[180px]">
+                        <span
+                          class="text-[10px] font-bold px-2 py-0.5 rounded-full bg-surface-container-high text-on-surface-variant"
+                          >Jacuzzi</span
+                        >
+                        <span
+                          class="text-[10px] font-bold px-2 py-0.5 rounded-full bg-surface-container-high text-on-surface-variant"
+                          >+1</span
+                        >
+                      </div>
+                    </td>
+                    <td class="py-spacing-md px-spacing-md text-right">
+                      <div class="flex items-center justify-end gap-1">
+                        <button
+                          class="btn-history p-1.5 rounded-full hover:bg-surface-container-high text-on-surface-variant hover:text-primary transition-colors"
+                          title="Historial de Estados"
+                        >
+                          <span class="material-symbols-outlined text-[18px]"
+                            >history</span
+                          >
+                        </button>
+                        <button
+                          class="btn-edit p-1.5 rounded-full hover:bg-surface-container-high text-on-surface-variant hover:text-primary transition-colors"
+                          title="Editar Habitación"
+                        >
+                          <span class="material-symbols-outlined text-[18px]"
+                            >edit</span
+                          >
+                        </button>
+                        <button
+                          class="btn-delete p-1.5 rounded-full hover:bg-error-container text-on-surface-variant hover:text-error transition-colors"
+                          title="Eliminar Habitación"
+                        >
+                          <span class="material-symbols-outlined text-[18px]"
+                            >delete</span
+                          >
+                        </button>
+                      </div>
+                    </td>
+                  </tr>
+                  <!-- Row 6 -->
+                  <tr
+                    class="room-row hover:bg-surface-container-low/50 transition-colors"
+                    data-amenidades="Jacuzzi Privado, Caja Fuerte Digital"
+                    data-descripcion="Suite Junior en renovación de plomería."
+                    data-estado="Mantenimiento"
+                    data-floor="Piso 3"
+                    data-id="HAB-304"
+                    data-number="304"
+                    data-precio="230.00"
+                    data-temporada="Temporada Alta 2026"
+                    data-type="Suite Junior"
+                  >
+                    <td class="py-spacing-md px-spacing-md text-center">
+                      <input
+                        class="row-checkbox rounded w-4 h-4 text-primary focus:ring-0 cursor-pointer"
+                        type="checkbox"
+                      />
+                    </td>
+                    <td class="py-spacing-md px-spacing-md">
+                      <div class="flex items-center gap-spacing-sm">
+                        <div
+                          class="w-10 h-10 rounded-xl bg-gradient-to-tr from-primary to-primary-container text-on-primary font-bold flex items-center justify-center text-sm shadow-sm"
+                        >
+                          304
+                        </div>
+                        <div class="flex flex-col">
+                          <span
+                            class="font-label-md text-label-md font-semibold text-on-surface"
+                            >Habitación 304</span
+                          >
+                          <span class="text-xs text-on-surface-variant"
+                            >Piso 3</span
+                          >
+                          <span
+                            class="text-[10px] font-mono text-primary font-bold mt-0.5"
+                            >ID: #HAB-304</span
+                          >
+                        </div>
+                      </div>
+                    </td>
+                    <td class="py-spacing-md px-spacing-md">
+                      <span
+                        class="inline-flex items-center gap-1 font-label-sm text-label-sm px-spacing-sm py-spacing-3xs rounded-full bg-purple-100 text-purple-900 font-bold"
+                        >Suite Junior</span
+                      >
+                      <div class="text-xs text-on-surface-variant mt-1">
+                        3 adultos · 2 niños
+                      </div>
+                    </td>
+                    <td class="py-spacing-md px-spacing-md">
+                      <span
+                        class="inline-flex items-center gap-1.5 font-label-sm text-label-sm px-spacing-sm py-spacing-3xs rounded-full bg-orange-100 text-orange-900 font-bold"
+                      >
+                        <span class="material-symbols-outlined text-[14px]"
+                          >build</span
+                        >
+                        Mantenimiento
+                      </span>
+                    </td>
+                    <td class="py-spacing-md px-spacing-md">
+                      <span class="font-semibold text-on-surface"
+                        >$230.00 / noche</span
+                      >
+                      <div class="text-xs text-on-surface-variant">
+                        Temporada Alta 2026
+                      </div>
+                    </td>
+                    <td class="py-spacing-md px-spacing-md">
+                      <div class="flex flex-wrap gap-1 max-w-[180px]">
+                        <span
+                          class="text-[10px] font-bold px-2 py-0.5 rounded-full bg-surface-container-high text-on-surface-variant"
+                          >Jacuzzi</span
+                        >
+                        <span
+                          class="text-[10px] font-bold px-2 py-0.5 rounded-full bg-surface-container-high text-on-surface-variant"
+                          >Caja Fuerte</span
+                        >
+                      </div>
+                    </td>
+                    <td class="py-spacing-md px-spacing-md text-right">
+                      <div class="flex items-center justify-end gap-1">
+                        <button
+                          class="btn-history p-1.5 rounded-full hover:bg-surface-container-high text-on-surface-variant hover:text-primary transition-colors"
+                          title="Historial de Estados"
+                        >
+                          <span class="material-symbols-outlined text-[18px]"
+                            >history</span
+                          >
+                        </button>
+                        <button
+                          class="btn-edit p-1.5 rounded-full hover:bg-surface-container-high text-on-surface-variant hover:text-primary transition-colors"
+                          title="Editar Habitación"
+                        >
+                          <span class="material-symbols-outlined text-[18px]"
+                            >edit</span
+                          >
+                        </button>
+                        <button
+                          class="btn-delete p-1.5 rounded-full hover:bg-error-container text-on-surface-variant hover:text-error transition-colors"
+                          title="Eliminar Habitación"
+                        >
+                          <span class="material-symbols-outlined text-[18px]"
+                            >delete</span
+                          >
+                        </button>
+                      </div>
+                    </td>
+                  </tr>
+                  <!-- Row 7 -->
+                  <tr
+                    class="room-row hover:bg-surface-container-low/50 transition-colors"
+                    data-amenidades="Jacuzzi Privado, Vista al Mar, Cerradura NFC Web3, Smart TV 4K"
+                    data-descripcion="Suite Presidencial con terraza panorámica."
+                    data-estado="Disponible"
+                    data-floor="Piso 4"
+                    data-id="HAB-401"
+                    data-number="401"
+                    data-precio="520.00"
+                    data-temporada="Temporada Alta 2026"
+                    data-type="Suite Presidencial"
+                  >
+                    <td class="py-spacing-md px-spacing-md text-center">
+                      <input
+                        class="row-checkbox rounded w-4 h-4 text-primary focus:ring-0 cursor-pointer"
+                        type="checkbox"
+                      />
+                    </td>
+                    <td class="py-spacing-md px-spacing-md">
+                      <div class="flex items-center gap-spacing-sm">
+                        <div
+                          class="w-10 h-10 rounded-xl bg-gradient-to-tr from-primary to-primary-container text-on-primary font-bold flex items-center justify-center text-sm shadow-sm"
+                        >
+                          401
+                        </div>
+                        <div class="flex flex-col">
+                          <span
+                            class="font-label-md text-label-md font-semibold text-on-surface"
+                            >Habitación 401</span
+                          >
+                          <span class="text-xs text-on-surface-variant"
+                            >Piso 4 · Penthouse</span
+                          >
+                          <span
+                            class="text-[10px] font-mono text-primary font-bold mt-0.5"
+                            >ID: #HAB-401</span
+                          >
+                        </div>
+                      </div>
+                    </td>
+                    <td class="py-spacing-md px-spacing-md">
+                      <span
+                        class="inline-flex items-center gap-1 font-label-sm text-label-sm px-spacing-sm py-spacing-3xs rounded-full bg-amber-200/60 text-amber-900 font-bold"
+                        >Suite Presidencial</span
+                      >
+                      <div class="text-xs text-on-surface-variant mt-1">
+                        4 adultos · 2 niños
+                      </div>
+                    </td>
+                    <td class="py-spacing-md px-spacing-md">
+                      <span
+                        class="inline-flex items-center gap-1.5 font-label-sm text-label-sm px-spacing-sm py-spacing-3xs rounded-full bg-emerald-100 text-emerald-900 font-bold"
+                      >
+                        <span class="material-symbols-outlined text-[14px]"
+                          >check_circle</span
+                        >
+                        Disponible
+                      </span>
+                    </td>
+                    <td class="py-spacing-md px-spacing-md">
+                      <span class="font-semibold text-on-surface"
+                        >$520.00 / noche</span
+                      >
+                      <div class="text-xs text-on-surface-variant">
+                        Temporada Alta 2026
+                      </div>
+                    </td>
+                    <td class="py-spacing-md px-spacing-md">
+                      <div class="flex flex-wrap gap-1 max-w-[180px]">
+                        <span
+                          class="text-[10px] font-bold px-2 py-0.5 rounded-full bg-surface-container-high text-on-surface-variant"
+                          >Jacuzzi</span
+                        >
+                        <span
+                          class="text-[10px] font-bold px-2 py-0.5 rounded-full bg-surface-container-high text-on-surface-variant"
+                          >+2</span
+                        >
+                      </div>
+                    </td>
+                    <td class="py-spacing-md px-spacing-md text-right">
+                      <div class="flex items-center justify-end gap-1">
+                        <button
+                          class="btn-history p-1.5 rounded-full hover:bg-surface-container-high text-on-surface-variant hover:text-primary transition-colors"
+                          title="Historial de Estados"
+                        >
+                          <span class="material-symbols-outlined text-[18px]"
+                            >history</span
+                          >
+                        </button>
+                        <button
+                          class="btn-edit p-1.5 rounded-full hover:bg-surface-container-high text-on-surface-variant hover:text-primary transition-colors"
+                          title="Editar Habitación"
+                        >
+                          <span class="material-symbols-outlined text-[18px]"
+                            >edit</span
+                          >
+                        </button>
+                        <button
+                          class="btn-delete p-1.5 rounded-full hover:bg-error-container text-on-surface-variant hover:text-error transition-colors"
+                          title="Eliminar Habitación"
+                        >
+                          <span class="material-symbols-outlined text-[18px]"
+                            >delete</span
+                          >
+                        </button>
+                      </div>
+                    </td>
+                  </tr>
+                  <!-- Row 8 -->
+                  <tr
+                    class="room-row hover:bg-surface-container-low/50 transition-colors"
+                    data-amenidades="Jacuzzi Privado, Vista al Mar"
+                    data-descripcion="Suite Presidencial fuera de servicio por remodelación integral."
+                    data-estado="Fuera de Servicio"
+                    data-floor="Piso 4"
+                    data-id="HAB-402"
+                    data-number="402"
+                    data-precio="520.00"
+                    data-temporada="Temporada Alta 2026"
+                    data-type="Suite Presidencial"
+                  >
+                    <td class="py-spacing-md px-spacing-md text-center">
+                      <input
+                        class="row-checkbox rounded w-4 h-4 text-primary focus:ring-0 cursor-pointer"
+                        type="checkbox"
+                      />
+                    </td>
+                    <td class="py-spacing-md px-spacing-md">
+                      <div class="flex items-center gap-spacing-sm">
+                        <div
+                          class="w-10 h-10 rounded-xl bg-gradient-to-tr from-primary to-primary-container text-on-primary font-bold flex items-center justify-center text-sm shadow-sm"
+                        >
+                          402
+                        </div>
+                        <div class="flex flex-col">
+                          <span
+                            class="font-label-md text-label-md font-semibold text-on-surface"
+                            >Habitación 402</span
+                          >
+                          <span class="text-xs text-on-surface-variant"
+                            >Piso 4 · Penthouse</span
+                          >
+                          <span
+                            class="text-[10px] font-mono text-primary font-bold mt-0.5"
+                            >ID: #HAB-402</span
+                          >
+                        </div>
+                      </div>
+                    </td>
+                    <td class="py-spacing-md px-spacing-md">
+                      <span
+                        class="inline-flex items-center gap-1 font-label-sm text-label-sm px-spacing-sm py-spacing-3xs rounded-full bg-amber-200/60 text-amber-900 font-bold"
+                        >Suite Presidencial</span
+                      >
+                      <div class="text-xs text-on-surface-variant mt-1">
+                        4 adultos · 2 niños
+                      </div>
+                    </td>
+                    <td class="py-spacing-md px-spacing-md">
+                      <span
+                        class="inline-flex items-center gap-1.5 font-label-sm text-label-sm px-spacing-sm py-spacing-3xs rounded-full bg-red-100 text-red-900 font-bold"
+                      >
+                        <span class="material-symbols-outlined text-[14px]"
+                          >block</span
+                        >
+                        Fuera de Servicio
+                      </span>
+                    </td>
+                    <td class="py-spacing-md px-spacing-md">
+                      <span class="font-semibold text-on-surface"
+                        >$520.00 / noche</span
+                      >
+                      <div class="text-xs text-on-surface-variant">
+                        Temporada Alta 2026
+                      </div>
+                    </td>
+                    <td class="py-spacing-md px-spacing-md">
+                      <div class="flex flex-wrap gap-1 max-w-[180px]">
+                        <span
+                          class="text-[10px] font-bold px-2 py-0.5 rounded-full bg-surface-container-high text-on-surface-variant"
+                          >Jacuzzi</span
+                        >
+                        <span
+                          class="text-[10px] font-bold px-2 py-0.5 rounded-full bg-surface-container-high text-on-surface-variant"
+                          >Vista al Mar</span
+                        >
+                      </div>
+                    </td>
+                    <td class="py-spacing-md px-spacing-md text-right">
+                      <div class="flex items-center justify-end gap-1">
+                        <button
+                          class="btn-history p-1.5 rounded-full hover:bg-surface-container-high text-on-surface-variant hover:text-primary transition-colors"
+                          title="Historial de Estados"
+                        >
+                          <span class="material-symbols-outlined text-[18px]"
+                            >history</span
+                          >
+                        </button>
+                        <button
+                          class="btn-edit p-1.5 rounded-full hover:bg-surface-container-high text-on-surface-variant hover:text-primary transition-colors"
+                          title="Editar Habitación"
+                        >
+                          <span class="material-symbols-outlined text-[18px]"
+                            >edit</span
+                          >
+                        </button>
+                        <button
+                          class="btn-delete p-1.5 rounded-full hover:bg-error-container text-on-surface-variant hover:text-error transition-colors"
+                          title="Eliminar Habitación"
+                        >
+                          <span class="material-symbols-outlined text-[18px]"
+                            >delete</span
+                          >
+                        </button>
+                      </div>
+                    </td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <!-- TABLE FOOTER / PAGINATION -->
+            <div
+              class="flex flex-col sm:flex-row sm:items-center justify-between gap-spacing-md pt-spacing-sm"
+            >
+              <span
+                class="font-body-sm text-body-sm text-on-surface-variant"
+                id="tableInfo"
+              >
+                Mostrando <strong class="text-on-surface">1 a 8</strong> de
+                <strong class="text-on-surface">250</strong> habitaciones
+                registradas
+              </span>
+              <div class="flex items-center gap-1">
+                <button
+                  class="px-spacing-sm py-spacing-2xs rounded-full text-on-surface-variant hover:bg-surface-container-high font-label-sm text-label-sm flex items-center gap-1 transition-colors"
+                >
+                  <span class="material-symbols-outlined text-[16px]"
+                    >chevron_left</span
+                  >
+                  Anterior
+                </button>
+                <button
+                  class="w-8 h-8 rounded-full bg-primary text-on-primary font-label-sm text-label-sm font-bold flex items-center justify-center shadow-[0_4px_12px_-2px_rgba(0,197,229,0.5)]"
+                >
+                  1
+                </button>
+                <button
+                  class="w-8 h-8 rounded-full text-on-surface hover:bg-surface-container-high font-label-sm text-label-sm font-semibold flex items-center justify-center transition-colors"
+                >
+                  2
+                </button>
+                <button
+                  class="w-8 h-8 rounded-full text-on-surface hover:bg-surface-container-high font-label-sm text-label-sm font-semibold flex items-center justify-center transition-colors"
+                >
+                  3
+                </button>
+                <span class="px-1 text-on-surface-variant font-bold">...</span>
+                <button
+                  class="w-8 h-8 rounded-full text-on-surface hover:bg-surface-container-high font-label-sm text-label-sm font-semibold flex items-center justify-center transition-colors"
+                >
+                  32
+                </button>
+                <button
+                  class="px-spacing-sm py-spacing-2xs rounded-full text-on-surface-variant hover:bg-surface-container-high font-label-sm text-label-sm flex items-center gap-1 transition-colors"
+                >
+                  Siguiente
+                  <span class="material-symbols-outlined text-[16px]"
+                    >chevron_right</span
+                  >
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- MODAL 1: CREAR NUEVA HABITACIÓN -->
+          <div
+            class="fixed inset-0 z-50 flex items-center justify-center p-spacing-md bg-inverse-surface/40 backdrop-blur-md hidden transition-opacity"
+            id="modalCreate"
+          >
+            <div
+              class="bg-surface-container-lowest w-full max-w-2xl rounded-3xl shadow-[0_25px_50px_-12px_rgba(0,0,0,0.25)] flex flex-col overflow-hidden max-h-[90vh]"
+            >
+              <!-- Modal Header -->
+              <div
+                class="px-spacing-xl py-spacing-lg bg-surface-container-low flex items-center justify-between"
+              >
+                <div class="flex items-center gap-spacing-sm">
+                  <div
+                    class="w-10 h-10 rounded-full bg-gradient-to-tr from-primary to-primary-container flex items-center justify-center text-on-primary"
+                  >
+                    <span class="material-symbols-outlined text-[22px]"
+                      >add_home_work</span
+                    >
+                  </div>
+                  <div>
+                    <h3
+                      class="font-headline-sm text-headline-sm font-bold text-on-surface"
+                    >
+                      Registrar Nueva Habitación
+                    </h3>
+                    <p
+                      class="font-body-sm text-body-sm text-on-surface-variant"
+                    >
+                      Ficha técnica, tarifas por temporada y amenidades
+                    </p>
+                  </div>
+                </div>
+                <button
+                  class="w-9 h-9 rounded-full bg-surface-container hover:bg-surface-container-high text-on-surface flex items-center justify-center transition-colors"
+                  id="btnCloseCreate"
+                >
+                  <span class="material-symbols-outlined text-[20px]"
+                    >close</span
+                  >
+                </button>
+              </div>
+              <!-- Form Body with Scroll -->
+              <form
+                class="p-spacing-xl overflow-y-auto flex flex-col gap-spacing-lg"
+                id="formCreateRoom"
+              >
+                <!-- Tab navigation within modal -->
+                <div
+                  class="flex items-center gap-spacing-xs p-1 bg-surface-container-low rounded-full"
+                  id="createTabs"
+                >
+                  <button
+                    class="tab-btn flex-1 py-spacing-2xs rounded-full bg-surface-container-lowest text-on-surface font-label-sm text-label-sm font-bold shadow-sm"
+                    data-tab="general"
+                    type="button"
+                  >
+                    1. Datos Generales
+                  </button>
+                  <button
+                    class="tab-btn flex-1 py-spacing-2xs rounded-full text-on-surface-variant font-label-sm text-label-sm font-semibold"
+                    data-tab="tarifas"
+                    type="button"
+                  >
+                    2. Tarifas
+                  </button>
+                  <button
+                    class="tab-btn flex-1 py-spacing-2xs rounded-full text-on-surface-variant font-label-sm text-label-sm font-semibold"
+                    data-tab="amenidades"
+                    type="button"
+                  >
+                    3. Amenidades &amp; Fotos
+                  </button>
+                </div>
+
+                <!-- TAB 1: Datos Generales -->
+                <div class="tab-panel flex flex-col gap-spacing-md" data-tab-panel="general">
+                  <span
+                    class="font-label-sm text-label-sm font-bold uppercase tracking-wider text-primary"
+                    >Ubicación &amp; Clasificación</span
+                  >
+                  <div class="grid grid-cols-1 md:grid-cols-2 gap-spacing-md">
+                    <div class="flex flex-col gap-1">
+                      <label
+                        class="font-label-sm text-label-sm font-semibold text-on-surface"
+                        >Número de Habitación *</label
+                      >
+                      <input
+                        class="px-spacing-md py-spacing-xs rounded-full bg-surface-container-low text-on-surface font-body-sm text-body-sm focus:outline-none focus:ring-2 focus:ring-primary/40"
+                        id="createNumero"
+                        placeholder="ej. 305"
+                        required=""
+                        type="text"
+                      />
+                    </div>
+                    <div class="flex flex-col gap-1">
+                      <label
+                        class="font-label-sm text-label-sm font-semibold text-on-surface"
+                        >Piso *</label
+                      >
+                      <select
+                        class="px-spacing-md py-spacing-xs rounded-full bg-surface-container-low text-on-surface font-body-sm text-body-sm focus:outline-none focus:ring-2 focus:ring-primary/40 cursor-pointer"
+                        id="createPiso"
+                        required=""
+                      >
+                        <option value="">Seleccione un piso...</option>
+                        <option value="Piso 1">Piso 1</option>
+                        <option value="Piso 2">Piso 2</option>
+                        <option value="Piso 3">Piso 3</option>
+                        <option value="Piso 4">Piso 4 · Penthouse</option>
+                      </select>
+                    </div>
+                    <div class="flex flex-col gap-1">
+                      <label
+                        class="font-label-sm text-label-sm font-semibold text-on-surface"
+                        >Tipo de Habitación *</label
+                      >
+                      <select
+                        class="px-spacing-md py-spacing-xs rounded-full bg-surface-container-low text-on-surface font-body-sm text-body-sm focus:outline-none focus:ring-2 focus:ring-primary/40 cursor-pointer"
+                        id="createTipo"
+                        required=""
+                      >
+                        <option value="">Seleccione un tipo...</option>
+                        <option value="Estándar">
+                          Estándar (2 adultos · 1 niño)
+                        </option>
+                        <option value="Deluxe">
+                          Deluxe (2 adultos · 2 niños)
+                        </option>
+                        <option value="Suite Junior">
+                          Suite Junior (3 adultos · 2 niños)
+                        </option>
+                        <option value="Suite Presidencial">
+                          Suite Presidencial (4 adultos · 2 niños)
+                        </option>
+                      </select>
+                    </div>
+                    <div class="flex flex-col gap-1">
+                      <label
+                        class="font-label-sm text-label-sm font-semibold text-on-surface"
+                        >Estado Inicial *</label
+                      >
+                      <select
+                        class="px-spacing-md py-spacing-xs rounded-full bg-surface-container-low text-on-surface font-body-sm text-body-sm focus:outline-none focus:ring-2 focus:ring-primary/40 cursor-pointer"
+                        id="createEstado"
+                        required=""
+                      >
+                        <option value="Disponible">Disponible</option>
+                        <option value="Ocupada">Ocupada</option>
+                        <option value="Limpieza">Limpieza</option>
+                        <option value="Mantenimiento">Mantenimiento</option>
+                        <option value="Fuera de Servicio">
+                          Fuera de Servicio
+                        </option>
+                      </select>
+                    </div>
+                  </div>
+                  <div class="flex flex-col gap-1">
+                    <label
+                      class="font-label-sm text-label-sm font-semibold text-on-surface"
+                      >Descripción</label
+                    >
+                    <textarea
+                      class="px-spacing-md py-spacing-xs rounded-2xl bg-surface-container-low text-on-surface font-body-sm text-body-sm focus:outline-none focus:ring-2 focus:ring-primary/40 resize-none"
+                      id="createDescripcion"
+                      placeholder="ej. Habitación con balcón privado y vista al jardín tropical"
+                      rows="3"
+                    ></textarea>
+                  </div>
+                </div>
+
+                <!-- TAB 2: Tarifas -->
+                <div
+                  class="tab-panel hidden flex-col gap-spacing-md"
+                  data-tab-panel="tarifas"
+                >
+                  <span
+                    class="font-label-sm text-label-sm font-bold uppercase tracking-wider text-primary"
+                    >Tarifa por Temporada</span
+                  >
+                  <div class="grid grid-cols-1 md:grid-cols-2 gap-spacing-md">
+                    <div class="flex flex-col gap-1">
+                      <label
+                        class="font-label-sm text-label-sm font-semibold text-on-surface"
+                        >Temporada</label
+                      >
+                      <select
+                        class="px-spacing-md py-spacing-xs rounded-full bg-surface-container-low text-on-surface font-body-sm text-body-sm focus:outline-none focus:ring-2 focus:ring-primary/40 cursor-pointer"
+                        id="createTemporada"
+                      >
+                        <option value="Temporada Alta 2026">
+                          Temporada Alta 2026 (dic - ene)
+                        </option>
+                        <option value="Temporada Media 2026">
+                          Temporada Media 2026 (feb - jul)
+                        </option>
+                        <option value="Temporada Baja 2026">
+                          Temporada Baja 2026 (ago - nov)
+                        </option>
+                      </select>
+                    </div>
+                    <div class="flex flex-col gap-1">
+                      <label
+                        class="font-label-sm text-label-sm font-semibold text-on-surface"
+                        >Precio por Noche (USD) *</label
+                      >
+                      <input
+                        class="px-spacing-md py-spacing-xs rounded-full bg-surface-container-low text-on-surface font-body-sm text-body-sm focus:outline-none focus:ring-2 focus:ring-primary/40"
+                        id="createPrecio"
+                        min="0"
+                        placeholder="0.00"
+                        required=""
+                        step="0.01"
+                        type="number"
+                      />
+                    </div>
+                  </div>
+                  <div
+                    class="p-spacing-md rounded-2xl bg-surface-container-low/60 flex flex-col gap-spacing-xs"
+                  >
+                    <span
+                      class="font-label-sm text-label-sm font-bold text-on-surface"
+                      >Tarifario de referencia según tipo seleccionado:</span
+                    >
+                    <div
+                      class="flex flex-wrap gap-spacing-xs font-body-sm text-body-sm"
+                      id="rateReference"
+                    >
+                      <span
+                        class="text-xs px-3 py-1 rounded-full bg-surface-container-high text-on-surface-variant"
+                        >Seleccione un tipo de habitación en la pestaña
+                        anterior</span
+                      >
+                    </div>
+                  </div>
+                </div>
+
+                <!-- TAB 3: Amenidades & Fotos -->
+                <div
+                  class="tab-panel hidden flex-col gap-spacing-md"
+                  data-tab-panel="amenidades"
+                >
+                  <span
+                    class="font-label-sm text-label-sm font-bold uppercase tracking-wider text-primary"
+                    >Amenidades de la Habitación</span
+                  >
+                  <div
+                    class="p-spacing-md rounded-2xl bg-surface-container-low/60 grid grid-cols-1 sm:grid-cols-2 gap-spacing-xs font-body-sm text-body-sm"
+                  >
+                    <label class="flex items-center gap-spacing-xs cursor-pointer">
+                      <input
+                        class="amenity-checkbox rounded text-primary focus:ring-0"
+                        type="checkbox"
+                        value="Wifi de Alta Velocidad"
+                      />
+                      <span class="">Wifi de Alta Velocidad</span>
+                    </label>
+                    <label class="flex items-center gap-spacing-xs cursor-pointer">
+                      <input
+                        class="amenity-checkbox rounded text-primary focus:ring-0"
+                        type="checkbox"
+                        value="Aire Acondicionado"
+                      />
+                      <span class="">Aire Acondicionado</span>
+                    </label>
+                    <label class="flex items-center gap-spacing-xs cursor-pointer">
+                      <input
+                        class="amenity-checkbox rounded text-primary focus:ring-0"
+                        type="checkbox"
+                        value="Vista al Mar"
+                      />
+                      <span class="">Vista al Mar</span>
+                    </label>
+                    <label class="flex items-center gap-spacing-xs cursor-pointer">
+                      <input
+                        class="amenity-checkbox rounded text-primary focus:ring-0"
+                        type="checkbox"
+                        value="Minibar Inteligente"
+                      />
+                      <span class="">Minibar Inteligente</span>
+                    </label>
+                    <label class="flex items-center gap-spacing-xs cursor-pointer">
+                      <input
+                        class="amenity-checkbox rounded text-primary focus:ring-0"
+                        type="checkbox"
+                        value="Jacuzzi Privado"
+                      />
+                      <span class="">Jacuzzi Privado</span>
+                    </label>
+                    <label class="flex items-center gap-spacing-xs cursor-pointer">
+                      <input
+                        class="amenity-checkbox rounded text-primary focus:ring-0"
+                        type="checkbox"
+                        value="Balcón"
+                      />
+                      <span class="">Balcón</span>
+                    </label>
+                    <label class="flex items-center gap-spacing-xs cursor-pointer">
+                      <input
+                        class="amenity-checkbox rounded text-primary focus:ring-0"
+                        type="checkbox"
+                        value="Caja Fuerte Digital"
+                      />
+                      <span class="">Caja Fuerte Digital</span>
+                    </label>
+                    <label class="flex items-center gap-spacing-xs cursor-pointer">
+                      <input
+                        class="amenity-checkbox rounded text-primary focus:ring-0"
+                        type="checkbox"
+                        value="Cerradura NFC Web3"
+                      />
+                      <span class="">Cerradura NFC Web3</span>
+                    </label>
+                  </div>
+                  <span
+                    class="font-label-sm text-label-sm font-bold uppercase tracking-wider text-primary mt-spacing-xs"
+                    >Fotografías de la Habitación</span
+                  >
+                  <div class="flex items-center gap-spacing-xs">
+                    <input
+                      class="flex-1 px-spacing-md py-spacing-xs rounded-full bg-surface-container-low text-on-surface font-body-sm text-body-sm focus:outline-none focus:ring-2 focus:ring-primary/40"
+                      id="createFotoUrl"
+                      placeholder="https://cdn.aetheria.resort/habitaciones/foto1.jpg"
+                      type="url"
+                    />
+                    <button
+                      class="px-spacing-md py-spacing-xs rounded-full bg-surface-container hover:bg-surface-container-high text-primary font-label-sm text-label-sm font-semibold whitespace-nowrap"
+                      id="btnAddFoto"
+                      type="button"
+                    >
+                      + Agregar Foto
+                    </button>
+                  </div>
+                  <div
+                    class="flex flex-wrap gap-spacing-xs"
+                    id="fotoList"
+                  ></div>
+                </div>
+
+                <!-- Modal Footer Actions -->
+                <div
+                  class="flex items-center justify-end gap-spacing-sm pt-spacing-sm"
+                >
+                  <button
+                    class="px-spacing-lg py-spacing-xs rounded-full bg-surface-container hover:bg-surface-container-high text-on-surface font-label-md text-label-md font-semibold transition-colors"
+                    id="btnCancelCreate"
+                    type="button"
+                  >
+                    Cancelar
+                  </button>
+                  <button
+                    class="px-spacing-xl py-spacing-xs rounded-full bg-gradient-to-r from-primary to-primary-container text-on-primary font-label-md text-label-md font-bold shadow-[0_10px_25px_-5px_rgba(0,197,229,0.4)] hover:shadow-[0_12px_28px_-5px_rgba(0,197,229,0.55)] transition-all"
+                    type="submit"
+                  >
+                    Guardar Habitación
+                  </button>
+                </div>
+              </form>
+            </div>
+          </div>
+
+          <!-- MODAL 2: EDITAR HABITACIÓN -->
+          <div
+            class="fixed inset-0 z-50 flex items-center justify-center p-spacing-md bg-inverse-surface/40 backdrop-blur-md hidden transition-opacity"
+            id="modalEdit"
+          >
+            <div
+              class="bg-surface-container-lowest w-full max-w-2xl rounded-3xl shadow-[0_25px_50px_-12px_rgba(0,0,0,0.25)] flex flex-col overflow-hidden max-h-[90vh]"
+            >
+              <!-- Header -->
+              <div
+                class="px-spacing-xl py-spacing-lg bg-surface-container-low flex items-center justify-between"
+              >
+                <div class="flex items-center gap-spacing-sm">
+                  <div
+                    class="w-10 h-10 rounded-full bg-secondary flex items-center justify-center text-on-secondary"
+                  >
+                    <span class="material-symbols-outlined text-[22px]"
+                      >edit_square</span
+                    >
+                  </div>
+                  <div>
+                    <h3
+                      class="font-headline-sm text-headline-sm font-bold text-on-surface"
+                    >
+                      Modificar Habitación
+                    </h3>
+                    <p
+                      class="font-body-sm text-body-sm text-on-surface-variant"
+                      id="editSubtitle"
+                    >
+                      Editando ficha de la habitación seleccionada
+                    </p>
+                  </div>
+                </div>
+                <button
+                  class="w-9 h-9 rounded-full bg-surface-container hover:bg-surface-container-high text-on-surface flex items-center justify-center transition-colors"
+                  id="btnCloseEdit"
+                >
+                  <span class="material-symbols-outlined text-[20px]"
+                    >close</span
+                  >
+                </button>
+              </div>
+              <!-- Form Body -->
+              <form
+                class="p-spacing-xl overflow-y-auto flex flex-col gap-spacing-lg"
+                id="formEditRoom"
+              >
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-spacing-md">
+                  <div class="flex flex-col gap-1">
+                    <label
+                      class="font-label-sm text-label-sm font-semibold text-on-surface"
+                      >Número de Habitación</label
+                    >
+                    <input
+                      class="px-spacing-md py-spacing-xs rounded-full bg-surface-container-low text-on-surface font-body-sm text-body-sm focus:outline-none focus:ring-2 focus:ring-primary/40"
+                      id="editNumero"
+                      type="text"
+                    />
+                  </div>
+                  <div class="flex flex-col gap-1">
+                    <label
+                      class="font-label-sm text-label-sm font-semibold text-on-surface"
+                      >Piso</label
+                    >
+                    <select
+                      class="px-spacing-md py-spacing-xs rounded-full bg-surface-container-low text-on-surface font-body-sm text-body-sm focus:outline-none focus:ring-2 focus:ring-primary/40 cursor-pointer"
+                      id="editPiso"
+                    >
+                      <option value="Piso 1">Piso 1</option>
+                      <option value="Piso 2">Piso 2</option>
+                      <option value="Piso 3">Piso 3</option>
+                      <option value="Piso 4">Piso 4 · Penthouse</option>
+                    </select>
+                  </div>
+                  <div class="flex flex-col gap-1">
+                    <label
+                      class="font-label-sm text-label-sm font-semibold text-on-surface"
+                      >Tipo de Habitación</label
+                    >
+                    <select
+                      class="px-spacing-md py-spacing-xs rounded-full bg-surface-container-low text-on-surface font-body-sm text-body-sm focus:outline-none focus:ring-2 focus:ring-primary/40 cursor-pointer"
+                      id="editTipo"
+                    >
+                      <option value="Estándar">Estándar</option>
+                      <option value="Deluxe">Deluxe</option>
+                      <option value="Suite Junior">Suite Junior</option>
+                      <option value="Suite Presidencial">
+                        Suite Presidencial
+                      </option>
+                    </select>
+                  </div>
+                  <div class="flex flex-col gap-1">
+                    <label
+                      class="font-label-sm text-label-sm font-semibold text-on-surface"
+                      >Estado</label
+                    >
+                    <select
+                      class="px-spacing-md py-spacing-xs rounded-full bg-surface-container-low text-on-surface font-body-sm text-body-sm focus:outline-none focus:ring-2 focus:ring-primary/40 cursor-pointer"
+                      id="editEstado"
+                    >
+                      <option value="Disponible">Disponible</option>
+                      <option value="Ocupada">Ocupada</option>
+                      <option value="Limpieza">Limpieza</option>
+                      <option value="Mantenimiento">Mantenimiento</option>
+                      <option value="Fuera de Servicio">
+                        Fuera de Servicio
+                      </option>
+                    </select>
+                  </div>
+                  <div class="flex flex-col gap-1">
+                    <label
+                      class="font-label-sm text-label-sm font-semibold text-on-surface"
+                      >Precio por Noche (USD)</label
+                    >
+                    <input
+                      class="px-spacing-md py-spacing-xs rounded-full bg-surface-container-low text-on-surface font-body-sm text-body-sm focus:outline-none focus:ring-2 focus:ring-primary/40"
+                      id="editPrecio"
+                      min="0"
+                      step="0.01"
+                      type="number"
+                    />
+                  </div>
+                  <div class="flex flex-col gap-1">
+                    <label
+                      class="font-label-sm text-label-sm font-semibold text-on-surface"
+                      >Temporada de la Tarifa</label
+                    >
+                    <select
+                      class="px-spacing-md py-spacing-xs rounded-full bg-surface-container-low text-on-surface font-body-sm text-body-sm focus:outline-none focus:ring-2 focus:ring-primary/40 cursor-pointer"
+                      id="editTemporada"
+                    >
+                      <option value="Temporada Alta 2026">
+                        Temporada Alta 2026
+                      </option>
+                      <option value="Temporada Media 2026">
+                        Temporada Media 2026
+                      </option>
+                      <option value="Temporada Baja 2026">
+                        Temporada Baja 2026
+                      </option>
+                    </select>
+                  </div>
+                  <div class="flex flex-col gap-1 md:col-span-2">
+                    <label
+                      class="font-label-sm text-label-sm font-semibold text-on-surface"
+                      >Descripción</label
+                    >
+                    <textarea
+                      class="px-spacing-md py-spacing-xs rounded-2xl bg-surface-container-low text-on-surface font-body-sm text-body-sm focus:outline-none focus:ring-2 focus:ring-primary/40 resize-none"
+                      id="editDescripcion"
+                      rows="2"
+                    ></textarea>
+                  </div>
+                </div>
+                <div
+                  class="flex items-center justify-end gap-spacing-sm pt-spacing-sm"
+                >
+                  <button
+                    class="px-spacing-lg py-spacing-xs rounded-full bg-surface-container hover:bg-surface-container-high text-on-surface font-label-md text-label-md font-semibold transition-colors"
+                    id="btnCancelEdit"
+                    type="button"
+                  >
+                    Descartar
+                  </button>
+                  <button
+                    class="px-spacing-xl py-spacing-xs rounded-full bg-gradient-to-r from-primary to-primary-container text-on-primary font-label-md text-label-md font-bold shadow-[0_10px_25px_-5px_rgba(0,197,229,0.4)] hover:shadow-[0_12px_28px_-5px_rgba(0,197,229,0.55)] transition-all"
+                    type="submit"
+                  >
+                    Actualizar Cambios
+                  </button>
+                </div>
+              </form>
+            </div>
+          </div>
+
+          <!-- MODAL 3: CONFIRMAR ELIMINACIÓN -->
+          <div
+            class="fixed inset-0 z-50 flex items-center justify-center p-spacing-md bg-inverse-surface/40 backdrop-blur-md hidden transition-opacity"
+            id="modalDelete"
+          >
+            <div
+              class="bg-surface-container-lowest w-full max-w-md rounded-3xl shadow-[0_25px_50px_-12px_rgba(0,0,0,0.25)] flex flex-col p-spacing-xl"
+            >
+              <div
+                class="w-14 h-14 rounded-2xl bg-error-container text-on-error-container flex items-center justify-center mb-spacing-md self-center"
+              >
+                <span class="material-symbols-outlined text-[32px]"
+                  >warning</span
+                >
+              </div>
+              <h3
+                class="font-headline-sm text-headline-sm font-bold text-on-surface text-center"
+              >
+                ¿Eliminar Habitación?
+              </h3>
+              <p
+                class="font-body-sm text-body-sm text-on-surface-variant text-center mt-spacing-xs mb-spacing-lg"
+              >
+                Esta acción eliminará permanentemente la ficha de la
+                habitación junto con sus fotografías, amenidades asociadas y
+                su historial de estados registrado.
+              </p>
+              <div
+                class="p-spacing-sm rounded-xl bg-surface-container-low mb-spacing-lg flex items-center gap-spacing-xs"
+              >
+                <span class="material-symbols-outlined text-primary text-[20px]"
+                  >meeting_room</span
+                >
+                <div class="flex flex-col text-xs">
+                  <strong
+                    class="text-on-surface font-semibold"
+                    id="deleteRoomName"
+                    >Habitación 101</strong
+                  >
+                  <span class="text-on-surface-variant" id="deleteRoomId"
+                    >#HAB-101</span
+                  >
+                </div>
+              </div>
+              <div class="flex items-center justify-center gap-spacing-sm">
+                <button
+                  class="flex-1 py-spacing-xs rounded-full bg-surface-container hover:bg-surface-container-high text-on-surface font-label-md text-label-md font-semibold transition-colors text-center"
+                  id="btnCancelDelete"
+                >
+                  Cancelar
+                </button>
+                <button
+                  class="flex-1 py-spacing-xs rounded-full bg-error text-on-error font-label-md text-label-md font-bold shadow-[0_8px_20px_-4px_rgba(186,26,26,0.35)] hover:shadow-[0_10px_24px_-4px_rgba(186,26,26,0.5)] transition-all text-center"
+                  id="btnConfirmDelete"
+                >
+                  Confirmar Eliminación
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- MODAL 4: HISTORIAL DE ESTADOS -->
+          <div
+            class="fixed inset-0 z-50 flex items-center justify-center p-spacing-md bg-inverse-surface/40 backdrop-blur-md hidden transition-opacity"
+            id="modalHistory"
+          >
+            <div
+              class="bg-surface-container-lowest w-full max-w-lg rounded-3xl shadow-[0_25px_50px_-12px_rgba(0,0,0,0.25)] flex flex-col overflow-hidden max-h-[80vh]"
+            >
+              <div
+                class="px-spacing-xl py-spacing-lg bg-surface-container-low flex items-center justify-between"
+              >
+                <div class="flex items-center gap-spacing-sm">
+                  <div
+                    class="w-10 h-10 rounded-full bg-gradient-to-tr from-primary to-primary-container flex items-center justify-center text-on-primary"
+                  >
+                    <span class="material-symbols-outlined text-[22px]"
+                      >history</span
+                    >
+                  </div>
+                  <div>
+                    <h3
+                      class="font-headline-sm text-headline-sm font-bold text-on-surface"
+                    >
+                      Historial de Estados
+                    </h3>
+                    <p
+                      class="font-body-sm text-body-sm text-on-surface-variant"
+                      id="historySubtitle"
+                    >
+                      Bitácora de cambios de la habitación
+                    </p>
+                  </div>
+                </div>
+                <button
+                  class="w-9 h-9 rounded-full bg-surface-container hover:bg-surface-container-high text-on-surface flex items-center justify-center transition-colors"
+                  id="btnCloseHistory"
+                >
+                  <span class="material-symbols-outlined text-[20px]"
+                    >close</span
+                  >
+                </button>
+              </div>
+              <div
+                class="p-spacing-xl overflow-y-auto flex flex-col gap-spacing-md"
+                id="historyList"
+              ></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- INTERACTIVE SCRIPT (FILTERS, TABS & MODAL CONTROL) -->
+        <script>
+          (function () {
+            // Reference rate table by room type: { alta, media, baja }
+            const RATE_REFERENCE = {
+              "Estándar": { "Temporada Alta 2026": 89, "Temporada Media 2026": 72, "Temporada Baja 2026": 58 },
+              "Deluxe": { "Temporada Alta 2026": 145, "Temporada Media 2026": 118, "Temporada Baja 2026": 95 },
+              "Suite Junior": { "Temporada Alta 2026": 230, "Temporada Media 2026": 190, "Temporada Baja 2026": 150 },
+              "Suite Presidencial": { "Temporada Alta 2026": 520, "Temporada Media 2026": 430, "Temporada Baja 2026": 340 },
+            };
+
+            // Mock room status history (historial_estados_habitacion)
+            const ROOM_HISTORY = {
+              "HAB-101": [
+                { anterior: "Limpieza", nuevo: "Disponible", usuario: "Ama de Llaves Ejecutiva", fecha: "14/09/2026 08:12", nota: "Inspección de calidad aprobada." },
+                { anterior: "Ocupada", nuevo: "Limpieza", usuario: "Recepcionista Senior", fecha: "14/09/2026 11:00", nota: "Check-out registrado." },
+              ],
+              "HAB-102": [
+                { anterior: "Disponible", nuevo: "Ocupada", usuario: "Recepcionista Senior", fecha: "13/09/2026 15:40", nota: "Check-in Web3 con llave NFC." },
+              ],
+              "HAB-205": [
+                { anterior: "Ocupada", nuevo: "Limpieza", usuario: "Ama de Llaves Ejecutiva", fecha: "14/09/2026 09:30", nota: "Check-out y solicitud de limpieza profunda." },
+              ],
+              "HAB-210": [
+                { anterior: "Mantenimiento", nuevo: "Disponible", usuario: "Técnico de Mantenimiento", fecha: "12/09/2026 17:05", nota: "Reparación de aire acondicionado finalizada." },
+              ],
+              "HAB-301": [
+                { anterior: "Disponible", nuevo: "Ocupada", usuario: "Recepcionista Senior", fecha: "13/09/2026 18:22", nota: "Check-in de huésped VIP." },
+              ],
+              "HAB-304": [
+                { anterior: "Disponible", nuevo: "Mantenimiento", usuario: "Técnico de Mantenimiento", fecha: "11/09/2026 07:50", nota: "Reporte de fuga en plomería del baño." },
+              ],
+              "HAB-401": [
+                { anterior: "Limpieza", nuevo: "Disponible", usuario: "Ama de Llaves Ejecutiva", fecha: "14/09/2026 10:15", nota: "Suite preparada para huésped presidencial." },
+              ],
+              "HAB-402": [
+                { anterior: "Mantenimiento", nuevo: "Fuera de Servicio", usuario: "Gerente General", fecha: "01/09/2026 09:00", nota: "Remodelación integral programada por 3 semanas." },
+              ],
+            };
+
+            // DOM Elements
+            const searchInput = document.getElementById("searchInput");
+            const floorFilter = document.getElementById("floorFilter");
+            const typeFilter = document.getElementById("typeFilter");
+            const statusFilter = document.getElementById("statusFilter");
+            const resetFiltersBtn = document.getElementById("resetFilters");
+            const rows = Array.from(document.querySelectorAll(".room-row"));
+            const tableInfo = document.getElementById("tableInfo");
+            const selectAllCheckbox = document.getElementById("selectAll");
+            const rowCheckboxes = document.querySelectorAll(".row-checkbox");
+
+            // Filter Logic
+            function applyFilters() {
+              const term = searchInput.value.toLowerCase().trim();
+              const floor = floorFilter.value;
+              const type = typeFilter.value;
+              const status = statusFilter.value;
+
+              let visibleCount = 0;
+
+              rows.forEach((row) => {
+                const rNumber = (row.getAttribute("data-number") || "").toLowerCase();
+                const rFloor = row.getAttribute("data-floor") || "";
+                const rType = row.getAttribute("data-type") || "";
+                const rStatus = row.getAttribute("data-estado") || "";
+                const rId = (row.getAttribute("data-id") || "").toLowerCase();
+
+                const matchesSearch =
+                  !term ||
+                  rNumber.includes(term) ||
+                  rFloor.toLowerCase().includes(term) ||
+                  rType.toLowerCase().includes(term) ||
+                  rStatus.toLowerCase().includes(term) ||
+                  rId.includes(term);
+
+                const matchesFloor = floor === "all" || rFloor === floor;
+                const matchesType = type === "all" || rType === type;
+                const matchesStatus = status === "all" || rStatus === status;
+
+                if (matchesSearch && matchesFloor && matchesType && matchesStatus) {
+                  row.style.display = "";
+                  visibleCount++;
+                } else {
+                  row.style.display = "none";
+                }
+              });
+
+              tableInfo.innerHTML = `Mostrando <strong class="text-on-surface">1 a ${visibleCount}</strong> de <strong class="text-on-surface">250</strong> habitaciones registradas`;
+            }
+
+            searchInput.addEventListener("input", applyFilters);
+            floorFilter.addEventListener("change", applyFilters);
+            typeFilter.addEventListener("change", applyFilters);
+            statusFilter.addEventListener("change", applyFilters);
+
+            resetFiltersBtn.addEventListener("click", () => {
+              searchInput.value = "";
+              floorFilter.value = "all";
+              typeFilter.value = "all";
+              statusFilter.value = "all";
+              applyFilters();
+            });
+
+            if (selectAllCheckbox) {
+              selectAllCheckbox.addEventListener("change", (e) => {
+                rowCheckboxes.forEach((cb) => (cb.checked = e.target.checked));
+              });
+            }
+
+            // Modal Utilities
+            function openModal(modal) {
+              modal.classList.remove("hidden");
+            }
+            function closeModal(modal) {
+              modal.classList.add("hidden");
+            }
+
+            // ---- CREATE MODAL ----
+            const modalCreate = document.getElementById("modalCreate");
+            const btnOpenCreate = document.getElementById("btnOpenCreate");
+            const btnCloseCreate = document.getElementById("btnCloseCreate");
+            const btnCancelCreate = document.getElementById("btnCancelCreate");
+            const formCreateRoom = document.getElementById("formCreateRoom");
+            const createTipo = document.getElementById("createTipo");
+            const createTemporada = document.getElementById("createTemporada");
+            const createPrecio = document.getElementById("createPrecio");
+            const rateReference = document.getElementById("rateReference");
+            const btnAddFoto = document.getElementById("btnAddFoto");
+            const createFotoUrl = document.getElementById("createFotoUrl");
+            const fotoList = document.getElementById("fotoList");
+            let fotosHabitacion = [];
+
+            function renderRateReference() {
+              const tipo = createTipo.value;
+              const rates = RATE_REFERENCE[tipo];
+              if (!rates) {
+                rateReference.innerHTML =
+                  '<span class="text-xs px-3 py-1 rounded-full bg-surface-container-high text-on-surface-variant">Seleccione un tipo de habitación en la pestaña anterior</span>';
+                return;
+              }
+              rateReference.innerHTML = Object.entries(rates)
+                .map(
+                  ([temporada, precio]) =>
+                    `<span class="text-xs px-3 py-1 rounded-full bg-surface-container-high text-on-surface-variant font-semibold">${temporada}: $${precio.toFixed(2)}</span>`,
+                )
+                .join("");
+              if (rates[createTemporada.value] && !createPrecio.value) {
+                createPrecio.value = rates[createTemporada.value].toFixed(2);
+              }
+            }
+            createTipo.addEventListener("change", renderRateReference);
+            createTemporada.addEventListener("change", () => {
+              const rates = RATE_REFERENCE[createTipo.value];
+              if (rates && rates[createTemporada.value]) {
+                createPrecio.value = rates[createTemporada.value].toFixed(2);
+              }
+            });
+
+            function renderFotoList() {
+              fotoList.innerHTML = fotosHabitacion
+                .map(
+                  (url, idx) =>
+                    `<span class="inline-flex items-center gap-1 text-xs px-3 py-1 rounded-full bg-surface-container-high text-on-surface-variant font-medium" data-foto-idx="${idx}">
+                      <span class="material-symbols-outlined text-[14px]">image</span>
+                      Foto ${idx + 1}
+                      <button type="button" class="btn-remove-foto text-on-surface-variant hover:text-error" data-foto-idx="${idx}">
+                        <span class="material-symbols-outlined text-[14px]">close</span>
+                      </button>
+                    </span>`,
+                )
+                .join("");
+              fotoList.querySelectorAll(".btn-remove-foto").forEach((btn) => {
+                btn.addEventListener("click", () => {
+                  fotosHabitacion.splice(Number(btn.getAttribute("data-foto-idx")), 1);
+                  renderFotoList();
+                });
+              });
+            }
+            btnAddFoto.addEventListener("click", () => {
+              const url = createFotoUrl.value.trim();
+              if (!url) return;
+              fotosHabitacion.push(url);
+              createFotoUrl.value = "";
+              renderFotoList();
+            });
+
+            // Tab navigation
+            const tabButtons = document.querySelectorAll("#createTabs .tab-btn");
+            const tabPanels = document.querySelectorAll("[data-tab-panel]");
+            tabButtons.forEach((btn) => {
+              btn.addEventListener("click", () => {
+                tabButtons.forEach((b) => {
+                  b.classList.remove("bg-surface-container-lowest", "text-on-surface", "shadow-sm", "font-bold");
+                  b.classList.add("text-on-surface-variant", "font-semibold");
+                });
+                btn.classList.add("bg-surface-container-lowest", "text-on-surface", "shadow-sm", "font-bold");
+                btn.classList.remove("text-on-surface-variant", "font-semibold");
+
+                const target = btn.getAttribute("data-tab");
+                tabPanels.forEach((panel) => {
+                  const isTarget = panel.getAttribute("data-tab-panel") === target;
+                  panel.classList.toggle("hidden", !isTarget);
+                  panel.classList.toggle("flex", isTarget);
+                });
+              });
+            });
+
+            function resetCreateForm() {
+              formCreateRoom.reset();
+              fotosHabitacion = [];
+              renderFotoList();
+              renderRateReference();
+              tabButtons[0].click();
+            }
+
+            if (btnOpenCreate)
+              btnOpenCreate.addEventListener("click", () => {
+                resetCreateForm();
+                openModal(modalCreate);
+              });
+            if (btnCloseCreate)
+              btnCloseCreate.addEventListener("click", () => closeModal(modalCreate));
+            if (btnCancelCreate)
+              btnCancelCreate.addEventListener("click", () => closeModal(modalCreate));
+            modalCreate.addEventListener("click", (e) => {
+              if (e.target === modalCreate) closeModal(modalCreate);
+            });
+
+            formCreateRoom.addEventListener("submit", (e) => {
+              e.preventDefault();
+              closeModal(modalCreate);
+              alert("¡Habitación registrada con tarifa y amenidades sincronizadas!");
+              resetCreateForm();
+            });
+
+            // ---- EDIT MODAL ----
+            const modalEdit = document.getElementById("modalEdit");
+            const btnCloseEdit = document.getElementById("btnCloseEdit");
+            const btnCancelEdit = document.getElementById("btnCancelEdit");
+            const formEditRoom = document.getElementById("formEditRoom");
+            const editNumero = document.getElementById("editNumero");
+            const editPiso = document.getElementById("editPiso");
+            const editTipo = document.getElementById("editTipo");
+            const editEstado = document.getElementById("editEstado");
+            const editPrecio = document.getElementById("editPrecio");
+            const editTemporada = document.getElementById("editTemporada");
+            const editDescripcion = document.getElementById("editDescripcion");
+            const editSubtitle = document.getElementById("editSubtitle");
+
+            document.querySelectorAll(".btn-edit").forEach((btn) => {
+              btn.addEventListener("click", (e) => {
+                const row = e.target.closest(".room-row");
+                if (!row) return;
+
+                editNumero.value = row.getAttribute("data-number") || "";
+                editPiso.value = row.getAttribute("data-floor") || "Piso 1";
+                editTipo.value = row.getAttribute("data-type") || "Estándar";
+                editEstado.value = row.getAttribute("data-estado") || "Disponible";
+                editPrecio.value = row.getAttribute("data-precio") || "";
+                editTemporada.value = row.getAttribute("data-temporada") || "Temporada Alta 2026";
+                editDescripcion.value = row.getAttribute("data-descripcion") || "";
+                editSubtitle.textContent = `Editando ficha de la Habitación ${row.getAttribute("data-number")} (#${row.getAttribute("data-id")})`;
+
+                openModal(modalEdit);
+              });
+            });
+
+            if (btnCloseEdit) btnCloseEdit.addEventListener("click", () => closeModal(modalEdit));
+            if (btnCancelEdit) btnCancelEdit.addEventListener("click", () => closeModal(modalEdit));
+            modalEdit.addEventListener("click", (e) => {
+              if (e.target === modalEdit) closeModal(modalEdit);
+            });
+
+            formEditRoom.addEventListener("submit", (e) => {
+              e.preventDefault();
+              closeModal(modalEdit);
+              alert("Cambios de la habitación actualizados correctamente.");
+            });
+
+            // ---- DELETE MODAL ----
+            const modalDelete = document.getElementById("modalDelete");
+            const btnCancelDelete = document.getElementById("btnCancelDelete");
+            const btnConfirmDelete = document.getElementById("btnConfirmDelete");
+            const deleteRoomName = document.getElementById("deleteRoomName");
+            const deleteRoomId = document.getElementById("deleteRoomId");
+            let activeRowForDelete = null;
+
+            document.querySelectorAll(".btn-delete").forEach((btn) => {
+              btn.addEventListener("click", (e) => {
+                activeRowForDelete = e.target.closest(".room-row");
+                if (!activeRowForDelete) return;
+
+                deleteRoomName.textContent = `Habitación ${activeRowForDelete.getAttribute("data-number")}`;
+                deleteRoomId.textContent = `#${activeRowForDelete.getAttribute("data-id")}`;
+                openModal(modalDelete);
+              });
+            });
+
+            if (btnCancelDelete) btnCancelDelete.addEventListener("click", () => closeModal(modalDelete));
+            modalDelete.addEventListener("click", (e) => {
+              if (e.target === modalDelete) closeModal(modalDelete);
+            });
+
+            if (btnConfirmDelete) {
+              btnConfirmDelete.addEventListener("click", () => {
+                if (activeRowForDelete) {
+                  activeRowForDelete.remove();
+                  applyFilters();
+                }
+                closeModal(modalDelete);
+              });
+            }
+
+            // ---- HISTORY MODAL ----
+            const modalHistory = document.getElementById("modalHistory");
+            const btnCloseHistory = document.getElementById("btnCloseHistory");
+            const historySubtitle = document.getElementById("historySubtitle");
+            const historyList = document.getElementById("historyList");
+
+            document.querySelectorAll(".btn-history").forEach((btn) => {
+              btn.addEventListener("click", (e) => {
+                const row = e.target.closest(".room-row");
+                if (!row) return;
+                const roomId = row.getAttribute("data-id");
+                const entries = ROOM_HISTORY[roomId] || [];
+
+                historySubtitle.textContent = `Habitación ${row.getAttribute("data-number")} · #${roomId}`;
+
+                if (entries.length === 0) {
+                  historyList.innerHTML =
+                    '<p class="font-body-sm text-body-sm text-on-surface-variant text-center py-spacing-lg">Sin cambios de estado registrados todavía.</p>';
+                } else {
+                  historyList.innerHTML = entries
+                    .map(
+                      (entry) => `
+                      <div class="flex gap-spacing-sm p-spacing-md rounded-2xl bg-surface-container-low/60">
+                        <div class="w-9 h-9 rounded-full bg-primary-fixed flex items-center justify-center text-on-primary-fixed-variant shrink-0">
+                          <span class="material-symbols-outlined text-[18px]">sync_alt</span>
+                        </div>
+                        <div class="flex flex-col gap-0.5">
+                          <span class="font-label-md text-label-md font-semibold text-on-surface">
+                            ${entry.anterior} &rarr; ${entry.nuevo}
+                          </span>
+                          <span class="font-body-sm text-body-sm text-on-surface-variant">${entry.nota}</span>
+                          <span class="text-[10px] font-mono text-primary font-bold mt-0.5">${entry.usuario} · ${entry.fecha}</span>
+                        </div>
+                      </div>`,
+                    )
+                    .join("");
+                }
+
+                openModal(modalHistory);
+              });
+            });
+
+            if (btnCloseHistory) btnCloseHistory.addEventListener("click", () => closeModal(modalHistory));
+            modalHistory.addEventListener("click", (e) => {
+              if (e.target === modalHistory) closeModal(modalHistory);
+            });
+
+            // Initial render
+            renderFotoList();
+          })();
+        </script>
+      </main>
+    </div>
+    <script defer src="../assets/js/validation.js"></script>
+  </body>
+</html>
